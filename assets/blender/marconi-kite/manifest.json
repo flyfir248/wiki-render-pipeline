@@ -1,0 +1,43 @@
+{
+ "fps": 30,
+ "source": "Three.js 0.186.1 (wbt_kit.js, page marconi.js), rendered in a cloud container on SwiftShader at 720x1280; all models procedural; every clip passed wbt_frame_qc (short profile) and the density gate",
+ "thumbnail": "thumb.jpg",
+ "shots": [
+  {
+   "id": "A01",
+   "file": "A01.mp4",
+   "duration": 7.0,
+   "what": "hook: Marconi on Signal Hill in a gale, assistants on the kite line, stone tower, old hospital"
+  },
+  {
+   "id": "A02",
+   "file": "A02.mp4",
+   "duration": 7.0,
+   "what": "the sender: Poldhu, two tall masts with the fan aerial, three rings pulsing out (dot dot dot)"
+  },
+  {
+   "id": "A03",
+   "file": "A03.mp4",
+   "duration": 7.0,
+   "what": "the doubt: a library with a big globe, the arc from Cornwall to Newfoundland drawing itself, sceptical gentlemen"
+  },
+  {
+   "id": "A04",
+   "file": "A04.mp4",
+   "duration": 7.0,
+   "what": "the kite: the hexagonal kite high in the wind, copper wire down to the reel"
+  },
+  {
+   "id": "A05",
+   "file": "A05.mp4",
+   "duration": 7.0,
+   "what": "the moment: Marconi at the receiver with the earpiece, assistant with notebook, storm outside, three dots"
+  },
+  {
+   "id": "A06",
+   "file": "A06.mp4",
+   "duration": 7.0,
+   "what": "payoff: the granite obelisk at Poldhu today, visitors, three dots pulsing above"
+  }
+ ]
+}

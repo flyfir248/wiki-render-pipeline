@@ -1,0 +1,65 @@
+{
+  "core_message": "Apollo 17 landed on 11 December 1972; Cernan and Schmitt spent 22 hours outside, drove 35.7 km, found orange volcanic soil, and no one has walked on the Moon since.",
+  "mood": "curious",
+  "title": "The Last Time Anyone Walked on the Moon",
+  "description": "Apollo 17 launched on 7 December 1972 and its lunar module, Challenger, landed in the Taurus-Littrow valley on 11 December 1972 at 19:54 UTC, with commander Eugene Cernan and Harrison Schmitt, a professional geologist; Ronald Evans stayed in orbit in the command module America. Over three moonwalks they spent about 22 hours outside and drove the Lunar Roving Vehicle 35.7 km. At Shorty crater Schmitt found orange soil, which turned out to be volcanic and from early in the Moon's history. A photo of the whole Earth taken by the crew on the way out became known as The Blue Marble. Challenger lifted off on 14 December 1972. Apollo 17 is still the most recent time humans set foot on the Moon.\n\nSources: Wikipedia, Apollo 17.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "apollo 17",
+    "last moon landing",
+    "moon",
+    "nasa",
+    "eugene cernan",
+    "harrison schmitt",
+    "blue marble",
+    "space shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "THE LAST ONE",
+  "thumbnail_kicker": "The Moon, 1972",
+  "thumbnail_query": "astronaut and moon buggy with earth in the sky",
+  "comment_question": "When do you think people will walk on the Moon again?",
+  "series": "On This Day",
+  "blender": "apollo-17-last-moonwalk",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "On the eleventh of December 1972, two astronauts landed in a valley on the Moon. Nobody has walked on the Moon since.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "Gene Cernan and Harrison Schmitt, a geologist, set their lander down in a valley called Taurus-Littrow, ringed by mountains.",
+      "purpose": "the landing"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "They drove an electric moon buggy almost thirty-six kilometres, and spent about twenty-two hours outside.",
+      "purpose": "the drive"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "At a little crater called Shorty, Schmitt spotted orange soil. It turned out to be volcanic, from early in the Moon's history.",
+      "purpose": "orange soil"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "On the way out, the crew had taken a photo of the whole Earth. It became one of the most famous pictures ever, the Blue Marble.",
+      "purpose": "blue marble"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "On the fourteenth of December they blasted off for home, leaving the buggy, the flag and their footprints behind.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Apollo_17"
+  ]
+}

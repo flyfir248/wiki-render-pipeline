@@ -1,0 +1,43 @@
+{
+ "fps": 30,
+ "source": "Three.js 0.186.1 (wbt_kit.js, page apollo17.js), rendered in a cloud container on SwiftShader at 720x1280; all models procedural; every clip passed wbt_frame_qc (short profile) and the density gate",
+ "thumbnail": "thumb.jpg",
+ "shots": [
+  {
+   "id": "A01",
+   "file": "A01.mp4",
+   "duration": 7.0,
+   "what": "hook: Cernan by the flag in Taurus-Littrow, Challenger and the rover, Schmitt walking, Earth low in the sky"
+  },
+  {
+   "id": "A02",
+   "file": "A02.mp4",
+   "duration": 7.0,
+   "what": "the landing: Challenger descending on its engine, dust sheet blowing out, massifs"
+  },
+  {
+   "id": "A03",
+   "file": "A03.mp4",
+   "duration": 7.0,
+   "what": "the drive: the rover with both astronauts, dust arcs off the wheels, boulders and craters"
+  },
+  {
+   "id": "A04",
+   "file": "A04.mp4",
+   "duration": 7.0,
+   "what": "orange soil: Schmitt kneeling at the orange trench on the rim of Shorty crater, Cernan, parked rover"
+  },
+  {
+   "id": "A05",
+   "file": "A05.mp4",
+   "duration": 7.0,
+   "what": "the Blue Marble: command module America with the whole Earth behind, spent stage and drifting panels"
+  },
+  {
+   "id": "A06",
+   "file": "A06.mp4",
+   "duration": 7.0,
+   "what": "payoff: Challenger lifting off from the rover camera view, foil sparks, flag and descent stage left behind"
+  }
+ ]
+}

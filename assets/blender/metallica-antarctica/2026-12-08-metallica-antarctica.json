@@ -1,0 +1,66 @@
+{
+  "core_message": "On 8 December 2013 Metallica played a concert in a clear dome in Antarctica, with no speakers: the amps were sealed in boxes and all 120 fans listened on headphones.",
+  "mood": "playful",
+  "title": "Metallica's Silent Gig in Antarctica",
+  "description": "On 8 December 2013 Metallica played \"Freeze 'Em All\" at Carlini Station, an Argentine research base on King George Island in the South Shetland Islands. The audience of 120 was scientists and competition winners from Latin America, who came on a week-long cruise. The band played inside a transparent dome. Because of the continent's fragile environment there was no traditional amplification: the amplifiers were enclosed in isolation cabinets and the sound went to the audience through headphones, like a silent disco. The hour-long show had ten songs. It made Metallica the first musical act to play a concert on all seven continents, all in 2013.\n\nSources: https://www.guinnessworldrecords.com/news/2013/12/metallica-become-first-band-to-play-on-seven-continents-with-antarctica-gig-53609; Wikipedia, Metallica.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "metallica",
+    "antarctica",
+    "freeze em all",
+    "carlini station",
+    "silent concert",
+    "heavy metal",
+    "music history",
+    "music shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "NO SPEAKERS",
+  "thumbnail_kicker": "Antarctica, 2013",
+  "thumbnail_query": "clear dome on snow with a rock band inside",
+  "comment_question": "Would you go to a silent metal gig?",
+  "series": "On This Day",
+  "blender": "metallica-antarctica",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "On the eighth of December 2013, Metallica played a full rock concert in Antarctica, and outside the dome you could barely hear a thing.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "The crowd was just a hundred and twenty people: scientists, and contest winners from Latin America who came south on a cruise ship.",
+      "purpose": "the crowd"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "The venue was Carlini, an Argentine research station on King George Island, and the stage was inside a clear dome on the snow.",
+      "purpose": "the place"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "To protect the fragile environment, there were no big speakers. The band's amplifiers were sealed inside boxes.",
+      "purpose": "the trick"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "Instead every fan wore headphones, so the whole gig worked like a silent disco: ten songs, in about an hour.",
+      "purpose": "the gig"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "And it made Metallica the first act ever to play on all seven continents, all in the same year.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://www.guinnessworldrecords.com/news/2013/12/metallica-become-first-band-to-play-on-seven-continents-with-antarctica-gig-53609",
+    "https://en.wikipedia.org/wiki/Metallica"
+  ]
+}

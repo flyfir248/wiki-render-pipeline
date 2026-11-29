@@ -1,0 +1,65 @@
+{
+  "core_message": "In 1911 Cal Rodgers flew coast to coast in the Vin Fiz, named after a grape soda, taking 84 days with dozens of stops and crashes; only a few pieces of the original plane made the whole trip.",
+  "mood": "playful",
+  "title": "The 84-Day Flight Across America",
+  "description": "On 17 September 1911 Calbraith Perry Rodgers took off from Sheepshead Bay in Brooklyn, New York, in a Wright Model EX biplane called the Vin Fiz, after a grape soda that sponsored him. He was chasing a $50,000 prize from William Randolph Hearst for crossing the US in under 30 days. A three-car special train followed with spare parts and mechanics. He made around 70 to 75 stops and crashed many times (one count says 16). He reached Pasadena on 5 November, 19 days past the prize deadline, and finished at Long Beach on 10 December 1911, 84 days after setting off, taxiing into the Pacific. Only a few pieces of the original plane made the entire trip. The Vin Fiz is now at the Smithsonian's National Air and Space Museum.\n\nSources: Wikipedia, Calbraith Perry Rodgers; Wikipedia, Vin Fiz Flyer.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "cal rodgers",
+    "vin fiz",
+    "first transcontinental flight",
+    "wright brothers",
+    "aviation history",
+    "1911",
+    "history shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "84 DAYS",
+  "thumbnail_kicker": "USA, 1911",
+  "thumbnail_query": "old biplane flying over a steam train",
+  "comment_question": "Would you have kept going after the tenth crash?",
+  "series": "On This Day",
+  "blender": "vin-fiz-flight",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "In 1911, a man flew all the way across America in a plane named after a grape soda. It took him eighty-four days.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "Cal Rodgers took off from Brooklyn in September, chasing a fifty-thousand-dollar prize for crossing the country in under thirty days.",
+      "purpose": "the prize"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "A special train chased him the whole way, carrying spare parts and mechanics to keep the little biplane going.",
+      "purpose": "the train"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "He needed it. He made around seventy stops and crashed again and again, and each time the crew rebuilt the plane.",
+      "purpose": "the crashes"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "He reached Pasadena in November, to a huge crowd, but nineteen days too late for the prize.",
+      "purpose": "too late"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "He finished on the tenth of December at Long Beach, rolling into the Pacific. Only a few pieces of the original plane made the whole trip.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Calbraith_Perry_Rodgers",
+    "https://en.wikipedia.org/wiki/Vin_Fiz_Flyer"
+  ]
+}

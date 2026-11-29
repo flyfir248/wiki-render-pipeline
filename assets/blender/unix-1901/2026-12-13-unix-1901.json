@@ -1,0 +1,65 @@
+{
+  "core_message": "Many computers count time as seconds since 1970 in a signed 32-bit number, which runs out on 19 January 2038 and wraps round to 13 December 1901.",
+  "mood": "playful",
+  "title": "Why Computers Think It Could Be 1901",
+  "description": "Unix time counts the seconds since 00:00:00 UTC on 1 January 1970. Stored as a signed 32-bit integer, the largest value is 2,147,483,647, which is 03:14:07 UTC on 19 January 2038. One second later the number overflows to -2,147,483,648, which reads as 20:45:52 UTC on 13 December 1901 - the earliest moment such a clock can show. This is the Year 2038 problem. Older 32-bit systems are affected, including some file systems and old phones; the fix is a 64-bit time value, now used by Linux (including 32-bit systems since kernel 5.6), the BSDs and others.\n\nSources: Wikipedia, Year 2038 problem.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "year 2038 problem",
+    "unix time",
+    "y2k38",
+    "computer bug",
+    "32 bit",
+    "programming",
+    "tech history",
+    "tech shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "BACK TO 1901",
+  "thumbnail_kicker": "13 Dec 1901",
+  "thumbnail_query": "old street with gas lamps and a computer screen",
+  "comment_question": "Did you know about the 2038 bug?",
+  "series": "On This Day",
+  "blender": "unix-1901",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "To millions of computers, the earliest moment in history is a quarter to nine on the night of the thirteenth of December 1901.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "That's because many computers tell the time by counting the seconds since the first of January 1970.",
+      "purpose": "the count"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "On older systems that count is kept in a thirty-two bit number, and the biggest it can hold is about two point one billion.",
+      "purpose": "the limit"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "That runs out at fourteen minutes past three in the morning, on the nineteenth of January 2038.",
+      "purpose": "the deadline"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "One second later, the count flips to the most negative number it can hold, and the clock jumps back to December 1901.",
+      "purpose": "the flip"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "The fix is a bigger, sixty-four bit counter, which most new systems already use. That one lasts for billions of years.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Year_2038_problem"
+  ]
+}

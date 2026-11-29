@@ -1,0 +1,43 @@
+{
+ "fps": 30,
+ "source": "Three.js 0.186.1 (wbt_kit.js, page vinfiz.js), rendered in a cloud container on SwiftShader at 720x1280; all models procedural; every clip passed wbt_frame_qc (short profile) and the density gate",
+ "thumbnail": "thumb.jpg",
+ "shots": [
+  {
+   "id": "A01",
+   "file": "A01.mp4",
+   "duration": 7.0,
+   "what": "hook: the Vin Fiz biplane over Midwest farmland, the support train below, windmill, crows"
+  },
+  {
+   "id": "A02",
+   "file": "A02.mp4",
+   "duration": 7.0,
+   "what": "the start: take-off at Sheepshead Bay, Brooklyn, crowds waving hats, grandstand, bandstand"
+  },
+  {
+   "id": "A03",
+   "file": "A03.mp4",
+   "duration": 7.0,
+   "what": "the train: the hangar car with VIN FIZ on its side, the plane flying above, prairie line"
+  },
+  {
+   "id": "A04",
+   "file": "A04.mp4",
+   "duration": 7.0,
+   "what": "the crashes: mechanics carrying a new wing to the wreck, watchers, horse and cart, dog"
+  },
+  {
+   "id": "A05",
+   "file": "A05.mp4",
+   "duration": 7.0,
+   "what": "Pasadena: the landing at Tournament Park, palms, crowds, mounted policeman"
+  },
+  {
+   "id": "A06",
+   "file": "A06.mp4",
+   "duration": 7.0,
+   "what": "payoff: Long Beach, the plane rolling into the surf, bathing machines, crowds"
+  }
+ ]
+}

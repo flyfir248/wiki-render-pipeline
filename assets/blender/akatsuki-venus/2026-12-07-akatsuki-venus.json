@@ -1,0 +1,64 @@
+{
+  "core_message": "Japan's Akatsuki probe missed its orbit around Venus in 2010, circled the Sun for five years, and got in on 7 December 2015 using small steering thrusters never rated for the job.",
+  "mood": "curious",
+  "title": "The Probe That Missed Venus, Then Waited",
+  "description": "Akatsuki, a Japanese probe of about 518 kg, launched from Tanegashima in May 2010. When it reached Venus in December 2010 its main engine fired for less than three minutes and stopped; the likely cause was salt deposits jamming a valve, which damaged the engine's nozzle. It sailed past Venus into an orbit around the Sun, 203 days long. On 7 December 2015, five years later, controllers fired four small hydrazine attitude-control thrusters for 20 minutes, a burn they were not rated for, and Akatsuki entered orbit around Venus. It went on to study Venus's atmosphere, whose clouds race round the planet at about 300 km/h.\n\nSources: Wikipedia, Akatsuki (spacecraft).\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "akatsuki",
+    "venus",
+    "jaxa",
+    "space probe",
+    "venus orbit",
+    "space history",
+    "space shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "FIVE YEARS LATE",
+  "thumbnail_kicker": "Venus, 2015",
+  "thumbnail_query": "space probe in front of yellow clouds",
+  "comment_question": "Would you have given up after the first miss?",
+  "series": "On This Day",
+  "blender": "akatsuki-venus",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "In December 2015, a Japanese probe finally slipped into orbit around Venus, five years late, using engines that were never meant for the job.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "It was called Akatsuki. It launched from Tanegashima island in May 2010, a box about half a tonne in weight, built to study Venus's weather.",
+      "purpose": "the probe"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "But when it arrived that December, its main engine fired for less than three minutes and cut out. A jammed valve had likely wrecked the nozzle.",
+      "purpose": "the miss"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "Instead of orbiting Venus, it drifted off around the Sun. On the ground, engineers kept in touch and spent five years planning a second chance.",
+      "purpose": "the wait"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "On the seventh of December 2015, they fired four tiny steering thrusters, never rated for this, for twenty minutes.",
+      "purpose": "the second try"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "It worked. Akatsuki went on to watch Venus's clouds, which race round the planet at about three hundred kilometres an hour.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Akatsuki_(spacecraft)"
+  ]
+}

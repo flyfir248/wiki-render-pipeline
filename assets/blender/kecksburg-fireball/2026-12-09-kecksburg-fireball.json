@@ -1,0 +1,65 @@
+{
+  "core_message": "On 9 December 1965 a fireball seen across six US states and Canada came down near Kecksburg, Pennsylvania; officials said meteor, locals described an acorn-shaped object, and the records were later lost.",
+  "mood": "tense",
+  "title": "The Fireball That Fell on Kecksburg",
+  "description": "Late in the afternoon of 9 December 1965, a bright fireball was seen over six US states and over Detroit-Windsor in Canada. Residents of Kecksburg, Pennsylvania, about 30 miles southeast of Pittsburgh, reported something falling into the woods, with vibrations, a thump and blue smoke. The Army and the State Police roped the area off; searchers said they found nothing, and the Air Force and astronomers concluded it was a meteor. Some residents later said (in a 1990 TV episode) they saw an acorn-shaped object about the size of a Volkswagen Beetle with writing like hieroglyphs; these are unverified claims. In 2005 NASA said experts had concluded it was fragments of a Soviet satellite but that the records had been lost; a 2007 freedom-of-information case got NASA to search, and two boxes of papers were missing. A prop of the object from the TV episode is on display in the village.\n\nSources: Wikipedia, Kecksburg UFO incident.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "kecksburg",
+    "kecksburg ufo",
+    "ufo",
+    "fireball",
+    "pennsylvania",
+    "unsolved mysteries",
+    "1965",
+    "mystery shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "WHAT FELL?",
+  "thumbnail_kicker": "Pennsylvania, 1965",
+  "thumbnail_query": "glowing acorn shaped object in a dark forest",
+  "comment_question": "Meteor, satellite or something else?",
+  "series": "On This Day",
+  "blender": "kecksburg-fireball",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "On the ninth of December 1965, a fireball streaked across the sky, seen over six US states and in Canada.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "In the village of Kecksburg, Pennsylvania, people said something came down in the woods, with a thump and a cloud of blue smoke.",
+      "purpose": "the landing"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "The Army and the state police roped off the woods. Officials said it was a meteor, and the searchers said they found nothing.",
+      "purpose": "the cordon"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "But some locals later said they saw an acorn-shaped object, the size of a Beetle car, with markings like hieroglyphs.",
+      "purpose": "the claim"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "Decades later, NASA said it was probably parts of a Soviet satellite. But it said the records had been lost.",
+      "purpose": "the records"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "Today a giant model acorn stands in Kecksburg. Nobody has ever shown what really fell.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident"
+  ]
+}

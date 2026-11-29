@@ -1,0 +1,65 @@
+{
+  "core_message": "On 12 December 1901 Marconi flew a kite antenna on Signal Hill in Newfoundland and said he heard the Morse letter S sent from Cornwall, about 3,500 km away.",
+  "mood": "curious",
+  "title": "The Kite That Heard Across the Atlantic",
+  "description": "On 12 December 1901 Guglielmo Marconi reported receiving radio signals across the Atlantic. The transmitter was his station at Poldhu in Cornwall, which sent the Morse letter S (three dots) again and again. The receiver was a temporary station at Signal Hill, St John's, Newfoundland, about 2,200 miles (3,500 km) away, with an antenna wire held up by a kite. There was no automatic record: Marconi and his assistant listened through a telephone receiver. Technical historians have since questioned whether he really heard Poldhu, given the wavelength and daytime conditions. A granite obelisk at Poldhu marks the first transatlantic transmission.\n\nSources: Wikipedia, Guglielmo Marconi.\n\nAnimated 3D illustration made with Three.js; places, vehicles and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "marconi",
+    "radio history",
+    "signal hill",
+    "poldhu",
+    "transatlantic",
+    "morse code",
+    "1901",
+    "history shorts",
+    "weird but true",
+    "on this day"
+  ],
+  "thumbnail_text": "... = S",
+  "thumbnail_kicker": "Newfoundland, 1901",
+  "thumbnail_query": "kite with a long wire over a stormy hill",
+  "comment_question": "Do you think he really heard it?",
+  "series": "On This Day",
+  "blender": "marconi-kite",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "On the twelfth of December 1901, Guglielmo Marconi flew a kite in a gale in Newfoundland, to catch a message from across the ocean.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "Back in Cornwall, his station at Poldhu kept sending one letter in Morse code, over and over: the letter S, three dots.",
+      "purpose": "the sender"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "Many experts doubted radio could reach that far round the curve of the Earth. The gap was about three and a half thousand kilometres.",
+      "purpose": "the doubt"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "On Signal Hill, the kite lifted a long copper wire high into the wind, as an antenna.",
+      "purpose": "the kite"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "There was no recorder. Marconi pressed a telephone earpiece to his ear, and said he heard it: dot, dot, dot.",
+      "purpose": "the moment"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "Some historians still doubt he really heard Cornwall that day. But a stone monument at Poldhu marks the spot where the signal began.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+  ]
+}

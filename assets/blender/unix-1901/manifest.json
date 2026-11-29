@@ -1,0 +1,43 @@
+{
+ "fps": 30,
+ "source": "Three.js 0.186.1 (wbt_kit.js, page unix1901.js), rendered in a cloud container on SwiftShader at 720x1280; all models procedural; every clip passed wbt_frame_qc (short profile) and the density gate",
+ "thumbnail": "thumb.jpg",
+ "shots": [
+  {
+   "id": "A01",
+   "file": "A01.mp4",
+   "duration": 7.0,
+   "what": "hook: a city street at 20:45, 13 Dec 1901, the street clock, gas lamps, horse cab, shops"
+  },
+  {
+   "id": "A02",
+   "file": "A02.mp4",
+   "duration": 7.0,
+   "what": "the count: a 1970 computer room, the counter ticking up from zero, tape reels spinning"
+  },
+  {
+   "id": "A03",
+   "file": "A03.mp4",
+   "duration": 7.0,
+   "what": "the limit: a server room, the ten-drum counter reading 2147483607 and creeping up"
+  },
+  {
+   "id": "A04",
+   "file": "A04.mp4",
+   "duration": 7.0,
+   "what": "the deadline: a city tower screen showing 03:14:07, 19 JAN 2038, trams and drones"
+  },
+  {
+   "id": "A05",
+   "file": "A05.mp4",
+   "duration": 7.0,
+   "what": "the flip: the counter rolls to (-)2147483648, the calendar flips to 1901, lamps flash, papers fly"
+  },
+  {
+   "id": "A06",
+   "file": "A06.mp4",
+   "duration": 7.0,
+   "what": "payoff: a bright data hall with a very long 64-bit counter, engineers, thumbs up"
+  }
+ ]
+}
