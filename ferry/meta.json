@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "ferry",
+  "query": "ferry",
+  "source": "sketchfab",
+  "uid": "sketchfab:7b0f363137e94d688db63da2b4e0b376",
+  "title": "Star Ferry",
+  "author": "chrisw225",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-7b0f363137e94d688db63da2b4e0b376",
+  "checked": "vision",
+  "triangles": 39974,
+  "bytes": 8654464,
+  "size": [
+    10.3058,
+    13.183,
+    32.223
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "large passenger ferry crossing the Channel",
+  "added": "2026-12-02T06:04:27+00:00"
+}
