@@ -39,7 +39,7 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
         R.poly([(410, 760), (690, 860), (690, 1080), (400, 1080)], A['sh'], smooth=False, grad=0.1)       # neck
         R.poly([(500, 960), (650, 960), (600, 1010)], A['sh2'], alpha=0.5)
         torso = [(60, 1700), (120, 1240), (260, 1080), (420, 1020), (560, 1050), (720, 1010), (900, 1090), (1000, 1250), (1040, 1700)]
-        if child: torso = [(200, 1700), (230, 1200), (330, 1040), (440, 990), (560, 1010), (680, 985), (800, 1050), (880, 1200), (900, 1700)]
+        if child: torso = [(220, 1700), (240, 1120), (330, 950), (440, 905), (560, 925), (680, 900), (800, 960), (870, 1120), (890, 1700)]
         elif age == 'teen': torso = [(130, 1700), (170, 1230), (290, 1070), (430, 1010), (560, 1040), (700, 1000), (860, 1080), (950, 1240), (980, 1700)]
         tm = R.poly(torso, jac, grad=0.22, light=light, streak=0.06)
         # far-side shadow on torso
@@ -49,7 +49,8 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
             L.hatch(tm, jac_hi, angle=-2, spacing=size * 0.06, width=size * 0.002, alpha=0.25)
         L.hatch(tm, LINE, angle=60, spacing=size * 0.02, width=size * 0.0015, alpha=0.10)
         # shirt collar + tie or open collar
-        R.poly([(430, 1000), (560, 1050), (690, 990), (650, 1250), (560, 1330), (470, 1240)], shirt, grad=0.1, light=light)
+        cdy = -85 if child else 0
+        R.poly([(430, 1000 + cdy), (560, 1050 + cdy), (690, 990 + cdy), (650, 1250 + cdy), (560, 1330 + cdy), (470, 1240 + cdy)], shirt, grad=0.1, light=light)
         if tie:
             R.poly([(540, 1060), (590, 1055), (605, 1100), (585, 1120), (545, 1118), (528, 1098)], tie, smooth=False)
             R.poly([(548, 1115), (585, 1115), (625, 1450), (570, 1520), (515, 1450)], tie, smooth=False, grad=0.2, light=light)
@@ -60,7 +61,7 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
             R.stroke([(650, 1250), (565, 1345), (640, 1520)], LINE, 5, 3, alpha=0.7)
             R.poly([(820, 1270), (900, 1255), (905, 1300), (825, 1310)], '#F2ECDF', smooth=False)   # pocket square
         else:
-            R.stroke([(430, 1000), (560, 1050), (690, 990)], LINE, 5, alpha=0.6)
+            R.stroke([(430, 1000 + cdy), (560, 1050 + cdy), (690, 990 + cdy)], LINE, 5, alpha=0.6)
             if o.get('braces'):
                 for xx in (380, 760): R.stroke([(xx, 1060), (xx + (30 if xx < 500 else -30), 1700)], o['braces'], 34)
             if o.get('vest'):
@@ -75,6 +76,9 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
             (820, 655), (815, 690), (828, 722), (812, 752), (802, 792), (808, 842 + jaw), (782, 885 + jaw), (720, 910 + jaw + jowl), (620, 905 + jaw + jowl),
             (500, 855 + jaw), (400, 765), (330, 650), (312, 520), (330, 380), (380, 260)]
     face = [(x, cy_(y)) for x, y in face]
+    if child:  # softer, rounder child face: pull the nose/brow profile in, fuller cheeks and jaw
+        face = [((x - 28) if (x > 790 and 380 < y < 700) else x, y) for x, y in face]
+        face = [((x - 30, y - 10) if (440 < x < 560 and y > 800) else (x, y)) for x, y in face]
     ear = [(x, cy_(y)) for x, y in ear]
     # back hair behind ear (mass)
     hair_back = [(290, 600), (262, 450), (285, 300), (350, 185), (470, 112), (610, 92), (730, 125), (800, 200), (815, 270)]
@@ -90,10 +94,11 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
     # cheek blush
     R.ell(660, cy_(640), 85, 50, A['blush'], alpha=0.55, rough=3, grad=0)
     # nose side shade + tip
-    R.poly([(792, 445), (765, 520), (752, 600), (790, cy_(652)), (835, cy_(648)), (808, 560)], A['sh'], alpha=0.75, clip=fm)
-    R.ell(850 + (8 if old else 0), cy_(612), 42 + (12 if old else 0) - (10 if child else 0), 38 + (8 if old else 0) - (8 if child else 0), A['skin'], grad=0.25, light=light, rough=0.6)
-    R.stroke([(800, cy_(650)), (835, cy_(658)), (868, cy_(645))], A['sh2'], 9, 5)
-    R.ell(818, cy_(640), 13, 8, A['sh2'], alpha=0.8, rough=0.3)   # nostril
+    ns = -27 if child else 0
+    R.poly([(792 + ns, 445), (765 + ns, 520), (752 + ns, 600), (790 + ns, cy_(652)), (835 + ns, cy_(648)), (808 + ns, 560)], A['sh'], alpha=0.75, clip=fm)
+    R.ell(850 + (8 if old else 0) - (26 if child else 0), cy_(612), 42 + (12 if old else 0) - (10 if child else 0), 38 + (8 if old else 0) - (8 if child else 0), A['skin'], grad=0.25, light=light, rough=0.6)
+    R.stroke([(800 + ns, cy_(650)), (835 + ns, cy_(658)), (868 + ns, cy_(645))], A['sh2'], 9, 5)
+    R.ell(818 + ns, cy_(640), 13, 8, A['sh2'], alpha=0.8, rough=0.3)   # nostril
     # hair
     hc, hh = A['hair'], A['hair_hi']
     if elder:
@@ -124,7 +129,7 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
     if expr == 'smile': eo *= 0.75
     if expr == 'surprise': eo = min(1.25, eo * 1.25)
     eyes = [(700, 470, 52, 1.0), (838, 466, 26, 0.55)]   # near, far
-    if child: eyes = [(700, 475, 58, 1.0), (838, 470, 30, 0.6)]
+    if child: eyes = [(695, 478, 66, 1.12), (826, 472, 32, 0.65)]
     for ex, ey, rx, fs in eyes:
         ry = 30 * eo * (1.15 if child else 1)
         if eo < 0.25:
@@ -192,8 +197,8 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
         R.stroke([(560, 870), (620, 925), (700, 945)], A['sh2'], 6, 2, alpha=0.6)
         R.ell(560, 420, 22, 14, '#C9876E', alpha=0.4, rough=2)   # age spot
     # line accents along profile (ref 2 look)
-    R.stroke([(760, 240), (800, 330), (808, 398)], LINE, 5, 2, alpha=0.6)
-    R.stroke([(845, cy_(565)), (885, cy_(615)), (868, cy_(645)), (820, cy_(655))], LINE, 5, 3, alpha=0.65)
+    R.stroke([(760, 240), (800, 330), (808 + ns, 398)], LINE, 5, 2, alpha=0.6)
+    R.stroke([(845 + ns, cy_(565)), (885 + ns, cy_(615)), (868 + ns, cy_(645)), (820 + ns, cy_(655))], LINE, 5, 3, alpha=0.65)
     R.stroke([(808, cy_(842 + jaw)), (782, cy_(885 + jaw)), (720, cy_(910 + jaw + jowl))], LINE, 5, 2, alpha=0.6)
     # warm rim light on lit profile
     R.stroke([(642, 182), (758, 244), (796, 330)], '#FFE2B8', 6, 1, alpha=0.6)
