@@ -1,0 +1,85 @@
+{
+ "name": "s9_7 Warren Buffett \u00b7 1930\u20132026 (title in edit)",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 5.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    5.0,
+    960,
+    540,
+    1.024
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "paper.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "painted paper"
+   ]
+  },
+  {
+   "src": "frame.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "title card panel (type set in edit)"
+   ]
+  },
+  {
+   "src": "props.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "pressed autumn leaf",
+    "fountain pen",
+    "reading glasses"
+   ],
+   "blur": 1.5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "color": "#FFF6E0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.45
+}

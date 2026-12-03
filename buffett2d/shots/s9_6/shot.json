@@ -1,0 +1,288 @@
+{
+ "name": "s9_6 A lifetime in one walk",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 13.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    13.0,
+    1200.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t1/bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "brick buildings x9",
+    "church steeple",
+    "elm trees x4",
+    "telephone poles x3",
+    "painted wall signs"
+   ]
+  },
+  {
+   "src": "../t1/mid.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "grocery storefront",
+    "striped awning",
+    "window produce",
+    "canned goods",
+    "barber pole",
+    "barber shop",
+    "hardware store",
+    "fruit crate stack",
+    "bench",
+    "man reading newspaper"
+   ]
+  },
+  {
+   "src": "../t1/car.png",
+   "layer": "MID",
+   "depth": 0.36,
+   "scale": 0.3,
+   "path": [
+    [
+     0,
+     2250,
+     770
+    ],
+    [
+     6,
+     1300,
+     770
+    ]
+   ],
+   "bob": [
+    -2,
+    3
+   ],
+   "objects": [
+    "1938 sedan"
+   ]
+  },
+  {
+   "src": "../t1/woman1.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.84,
+   "path": [
+    [
+     0,
+     1450,
+     679
+    ],
+    [
+     6,
+     1150,
+     679
+    ]
+   ],
+   "bob": [
+    -4,
+    1.7
+   ],
+   "objects": [
+    "woman with basket"
+   ]
+  },
+  {
+   "src": "../t1/woman2.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.82,
+   "path": [
+    [
+     0,
+     2150,
+     684
+    ],
+    [
+     6,
+     2420,
+     684
+    ]
+   ],
+   "bob": [
+    -4,
+    1.8
+   ],
+   "objects": [
+    "woman walking"
+   ]
+  },
+  {
+   "src": "../t1/bike.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.75,
+   "pos": [
+    2000,
+    830
+   ],
+   "objects": [
+    "bicycle"
+   ]
+  },
+  {
+   "src": "../t1/dog.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.8,
+   "pos": [
+    1290,
+    865
+   ],
+   "sway": [
+    2,
+    1.2
+   ],
+   "objects": [
+    "terrier"
+   ]
+  },
+  {
+   "src": "walk0.png",
+   "frames": [
+    "walk0.png",
+    "walk1.png",
+    "walk2.png",
+    "walk3.png",
+    "walk4.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    200,
+    200
+   ],
+   "path": [
+    [
+     0,
+     200,
+     200
+    ],
+    [
+     13,
+     1100,
+     200
+    ]
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.6,
+     1
+    ],
+    [
+     5.2,
+     2
+    ],
+    [
+     7.8,
+     3
+    ],
+    [
+     10.4,
+     4
+    ]
+   ],
+   "blinks": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "bob": [
+    6,
+    2.2
+   ],
+   "objects": [
+    "Warren walking through the decades"
+   ]
+  },
+  {
+   "src": "hedge.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -400,
+    760
+   ],
+   "objects": [
+    "garden hedge"
+   ],
+   "blur": 2.5
+  },
+  {
+   "src": "../t1/lamp.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1400,
+    -100
+   ],
+   "blur": 4,
+   "objects": [
+    "lamp post"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 16,
+   "color": "#C87A3A",
+   "drift": 200,
+   "life": 6
+  },
+  {
+   "kind": "shafts",
+   "x": 1700,
+   "angle": 30,
+   "count": 4,
+   "color": "#FFD9A0",
+   "opacity": 0.6
+  },
+  {
+   "kind": "haze",
+   "y": 700,
+   "height": 300,
+   "color": "#F6D0A0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

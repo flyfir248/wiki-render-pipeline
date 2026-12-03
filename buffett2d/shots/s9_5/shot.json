@@ -1,0 +1,149 @@
+{
+ "name": "s9_5 Omaha at dusk",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 14.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    840.0,
+    540,
+    1.0
+   ],
+   [
+    14.0,
+    1080.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.25,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "setting sun",
+    "far plains",
+    "evening clouds",
+    "first stars",
+    "distant hills"
+   ]
+  },
+  {
+   "src": "city0.png",
+   "frames": [
+    "city0.png",
+    "city1.png"
+   ],
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -190,
+    -80
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "objects": [
+    "office towers",
+    "bank tower",
+    "church spire",
+    "bridge over the river",
+    "river",
+    "streets",
+    "water tower",
+    "rail yard"
+   ]
+  },
+  {
+   "src": "car.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -200,
+    560
+   ],
+   "objects": [
+    "car heading home, headlights on"
+   ],
+   "path": [
+    [
+     0,
+     -200,
+     560
+    ],
+    [
+     14,
+     900,
+     560
+    ]
+   ]
+  },
+  {
+   "src": "tree.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -400,
+    -100
+   ],
+   "objects": [
+    "tree silhouette"
+   ],
+   "blur": 4,
+   "sway": [
+    0.6,
+    5
+   ]
+  },
+  {
+   "src": "rail.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -190,
+    860
+   ],
+   "objects": [
+    "overlook railing"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 250
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 400,
+   "color": "#F2A868",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.25
+}

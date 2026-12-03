@@ -1,0 +1,112 @@
+{
+ "name": "s9_4 The empty chair",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 13.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    13,
+    960,
+    540,
+    1.03
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s9_3/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "sunset window",
+    "Omaha skyline",
+    "framed newspaper clippings",
+    "carpet",
+    "door"
+   ]
+  },
+  {
+   "src": "chair.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    500,
+    120
+   ],
+   "objects": [
+    "empty leather chair"
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    860
+   ],
+   "objects": [
+    "desk",
+    "stack of books",
+    "reading glasses",
+    "red soda can (no logo)",
+    "folded newspaper",
+    "annual report"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -170,
+    -150
+   ],
+   "blur": 3,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": -20,
+   "count": 4,
+   "color": "#FFC890",
+   "opacity": 0.55
+  },
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    300,
+    100,
+    1900,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.42
+}

@@ -1,0 +1,128 @@
+{
+ "name": "s9_3 Passing the torch",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 13.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    13.0,
+    960,
+    540,
+    1.048
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "sunset window",
+    "Omaha skyline",
+    "open door",
+    "framed newspaper clippings",
+    "carpet"
+   ]
+  },
+  {
+   "src": "abel.png",
+   "layer": "MID",
+   "depth": 0.32,
+   "pos": [
+    0,
+    120
+   ],
+   "objects": [
+    "Greg Abel at the door (distant)"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "desk",
+    "annual reports",
+    "telephone",
+    "desk lamp",
+    "coat stand"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    900,
+    200
+   ],
+   "objects": [
+    "elderly Warren at the window"
+   ],
+   "blinks": [
+    2.5,
+    7.0,
+    11.0
+   ]
+  },
+  {
+   "src": "plant.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    1800,
+    350
+   ],
+   "objects": [
+    "potted plant"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": -20,
+   "count": 4,
+   "color": "#FFC890",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    700,
+    100,
+    1900,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.38
+}

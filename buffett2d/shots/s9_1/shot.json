@@ -1,0 +1,165 @@
+{
+ "name": "s9_1 May 2025: the announcement  [Dramatized]",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s8_2/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "big screen (blank)",
+    "stage lights",
+    "curtains",
+    "flower arrangements"
+   ]
+  },
+  {
+   "src": "warren0.png",
+   "frames": [
+    "warren0.png",
+    "warren1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    420,
+    -60
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.8,
+     1
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     2.0,
+     1
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     3.4,
+     1
+    ],
+    [
+     4.0,
+     0
+    ],
+    [
+     5.0,
+     1
+    ],
+    [
+     7.0,
+     0
+    ],
+    [
+     7.6,
+     1
+    ],
+    [
+     8.2,
+     0
+    ],
+    [
+     9.0,
+     1
+    ]
+   ],
+   "blinks": [
+    2.5,
+    6.5,
+    10.0
+   ],
+   "objects": [
+    "elderly Warren at the microphone"
+   ]
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    760
+   ],
+   "objects": [
+    "stage table",
+    "microphone",
+    "red soda can (no logo)",
+    "notes",
+    "box of peanut brittle",
+    "name card (blank)"
+   ]
+  },
+  {
+   "src": "audience.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -190,
+    560
+   ],
+   "objects": [
+    "audience silhouettes, some standing"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": 0,
+   "count": 3,
+   "color": "#FFF6D0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 200,
+   "height": 500,
+   "color": "#8EA8C8",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.06
+ },
+ "vignette": 0.4
+}
