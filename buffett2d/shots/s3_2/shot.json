@@ -1,0 +1,86 @@
+{
+ "name": "s3_2 The certificate",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    8.0,
+    980,
+    532,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "table.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -90,
+    -60
+   ],
+   "objects": [
+    "kitchen table wood"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "cert.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -60,
+    -40
+   ],
+   "objects": [
+    "Cities Service Preferred certificate (text added in edit)"
+   ]
+  },
+  {
+   "src": "props.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -60,
+    -40
+   ],
+   "objects": [
+    "fountain pen",
+    "coins",
+    "cup",
+    "saucer"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "color": "#FFF6DC",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

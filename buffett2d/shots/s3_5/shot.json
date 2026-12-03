@@ -1,0 +1,145 @@
+{
+ "name": "s3_5 Then it climbs",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    344.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s3_3/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -60
+   ],
+   "objects": [
+    "quotation board",
+    "columns",
+    "clock",
+    "rail and floor",
+    "brass lamps"
+   ]
+  },
+  {
+   "src": "../s3_3/clerks.png",
+   "layer": "MID",
+   "depth": 0.45,
+   "pos": [
+    -90,
+    -60
+   ],
+   "sway": [
+    0.6,
+    3
+   ],
+   "objects": [
+    "clerks",
+    "ladder"
+   ]
+  },
+  {
+   "src": "../s3_3/crowd.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -90,
+    560
+   ],
+   "objects": [
+    "crowd",
+    "hats",
+    "coats",
+    "newspapers",
+    "ticker",
+    "messenger boy"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    900,
+    640
+   ],
+   "objects": [
+    "small Warren looking up"
+   ]
+  },
+  {
+   "src": "../s3_3/rail.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -200,
+    880
+   ],
+   "blur": 3,
+   "objects": [
+    "brass railing"
+   ]
+  },
+  {
+   "src": "tape.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1500,
+    -260
+   ],
+   "objects": [
+    "ticker tape streamer"
+   ],
+   "blur": 2,
+   "sway": [
+    2,
+    2.5
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 40,
+   "color": "#F2EDE0",
+   "drift": 80,
+   "life": 5
+  },
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

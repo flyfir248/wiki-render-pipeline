@@ -1,0 +1,131 @@
+{
+ "name": "s3_3 The price falls",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.06
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -60
+   ],
+   "objects": [
+    "quotation board",
+    "columns",
+    "columns",
+    "rail and floor",
+    "clock"
+   ]
+  },
+  {
+   "src": "clerks.png",
+   "layer": "MID",
+   "depth": 0.45,
+   "pos": [
+    -90,
+    -60
+   ],
+   "objects": [
+    "clerks chalking prices",
+    "ladder"
+   ],
+   "sway": [
+    0.6,
+    3
+   ]
+  },
+  {
+   "src": "crowd.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -90,
+    560
+   ],
+   "objects": [
+    "men watching the board",
+    "hats",
+    "coats",
+    "newspapers",
+    "messenger boy"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    1150,
+    330
+   ],
+   "objects": [
+    "Warren worried"
+   ],
+   "blinks": [
+    4.0,
+    9.5
+   ]
+  },
+  {
+   "src": "rail.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -200,
+    880
+   ],
+   "objects": [
+    "brass railing"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 18,
+   "color": "#F2EDE0",
+   "drift": 60,
+   "life": 6
+  },
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

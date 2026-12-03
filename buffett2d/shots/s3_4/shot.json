@@ -1,0 +1,133 @@
+{
+ "name": "s3_4 Selling at forty",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s3_3/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -60
+   ],
+   "blur": 2,
+   "objects": [
+    "quotation board",
+    "columns",
+    "clock",
+    "rail and floor",
+    "windows"
+   ]
+  },
+  {
+   "src": "../s3_3/crowd.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -90,
+    560
+   ],
+   "blur": 1,
+   "objects": [
+    "men watching the board",
+    "hats",
+    "coats",
+    "newspapers",
+    "ticker",
+    "clerk"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    300,
+    330
+   ],
+   "objects": [
+    "Warren relieved"
+   ],
+   "blinks": [
+    2.0,
+    7.0
+   ]
+  },
+  {
+   "src": "broker.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    1050,
+    280
+   ],
+   "objects": [
+    "broker"
+   ],
+   "blinks": [
+    5.0
+   ]
+  },
+  {
+   "src": "../s3_3/rail.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -200,
+    880
+   ],
+   "blur": 3,
+   "objects": [
+    "brass railing"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": 10,
+   "count": 3,
+   "color": "#FFE2A8",
+   "opacity": 0.6
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

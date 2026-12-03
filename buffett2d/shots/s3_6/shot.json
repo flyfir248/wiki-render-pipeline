@@ -1,0 +1,104 @@
+{
+ "name": "s3_6 Patience",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    500,
+    1.0
+   ],
+   [
+    10,
+    960,
+    470,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t2/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -110,
+    -60
+   ],
+   "blur": 4,
+   "objects": [
+    "wallpaper",
+    "window at night",
+    "bookshelf"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    330,
+    -20
+   ],
+   "objects": [
+    "Warren thinking"
+   ],
+   "blinks": [
+    3.5,
+    8.0
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    900
+   ],
+   "objects": [
+    "desk",
+    "cup",
+    "newspaper"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -220,
+    -150
+   ],
+   "blur": 3,
+   "objects": [
+    "lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    100,
+    1100,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.4
+}
