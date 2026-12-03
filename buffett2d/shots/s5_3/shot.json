@@ -1,0 +1,119 @@
+{
+ "name": "s5_3 Seven partners, $105,000  [Dramatized]",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "striped wallpaper",
+    "window at dusk",
+    "family photos",
+    "floorboards",
+    "floor lamp"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "sofa",
+    "relatives seated",
+    "friends seated",
+    "radio on side table",
+    "rug",
+    "sideboard",
+    "a friend reading the agreement"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    1300,
+    60
+   ],
+   "objects": [
+    "young Warren explaining the partnership"
+   ],
+   "blinks": [
+    2.0,
+    6.5
+   ]
+  },
+  {
+   "src": "table.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    0,
+    760
+   ],
+   "objects": [
+    "coffee table",
+    "partnership papers",
+    "fountain pen",
+    "coffee cup"
+   ],
+   "blur": 2.5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 500,
+   "color": "#F0B868",
+   "opacity": 0.12
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    900,
+    100,
+    1700,
+    800
+   ],
+   "color": "#FFD890",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.04
+ },
+ "vignette": 0.32
+}

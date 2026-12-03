@@ -1,0 +1,193 @@
+{
+ "name": "s5_2 Buffett Partnership, run from a spare room",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 15.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    560,
+    1.0
+   ],
+   [
+    15,
+    940,
+    520,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t2/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -110,
+    -60
+   ],
+   "objects": [
+    "patterned wallpaper",
+    "window with blinds and night street",
+    "bookshelf of manuals",
+    "fedora on coat hook",
+    "wall calendar"
+   ]
+  },
+  {
+   "src": "../t2/hero0.png",
+   "frames": [
+    "../t2/hero0.png",
+    "../t2/hero1.png",
+    "../t2/hero2.png",
+    "../t2/hero3.png"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     3.0,
+     2
+    ],
+    [
+     3.4,
+     0
+    ],
+    [
+     3.8,
+     2
+    ],
+    [
+     4.2,
+     0
+    ],
+    [
+     8.0,
+     2
+    ],
+    [
+     8.4,
+     0
+    ],
+    [
+     8.8,
+     2
+    ],
+    [
+     9.4,
+     0
+    ],
+    [
+     12.5,
+     2
+    ],
+    [
+     13.0,
+     0
+    ]
+   ],
+   "blinks": [
+    1.5,
+    6.0,
+    11.0
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    180,
+    -60
+   ],
+   "scale": 1.1,
+   "objects": [
+    "young Warren writing in ledger"
+   ]
+  },
+  {
+   "src": "../t2/mid.png",
+   "layer": "MID",
+   "depth": 0.95,
+   "pos": [
+    -110,
+    120
+   ],
+   "objects": [
+    "wooden desk",
+    "adding machine",
+    "rotary telephone",
+    "coffee cup",
+    "pile of annual reports",
+    "file box",
+    "wastepaper basket"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -170,
+    -120
+   ],
+   "blur": 2.5,
+   "objects": [
+    "green banker's lamp"
+   ]
+  },
+  {
+   "src": "../t2/manuals.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    1640,
+    640
+   ],
+   "blur": 3.5,
+   "objects": [
+    "stack of manuals"
+   ],
+   "scale": 0.6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    100,
+    1100,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.5
+  },
+  {
+   "kind": "haze",
+   "y": 380,
+   "height": 380,
+   "color": "#E9A85A",
+   "opacity": 0.1
+  },
+  {
+   "kind": "shafts",
+   "x": 1560,
+   "angle": -35,
+   "count": 2,
+   "spread": 120,
+   "color": "#9FB8D0",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.38
+}

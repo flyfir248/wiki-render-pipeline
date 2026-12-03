@@ -90,7 +90,7 @@ s.layer('warren', war, 'HERO', 0.9, (1300, 600), ['young Warren arriving at Colu
 fg = new_layer(900, 1700, 'tree'); fg.rect(380, 0, 470, 1700, '#4A3828', grad=0.3, streak=0.2); [fg.ellipse(200 + k * 70, 120 + 40 * np.sin(k), 120, 80, '#5E703E') for k in range(8)]
 s.layer('tree', fg, 'FG', 1.5, (-350, -150), ['tree trunk'], blur=4)
 fg2 = new_layer(600, 400, 'pigeons'); [fg2.ellipse(80 + k * 120, 300 - (k % 2) * 30, 50, 30, '#8A8E96') for k in range(4)]
-s.layer('pigeons', fg2, 'FG', 1.3, (500, 880), ['pigeons'], blur=2)
+s.layer('pigeons', fg2, 'FG', 1.3, (500, 700), ['pigeons'], blur=2)
 s.atmo = [dict(kind='birds', count=8, y=220), dict(kind='leaves', count=10, color='#B08A3A', drift=200, life=6), dict(kind='haze', y=600, height=300, color='#F2E6CC', opacity=0.12)]
 s.save()
 

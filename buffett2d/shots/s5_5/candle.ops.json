@@ -1,0 +1,1 @@
+{"W": 500, "H": 900, "name": "candle", "objects": [], "ops": [{"op": "poly", "pts": [[200, 300], [270, 300], [270, 900], [200, 900]], "col": "#F2EDE0", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "streak": 0.0, "clip": null, "id": 1}, {"op": "ellipse", "c": [235, 280], "r": [26, 46], "col": "#FFD070", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 2}]}

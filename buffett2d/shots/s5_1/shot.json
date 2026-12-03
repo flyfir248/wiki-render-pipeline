@@ -1,0 +1,149 @@
+{
+ "name": "s5_1 Back home to Omaha, 1956",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    852.0,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1068.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "neighbour house 0",
+    "neighbour house 1",
+    "neighbour house 2",
+    "neighbour house 3",
+    "neighbour house 4",
+    "front lawns",
+    "distant water tower"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -140
+   ],
+   "objects": [
+    "the Buffett house (stucco, gabled)",
+    "elm trees",
+    "sidewalk",
+    "street",
+    "car in the driveway",
+    "neighbour with a hat",
+    "child on the sidewalk",
+    "telephone pole",
+    "picket fence"
+   ],
+   "sway": [
+    0.3,
+    5
+   ]
+  },
+  {
+   "src": "warrenwalk.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    1050,
+    300
+   ],
+   "objects": [
+    "young Warren walking home with a briefcase"
+   ],
+   "path": [
+    [
+     0,
+     700,
+     200
+    ],
+    [
+     10,
+     980,
+     200
+    ]
+   ]
+  },
+  {
+   "src": "mailbox.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1650,
+    380
+   ],
+   "objects": [
+    "mailbox"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -150,
+    -120
+   ],
+   "objects": [
+    "overhanging branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1,
+    4
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 10,
+   "color": "#B08A3A",
+   "drift": 200,
+   "life": 6
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 220
+  },
+  {
+   "kind": "haze",
+   "y": 700,
+   "height": 300,
+   "color": "#F4E8CC",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
