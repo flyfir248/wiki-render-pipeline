@@ -218,7 +218,7 @@ def assemble(out=None):
     out = out or f'{CUT}/picture.mp4'; tl = json.load(open(f'{CUT}/timeline.json')); shots = tl['shots']; total = tl['total']
     N = int(round(total * FPS))
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-tune', 'grain', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     rng = np.random.default_rng(7); grain = (rng.normal(0, 1, (H + 64, W + 64)).astype(np.float32))
     grain = np.asarray(Image.fromarray(((grain * 18) + 128).clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.7))).astype(np.float32) - 128
     caps = {}
@@ -258,7 +258,8 @@ def assemble(out=None):
         for s, (im, a, b) in drama.items():
             if a - 0.5 <= t <= b + 0.5: fr = over(fr, im, W - 290, 40, fade(t, a, b))
         if title[1] - 0.8 <= t <= title[2] + 0.8: fr = over(fr, title[0], 0, 0, fade(t, title[1], title[2], 0.8))
-        ox, oy = rng.integers(0, 64, 2); fr += grain[oy:oy + H, ox:ox + W, None] * 0.55
+        if f % 2 == 0: ox, oy = rng.integers(0, 64, 2)
+        fr += grain[oy:oy + H, ox:ox + W, None] * 0.35
         enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
         if f % 1200 == 0: print(f'{t:.0f}s / {total:.0f}s', flush=True)
     for r in readers.values(): r.close()
