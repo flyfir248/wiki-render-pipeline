@@ -1,0 +1,85 @@
+{
+ "name": "s6_3 BERKSHIRE HATHAWAY sign (lettered in edit)",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    980,
+    532,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "weathered brick wall"
+   ],
+   "blur": 1.0
+  },
+  {
+   "src": "sign.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    60,
+    300
+   ],
+   "objects": [
+    "weathered company sign (letters in edit)"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "gas lamp bracket",
+    "drainpipe",
+    "ivy"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

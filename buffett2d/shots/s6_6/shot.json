@@ -1,0 +1,139 @@
+{
+ "name": "s6_6 From one mill to many businesses",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 15.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    15.0,
+    960,
+    372.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "golden hills",
+    "sunset sky",
+    "distant town",
+    "river",
+    "grain elevator"
+   ]
+  },
+  {
+   "src": "businesses.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "the old mill",
+    "insurance office",
+    "candy shop",
+    "furniture store",
+    "newspaper office",
+    "railroad",
+    "freight train",
+    "fields"
+   ]
+  },
+  {
+   "src": "tree.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -250,
+    100
+   ],
+   "objects": [
+    "oak tree"
+   ],
+   "blur": 3,
+   "sway": [
+    0.6,
+    5
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    950,
+    360
+   ],
+   "objects": [
+    "Warren looking out over his businesses"
+   ]
+  },
+  {
+   "src": "grass.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -190,
+    360
+   ],
+   "objects": [
+    "tall grass"
+   ],
+   "blur": 4,
+   "sway": [
+    1.5,
+    3
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 8,
+   "y": 220
+  },
+  {
+   "kind": "haze",
+   "y": 500,
+   "height": 400,
+   "color": "#F8D8A8",
+   "opacity": 0.18
+  },
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    200,
+    1920,
+    900
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

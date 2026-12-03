@@ -1,0 +1,148 @@
+{
+ "name": "s6_1 Berkshire Hathaway, New Bedford, 1962",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    400.0,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "rolling hills",
+    "far woods",
+    "mill-town houses",
+    "church steeple",
+    "railway bridge"
+   ]
+  },
+  {
+   "src": "mill.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -130
+   ],
+   "objects": [
+    "brick textile mill",
+    "mill annex",
+    "smokestacks",
+    "mill yard",
+    "river",
+    "mill workers",
+    "delivery truck",
+    "water tower"
+   ]
+  },
+  {
+   "src": "warrenwalk.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    850,
+    400
+   ],
+   "objects": [
+    "young Warren arriving at the mill gate"
+   ],
+   "path": [
+    [
+     0,
+     850,
+     330
+    ],
+    [
+     10,
+     1000,
+     330
+    ]
+   ]
+  },
+  {
+   "src": "fence.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -190,
+    700
+   ],
+   "objects": [
+    "chain-link fence"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    1450,
+    -130
+   ],
+   "objects": [
+    "branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1,
+    4
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 500,
+   "height": 400,
+   "color": "#D8D0C4",
+   "opacity": 0.18
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 200
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    200,
+    0,
+    1800,
+    400
+   ],
+   "color": "#C8C0B4",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.02,
+  "saturation": 0.9
+ },
+ "vignette": 0.25
+}

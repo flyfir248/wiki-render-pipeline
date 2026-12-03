@@ -1,0 +1,112 @@
+{
+ "name": "s6_2 A dying textile business",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1200.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "tall factory windows",
+    "iron columns",
+    "worn floorboards",
+    "overhead line shafts"
+   ]
+  },
+  {
+   "src": "looms.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -80
+   ],
+   "objects": [
+    "looms",
+    "cloth on the looms",
+    "belt wheels",
+    "loom workers",
+    "bobbin racks",
+    "cotton bales"
+   ]
+  },
+  {
+   "src": "foreman.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    300,
+    -80
+   ],
+   "objects": [
+    "mill foreman checking cloth"
+   ]
+  },
+  {
+   "src": "cart.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    1350,
+    640
+   ],
+   "objects": [
+    "bobbin cart"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 500,
+   "angle": 25,
+   "count": 5,
+   "color": "#FFF6E0",
+   "opacity": 0.75
+  },
+  {
+   "kind": "dust",
+   "count": 120,
+   "box": [
+    0,
+    0,
+    1920,
+    1000
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.04,
+  "saturation": 0.88
+ },
+ "vignette": 0.25
+}

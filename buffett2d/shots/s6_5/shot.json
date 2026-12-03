@@ -1,0 +1,138 @@
+{
+ "name": "s6_5 Insurance float",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 13.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.06
+   ],
+   [
+    13.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "office windows",
+    "wall clock",
+    "notice board",
+    "coat rack",
+    "ceiling lights"
+   ]
+  },
+  {
+   "src": "clerks.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -190,
+    -60
+   ],
+   "objects": [
+    "clerks at desks",
+    "premium cards",
+    "typewriters",
+    "filing trays",
+    "adding machines",
+    "in-trays",
+    "telephones",
+    "desk lamps"
+   ]
+  },
+  {
+   "src": "float.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    -190,
+    -80
+   ],
+   "objects": [
+    "premiums flowing into the float pipe"
+   ],
+   "path": [
+    [
+     0,
+     -190,
+     -80
+    ],
+    [
+     13,
+     -260,
+     -80
+    ]
+   ]
+  },
+  {
+   "src": "cab.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    -200,
+    500
+   ],
+   "objects": [
+    "filing cabinet"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "plant.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1650,
+    520
+   ],
+   "objects": [
+    "potted plant"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 500,
+   "color": "#F2EDE0",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

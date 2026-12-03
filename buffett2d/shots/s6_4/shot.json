@@ -1,0 +1,116 @@
+{
+ "name": "s6_4 Taking control, 1965",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.054
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "window onto the mill",
+    "wood panelling",
+    "shelves of ledgers",
+    "wall calendar"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    250,
+    -40
+   ],
+   "objects": [
+    "Warren reading the mill accounts"
+   ],
+   "blinks": [
+    2.5,
+    7.5,
+    10.5
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    880
+   ],
+   "objects": [
+    "desk",
+    "open accounts ledger",
+    "stack of ledgers",
+    "telephone",
+    "coffee cup",
+    "cloth sample"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -170,
+    -150
+   ],
+   "blur": 3,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": -25,
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    600,
+    100,
+    1900,
+    900
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
