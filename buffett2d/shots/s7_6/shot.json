@@ -1,0 +1,171 @@
+{
+ "name": "s7_6 Compounding",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 25.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    600,
+    1.12
+   ],
+   [
+    25,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "rolling hills",
+    "sunset sky",
+    "distant farm",
+    "far trees",
+    "river"
+   ]
+  },
+  {
+   "src": "ground.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "meadow",
+    "wildflowers",
+    "stone wall",
+    "path",
+    "fence",
+    "rabbits",
+    "picnic basket",
+    "stack of annual reports",
+    "butterflies"
+   ]
+  },
+  {
+   "src": "tree0.png",
+   "frames": [
+    "tree0.png",
+    "tree1.png",
+    "tree2.png",
+    "tree3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    100,
+    -320
+   ],
+   "objects": [
+    "the tree of compounding (sapling to giant)"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     18,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    950,
+    250
+   ],
+   "objects": [
+    "middle-aged Warren reading under the tree"
+   ]
+  },
+  {
+   "src": "grass.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -190,
+    420
+   ],
+   "objects": [
+    "tall grass"
+   ],
+   "blur": 4,
+   "sway": [
+    1.5,
+    3
+   ]
+  },
+  {
+   "src": "branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -200,
+    -20
+   ],
+   "objects": [
+    "overhanging branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1,
+    4
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 20,
+   "color": "#C8963A",
+   "drift": 220,
+   "life": 6
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 200
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#F8D8A8",
+   "opacity": 0.15
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

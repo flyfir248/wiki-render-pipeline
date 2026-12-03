@@ -1,0 +1,110 @@
+{
+ "name": "s7_4 Furniture, candy, and more",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    864.0,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1056.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "furniture store",
+    "candy shop",
+    "striped awning",
+    "sky",
+    "neighbouring roofs"
+   ]
+  },
+  {
+   "src": "windows.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "sofa in the window",
+    "armchair",
+    "lamps",
+    "candy boxes",
+    "candy jars",
+    "awning",
+    "sidewalk"
+   ]
+  },
+  {
+   "src": "shoppers.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "customers going in and out"
+   ]
+  },
+  {
+   "src": "bench.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1500,
+    650
+   ],
+   "objects": [
+    "street bench"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    300,
+    1920,
+    1000
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 150
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

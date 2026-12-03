@@ -1,0 +1,86 @@
+{
+ "name": "s7_2 Everyday brands",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    8.0,
+    980,
+    532,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "shelves of goods"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "card.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -190,
+    -60
+   ],
+   "objects": [
+    "charge card passed between hands (generic)"
+   ]
+  },
+  {
+   "src": "counter.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -190,
+    820
+   ],
+   "objects": [
+    "shop counter",
+    "till",
+    "candy jar",
+    "receipt pad"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,136 @@
+{
+ "name": "s7_3 A railroad across America",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    1260.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "distant prairie",
+    "big sky",
+    "farmhouse",
+    "grain elevators",
+    "windmill"
+   ]
+  },
+  {
+   "src": "train.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "freight train crossing the plains"
+   ],
+   "path": [
+    [
+     0,
+     -190,
+     -100
+    ],
+    [
+     12,
+     -600,
+     -100
+    ]
+   ]
+  },
+  {
+   "src": "mid2.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -190,
+    -60
+   ],
+   "objects": [
+    "haystacks",
+    "dirt road",
+    "pickup truck",
+    "fence",
+    "cattle",
+    "barn",
+    "silo",
+    "mailbox",
+    "crows"
+   ]
+  },
+  {
+   "src": "grass.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -190,
+    700
+   ],
+   "objects": [
+    "prairie grass"
+   ],
+   "blur": 4,
+   "sway": [
+    1.5,
+    3
+   ]
+  },
+  {
+   "src": "post.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    1600,
+    200
+   ],
+   "objects": [
+    "fence post"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 200
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#F4E6C4",
+   "opacity": 0.15
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

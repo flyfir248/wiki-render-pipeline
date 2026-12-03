@@ -1,0 +1,111 @@
+{
+ "name": "s7_5 Apple: a modern bet",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.048
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "glass facade",
+    "ceiling lights",
+    "polished floor",
+    "street outside",
+    "trees outside"
+   ]
+  },
+  {
+   "src": "tables.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -80
+   ],
+   "objects": [
+    "wooden tables",
+    "phones on display",
+    "tablets",
+    "crowd of shoppers",
+    "staff in blue shirts",
+    "laptops"
+   ]
+  },
+  {
+   "src": "phone.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    700,
+    380
+   ],
+   "objects": [
+    "a hand holding a smartphone (generic)"
+   ]
+  },
+  {
+   "src": "display.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    -250,
+    830
+   ],
+   "objects": [
+    "display table edge"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 200,
+   "height": 600,
+   "color": "#FFFFFF",
+   "opacity": 0.12
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

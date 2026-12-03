@@ -1,0 +1,150 @@
+{
+ "name": "s7_1 Buying great brands",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1200.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "shopfront building 0",
+    "shopfront building 1",
+    "shopfront building 2",
+    "shopfront building 3",
+    "shopfront building 4",
+    "awnings"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "sidewalk",
+    "street",
+    "shoppers",
+    "shop window displays",
+    "street lamp",
+    "fire hydrant",
+    "bicycle"
+   ]
+  },
+  {
+   "src": "truck.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    500,
+    260
+   ],
+   "objects": [
+    "delivery truck with red soda crates (no logo)"
+   ]
+  },
+  {
+   "src": "driver.png",
+   "layer": "MID",
+   "depth": 0.95,
+   "pos": [
+    1500,
+    160
+   ],
+   "objects": [
+    "driver carrying a crate"
+   ],
+   "path": [
+    [
+     0,
+     1500,
+     160
+    ],
+    [
+     10,
+     1350,
+     160
+    ]
+   ]
+  },
+  {
+   "src": "crate.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    1500,
+    720
+   ],
+   "objects": [
+    "stacked crates"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "lamp.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -80,
+    -60
+   ],
+   "objects": [
+    "lamp post"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    1100,
+    700,
+    1700,
+    1000
+   ],
+   "color": "#C8C0B4",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#F4E8CC",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
