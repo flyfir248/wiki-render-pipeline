@@ -1,0 +1,205 @@
+{
+ "name": "T1 The boy who sold Coca-Cola, Omaha c.1940 (code-painted)",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 6.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    6,
+    1460,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -300,
+    -700
+   ],
+   "scale": 1.6,
+   "blur": 2.5,
+   "objects": [
+    "brick buildings",
+    "church steeple",
+    "elm trees",
+    "telephone poles and wires",
+    "painted wall signs"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -500,
+    -980
+   ],
+   "scale": 1.85,
+   "blur": 1.2,
+   "objects": [
+    "grocery storefront",
+    "striped awning",
+    "window produce",
+    "canned goods",
+    "barber pole",
+    "hardware store",
+    "fruit crate stack",
+    "bench with man reading"
+   ]
+  },
+  {
+   "src": "woman1.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "scale": 1.5,
+   "path": [
+    [
+     0,
+     1900,
+     370
+    ],
+    [
+     6,
+     1300,
+     370
+    ]
+   ],
+   "bob": [
+    -5,
+    1.7
+   ],
+   "blur": 1.2,
+   "objects": [
+    "woman with basket"
+   ]
+  },
+  {
+   "src": "dog.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "scale": 1.4,
+   "pos": [
+    1700,
+    760
+   ],
+   "sway": [
+    2,
+    1.2
+   ],
+   "blur": 1.2,
+   "objects": [
+    "terrier"
+   ]
+  },
+  {
+   "src": "kid0.png",
+   "frames": [
+    "kid0.png",
+    "kid1.png"
+   ],
+   "blinks": [
+    1.8,
+    4.6
+   ],
+   "layer": "HERO",
+   "depth": 1.0,
+   "path": [
+    [
+     0,
+     260,
+     -10
+    ],
+    [
+     6,
+     760,
+     -10
+    ]
+   ],
+   "bob": [
+    -10,
+    1.8
+   ],
+   "scale": 1.15,
+   "objects": [
+    "child Warren with six soda bottles"
+   ]
+  },
+  {
+   "src": "lamp.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    2300,
+    -120
+   ],
+   "scale": 1.1,
+   "blur": 4,
+   "objects": [
+    "lamp post"
+   ]
+  },
+  {
+   "src": "crate.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "scale": 1.4,
+   "pos": [
+    60,
+    780
+   ],
+   "blur": 5,
+   "objects": [
+    "soda crate"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": 28,
+   "count": 5,
+   "color": "#FFE2A0",
+   "opacity": 0.8
+  },
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    100,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.5
+  },
+  {
+   "kind": "leaves",
+   "count": 10,
+   "color": "#8A9A50",
+   "drift": 260,
+   "life": 5
+  }
+ ],
+ "grade": {
+  "contrast": 1.04
+ },
+ "vignette": 0.22
+}
