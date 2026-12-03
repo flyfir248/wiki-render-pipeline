@@ -1,0 +1,131 @@
+{
+ "name": "s4_4 Columbia University",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    640,
+    1.0
+   ],
+   [
+    10,
+    960,
+    500,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "domed library",
+    "colonnade",
+    "wide steps",
+    "campus hall 0",
+    "campus hall 1"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -130
+   ],
+   "objects": [
+    "students on the steps",
+    "lamp posts",
+    "briefcases",
+    "hats",
+    "newspaper stand",
+    "steps railing",
+    "flag pole",
+    "stacked books",
+    "bicycle rack"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    1300,
+    600
+   ],
+   "objects": [
+    "young Warren arriving at Columbia"
+   ],
+   "blinks": [
+    3.0,
+    7.5
+   ]
+  },
+  {
+   "src": "tree.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -350,
+    -150
+   ],
+   "objects": [
+    "tree trunk"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "pigeons.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    500,
+    880
+   ],
+   "objects": [
+    "pigeons"
+   ],
+   "blur": 2
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 8,
+   "y": 220
+  },
+  {
+   "kind": "leaves",
+   "count": 10,
+   "color": "#B08A3A",
+   "drift": 200,
+   "life": 6
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#F2E6CC",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,116 @@
+{
+ "name": "s4_5 Benjamin Graham teaches",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.042
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "tall windows",
+    "blackboard",
+    "balance-sheet figures in chalk",
+    "wall clock"
+   ]
+  },
+  {
+   "src": "graham_talk.png",
+   "frames": [
+    "graham_talk.png",
+    "graham_closed.png"
+   ],
+   "fps": 4,
+   "layer": "HERO",
+   "depth": 0.5,
+   "pos": [
+    900,
+    120
+   ],
+   "objects": [
+    "Benjamin Graham at the blackboard"
+   ]
+  },
+  {
+   "src": "students.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    520
+   ],
+   "objects": [
+    "students taking notes",
+    "wooden desks",
+    "notebooks",
+    "fountain pens",
+    "textbooks",
+    "coats on chairs"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "FG",
+   "depth": 1.2,
+   "pos": [
+    -250,
+    300
+   ],
+   "objects": [
+    "Warren in the front row (over-the-shoulder)"
+   ],
+   "blur": 2.5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": 20,
+   "count": 4,
+   "color": "#FFF0D0",
+   "opacity": 0.8
+  },
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

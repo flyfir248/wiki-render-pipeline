@@ -1,0 +1,129 @@
+{
+ "name": "s4_7 Working for Graham, New York 1954",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    1230.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "office windows",
+    "Manhattan towers",
+    "filing cabinets",
+    "ceiling fan"
+   ]
+  },
+  {
+   "src": "clerks.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -190,
+    -60
+   ],
+   "objects": [
+    "clerks at desks",
+    "desks",
+    "telephones",
+    "typewriter"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    100,
+    -40
+   ],
+   "objects": [
+    "Warren at Graham-Newman"
+   ],
+   "blinks": [
+    2.0,
+    6.5,
+    10.5
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    880
+   ],
+   "objects": [
+    "desk",
+    "Moody's manuals",
+    "ledger",
+    "telephone"
+   ]
+  },
+  {
+   "src": "cab.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    1650,
+    -60
+   ],
+   "objects": [
+    "filing cabinet"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1000,
+   "angle": 15,
+   "count": 4,
+   "color": "#FFF6E0",
+   "opacity": 0.7
+  },
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1920,
+    900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

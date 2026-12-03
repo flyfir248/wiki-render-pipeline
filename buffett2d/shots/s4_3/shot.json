@@ -1,0 +1,87 @@
+{
+ "name": "s4_3 Turned down",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    8.0,
+    980,
+    532,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "desk.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "desk wood"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "letter.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "rejection letter (no letterhead)",
+    "torn envelope"
+   ]
+  },
+  {
+   "src": "props.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "coffee cup",
+    "textbook",
+    "pencil"
+   ],
+   "blur": 1.5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

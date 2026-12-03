@@ -1,0 +1,1 @@
+{"W": 2300, "H": 1250, "name": "desk", "objects": ["desk wood"], "ops": [{"op": "poly", "pts": [[0, 0], [2300, 0], [2300, 1250], [0, 1250]], "col": "#5A3A22", "alpha": 1.0, "grad": 0.25, "light": [0, -1], "streak": 0.08, "clip": null, "id": 1}]}

@@ -1,0 +1,144 @@
+{
+ "name": "s4_1 University of Nebraska, 1950",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    840.0,
+    540,
+    1.0
+   ],
+   [
+    8.0,
+    1080.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "brick college hall 0",
+    "brick college hall 1",
+    "brick college hall 2",
+    "brick college hall 3",
+    "quad lawn"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -140
+   ],
+   "objects": [
+    "elm trees",
+    "paths",
+    "students walking",
+    "bicycles",
+    "books under arms",
+    "lamp posts",
+    "benches",
+    "bell tower",
+    "notice board"
+   ],
+   "sway": [
+    0.3,
+    4
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    1150,
+    330
+   ],
+   "objects": [
+    "young Warren with books, graduating senior"
+   ],
+   "blinks": [
+    2.0,
+    6.0
+   ]
+  },
+  {
+   "src": "bench.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1100,
+    700
+   ],
+   "objects": [
+    "bench"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -150,
+    -120
+   ],
+   "objects": [
+    "autumn branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1,
+    4
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 18,
+   "color": "#C8963A",
+   "drift": 220,
+   "life": 6
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 200
+  },
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    300,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
