@@ -96,11 +96,31 @@ for x in range(150, W, 520): mid.rect(x - 8, 560, x + 8, 980, '#2E3436'); mid.el
 mid.rect(1600, 820, 1900, 980, '#E9E2D2', grad=0.2); mid.rect(1900, 870, 2000, 980, '#E9E2D2'); [mid.ellipse(x, 985, 30, 30, '#1E1E20') for x in (1660, 1940)]; mid.tag('milk truck')
 person(mid, 1550, 980, 230, '#E9E2D2', hat='#E9E2D2'); mid.tag('milkman'); mid.tag('doorsteps')
 s.layer('mid', mid, 'MID', 0.75, (-150, -60))
-teen = new_layer(520, 560, 'teen')
-for x in (110, 400): teen.stroke([(x + 75 * np.cos(a), 450 + 75 * np.sin(a)) for a in np.linspace(0, 2 * np.pi, 22)], '#2E2A26', 7, smooth=False)
-teen.stroke([(110, 450), (210, 330), (360, 330), (400, 450)], '#2E4A6E', 10, smooth=False); teen.stroke([(210, 330), (250, 450), (110, 450)], '#2E4A6E', 10, smooth=False)
-person(teen, 260, 360, 330, '#8A6A44', hair='#6E4428'); teen.poly([(170, 160), (260, 150), (250, 260), (160, 250)], '#C9B48A', smooth=False)
-s.layer('teen', teen, 'HERO', 0.85, (0, 0), ['teen Warren cycling with newspaper bag'], path=[[0, 200, 520], [10, 1450, 520]], bob=[-3, 3])
+def bike_teen(k):
+    L = new_layer(700, 760, f'teen{k}'); A = AGE['teen']
+    wl, wr, wy, R = 150, 520, 640, 100
+    for x in (wl, wr):
+
+        L.stroke([(x + R * np.cos(a), wy + R * np.sin(a)) for a in np.linspace(0, 2 * np.pi, 40)], '#3A3430', 14, smooth=False)
+        for a in np.linspace(0, np.pi, 8, endpoint=False): L.stroke([(x - (R - 8) * np.cos(a + k * 0.2), wy - (R - 8) * np.sin(a + k * 0.2)), (x + (R - 8) * np.cos(a + k * 0.2), wy + (R - 8) * np.sin(a + k * 0.2))], '#8A8278', 2, smooth=False)
+        L.ellipse(x, wy, 14, 14, '#B9B2A4')
+    crank = (330, 640); seat = (290, 440); head = (480, 420)
+    for a_, b_ in ((crank, seat), (seat, head), (head, crank), (crank, (wl, wy)), (seat, (wl, wy))): L.stroke([a_, b_], '#2E4A6E', 16, 14, smooth=False)
+    L.stroke([head, (wr, wy)], '#2E4A6E', 14, 12, smooth=False); L.stroke([head, (470, 360), (430, 350)], '#3A3430', 10, smooth=False)
+    L.rect(250, 425, 330, 445, '#3A2A20')
+    ang = 0.6 + k * np.pi / 2
+    for side, col in ((0, '#3E4A5A'), (np.pi, '#4E5A6A')):
+        px, py = crank[0] + 55 * np.cos(ang + side), crank[1] + 55 * np.sin(ang + side)
+        knee = (px + 10, (seat[1] + py) / 2 - 40)
+        L.stroke([seat, knee, (px, py)], col, 34, 26)
+        L.ellipse(px + 18, py + 6, 28, 13, '#2A2018')
+    bust(L, 300, 210, 170, 'teen', expr='smile', look=(1, 0.1), outfit=dict(top='#8A6A44', top_hi='#A88658', shirt='#EFE6D2', vest='#6E5A44'))
+    L.stroke([(330, 330), (420, 345), (440, 352)], '#8A6A44', 26, 20); L.ellipse(445, 352, 16, 13, A['skin'])
+    L.poly([(170, 330), (330, 320), (340, 470), (180, 480)], '#C9B48A', smooth=False, grad=0.25, light=(1, -1)); L.stroke([(180, 335), (290, 296), (345, 302)], '#8A7A5A', 9, 7)
+    for r in range(3): L.rect(190 + r * 40, 300, 225 + r * 40, 335, '#ECE4D0')
+    L.tag('teen Warren cycling with newspaper bag')
+    return L
+s.frames(['teen0', 'teen1'], [bike_teen(0), bike_teen(1)], 'HERO', 0.85, (0, 0), ['teen Warren cycling with newspaper bag'], path=[[0, 150, 330], [10, 1400, 330]], bob=[-3, 3], fps=5)
 fg = new_layer(2400, 600, 'hedge'); [fg.ellipse(x, 400, 140, 160, ['#3E5A3A', '#4A6A44'][(x // 200) % 2]) for x in range(0, 2400, 200)]
 s.layer('hedge', fg, 'FG', 1.5, (-200, 760), ['hedge'], blur=4)
 lp = new_layer(220, 1300, 'lamp'); lp.rect(95, 160, 125, 1300, '#2E3436', grad=0.3, light=(1, 0)); lp.poly([(60, 160), (160, 160), (140, 60), (80, 60)], '#2E3436', smooth=False); lp.ellipse(110, 120, 30, 34, '#FFE0A0', alpha=0.9)

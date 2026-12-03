@@ -99,6 +99,10 @@ def render(man, out, stills=False, every=None):
     atmos = [Atmo(a, W, H, dur, rng) for a in man.get('atmo', [])]
     nframes = int(round(dur * fps))
     tmp = out + '.frames'; os.makedirs(tmp, exist_ok=True)
+    pipe = None
+    if not os.environ.get('B2D_STILLS'):
+        pipe = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-crf', '16', out], stdin=subprocess.PIPE)
+    vig = None
     counts = {}
     only = None
     if os.environ.get('B2D_STILLS'): only = {0, nframes // 2, nframes - 1}
@@ -124,6 +128,7 @@ def render(man, out, stills=False, every=None):
                     idx = base_idx
                     for bt in L['blinks']:
                         if bt <= t < bt + 0.12: idx = base_idx + L.get('blink_offset', 1)
+                if idx >= len(fr): idx = base_idx if 'blinks' in L else idx % len(fr)
                 src = fr[idx]
             a = img(src)
             pos = interp(L.get('path', []), t) if L.get('path') else np.array(L.get('pos', [0, 0]), float)
@@ -138,8 +143,13 @@ def render(man, out, stills=False, every=None):
             M[:, 2] = [ (pos[0] - (cx - W / 2) * d - W / 2) * z + W / 2, (pos[1] - (cy - H / 2) * d - H / 2) * z + H / 2 ]
             warped = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
             if L.get('blur'): warped = cv2.GaussianBlur(warped, (0, 0), L['blur'])
-            al = warped[..., 3:4] * L.get('opacity', 1.0)
-            frame[..., :3] = frame[..., :3] * (1 - al) + warped[..., :3] * L.get('opacity', 1.0)
+            op = L.get('opacity', 1.0)
+            if L.get('show'):
+                s0, s1 = L['show']; fd = L.get('fade', 0.4)
+                op *= float(np.clip(min((t - s0) / fd, (s1 - t) / fd), 0, 1))
+                if op <= 0: continue
+            al = warped[..., 3:4] * op
+            frame[..., :3] = frame[..., :3] * (1 - al) + warped[..., :3] * op
             if f in (0, nframes - 1):
                 cov = (warped[..., 3] > 0.5).mean()
                 if cov > 0: vis[L.get('layer', 'MID')] += L.get('objects', [L['src']])
@@ -147,13 +157,20 @@ def render(man, out, stills=False, every=None):
         if man.get('grade'):
             g = man['grade']; frame[..., :3] = np.clip((frame[..., :3] - 0.5) * g.get('contrast', 1) + 0.5 + g.get('lift', 0), 0, 1)
         if man.get('vignette'):
-            gy, gx = np.mgrid[0:H, 0:W].astype(np.float32)
-            v = ((gx / W - 0.5) ** 2 + (gy / H - 0.5) ** 2) * 2; frame[..., :3] *= (1 - man['vignette'] * v)[..., None]
+            if vig is None:
+                gy, gx = np.mgrid[0:H, 0:W].astype(np.float32)
+                vig = (1 - man['vignette'] * ((gx / W - 0.5) ** 2 + (gy / H - 0.5) ** 2) * 2)[..., None]
+            frame[..., :3] *= vig
         if f in (0, nframes - 1):
             vis['ATMO'] += [a['kind'] for a in man.get('atmo', [])]
             counts['first' if f == 0 else 'last'] = {k: len(v) for k, v in vis.items()}
-        Image.fromarray((np.clip(frame[..., :3], 0, 1) * 255).astype(np.uint8)).save(f'{tmp}/f{f:05d}.png')
-    if only is None: subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(fps), '-i', f'{tmp}/f%05d.png', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', out], check=True)
+        rgb = (np.clip(frame[..., :3], 0, 1) * 255).astype(np.uint8)
+        if pipe is not None: pipe.stdin.write(rgb.tobytes())
+        else: Image.fromarray(rgb).save(f'{tmp}/f{f:05d}.png')
+    if pipe is not None:
+        pipe.stdin.close(); pipe.wait()
+        try: os.rmdir(tmp)
+        except OSError: pass
     need = DENSITY[man.get('shot_size', 'wide')]; ok = True
     for which, c in counts.items():
         bad = [f'{k} {c[k]}<{need[k]}' for k in need if c[k] < need[k]]
