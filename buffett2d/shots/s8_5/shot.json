@@ -1,0 +1,81 @@
+{
+ "name": "s8_5 Bridge night",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.036
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "card table felt"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "cards.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -190,
+    -60
+   ],
+   "objects": [
+    "bridge cards fanned in an elderly hand"
+   ]
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "score pad",
+    "card deck",
+    "tea cup"
+   ],
+   "blur": 1.5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 0,
+   "height": 600,
+   "color": "#FFD890",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.45
+}

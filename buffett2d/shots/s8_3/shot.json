@@ -1,0 +1,126 @@
+{
+ "name": "s8_3 Still in the house he bought in 1958",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1170.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "neighbour houses",
+    "dusk sky",
+    "evening star",
+    "distant trees",
+    "street lights"
+   ]
+  },
+  {
+   "src": "house.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "the Buffett house (bought 1958)",
+    "porch light",
+    "trees",
+    "lawn",
+    "parked car",
+    "mailbox",
+    "basketball hoop",
+    "sidewalk"
+   ]
+  },
+  {
+   "src": "window.png",
+   "layer": "HERO",
+   "depth": 0.72,
+   "pos": [
+    820,
+    520
+   ],
+   "objects": [
+    "elderly Warren in the lit window"
+   ]
+  },
+  {
+   "src": "hedge.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    -190,
+    860
+   ],
+   "objects": [
+    "hedge"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "pole.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    1600,
+    -100
+   ],
+   "objects": [
+    "street light pole"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 500,
+   "height": 400,
+   "color": "#E9A878",
+   "opacity": 0.15
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    600,
+    400,
+    1400,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.04
+ },
+ "vignette": 0.4
+}

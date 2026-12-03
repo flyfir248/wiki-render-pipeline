@@ -1,0 +1,112 @@
+{
+ "name": "s8_6 The Giving Pledge, 2010",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    980,
+    560,
+    1.06
+   ],
+   [
+    12,
+    940,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "window",
+    "bookshelf",
+    "framed photo",
+    "globe"
+   ],
+   "blur": 1.5
+  },
+  {
+   "src": "desk.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "pledge letter (generic) and an elderly hand signing"
+   ]
+  },
+  {
+   "src": "props.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -190,
+    560
+   ],
+   "objects": [
+    "papers",
+    "telephone",
+    "coffee cup",
+    "reading glasses",
+    "leather folder",
+    "letter opener"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -170,
+    -150
+   ],
+   "blur": 3,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1600,
+   "angle": -25,
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.55
+  },
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    600,
+    100,
+    1900,
+    900
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

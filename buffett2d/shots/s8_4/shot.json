@@ -1,0 +1,118 @@
+{
+ "name": "s8_4 Breakfast of a billionaire",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "kitchen window",
+    "fridge",
+    "cabinets",
+    "counter",
+    "coffee maker",
+    "wall clock"
+   ]
+  },
+  {
+   "src": "warren.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    250,
+    -40
+   ],
+   "objects": [
+    "elderly Warren at breakfast"
+   ],
+   "blinks": [
+    2.0,
+    6.0,
+    8.5
+   ]
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    880
+   ],
+   "objects": [
+    "kitchen table",
+    "burger on a plate",
+    "red soda can (no logo)",
+    "newspaper",
+    "coffee cup",
+    "napkin"
+   ]
+  },
+  {
+   "src": "chair.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    1550,
+    450
+   ],
+   "objects": [
+    "chair back"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1600,
+   "angle": -25,
+   "count": 4,
+   "color": "#FFF6E0",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    600,
+    0,
+    1900,
+    900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,147 @@
+{
+ "name": "s8_1 Woodstock for Capitalists",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    372.0,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "Omaha skyline",
+    "office towers",
+    "bridge",
+    "river",
+    "flags"
+   ]
+  },
+  {
+   "src": "arena.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -190,
+    -100
+   ],
+   "objects": [
+    "arena",
+    "blank banners",
+    "buses",
+    "plaza",
+    "shareholders arriving",
+    "lamp posts",
+    "ticket line",
+    "food stands"
+   ]
+  },
+  {
+   "src": "crowdfront.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    -190,
+    560
+   ],
+   "objects": [
+    "crowd of shareholders walking in"
+   ],
+   "path": [
+    [
+     0,
+     -190,
+     560
+    ],
+    [
+     12,
+     -60,
+     560
+    ]
+   ]
+  },
+  {
+   "src": "flag.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    1650,
+    -120
+   ],
+   "objects": [
+    "flag pole"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "tree.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -400,
+    -100
+   ],
+   "objects": [
+    "tree"
+   ],
+   "blur": 4,
+   "sway": [
+    0.6,
+    5
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 200
+  },
+  {
+   "kind": "haze",
+   "y": 500,
+   "height": 400,
+   "color": "#F4E6C4",
+   "opacity": 0.15
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    400,
+    1920,
+    1000
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
