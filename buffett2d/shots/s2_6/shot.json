@@ -1,0 +1,112 @@
+{
+ "name": "s2_6 Counting the savings",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 12.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    12.0,
+    960,
+    540,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t2/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -110,
+    -60
+   ],
+   "blur": 3,
+   "objects": [
+    "bedroom wallpaper",
+    "window at night",
+    "bookshelf"
+   ]
+  },
+  {
+   "src": "teen.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    300,
+    -40
+   ],
+   "objects": [
+    "teen Warren counting coins"
+   ],
+   "blinks": [
+    3.0,
+    8.5
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    0,
+    880
+   ],
+   "objects": [
+    "desk",
+    "notebook",
+    "coin jar",
+    "coins"
+   ]
+  },
+  {
+   "src": "../t2/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    -220,
+    -150
+   ],
+   "blur": 3,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    100,
+    1100,
+    900
+   ],
+   "color": "#FFD890",
+   "opacity": 0.5
+  },
+  {
+   "kind": "haze",
+   "y": 380,
+   "height": 380,
+   "color": "#E9A85A",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.35
+}

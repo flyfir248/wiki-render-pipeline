@@ -100,7 +100,10 @@ def render(man, out, stills=False, every=None):
     nframes = int(round(dur * fps))
     tmp = out + '.frames'; os.makedirs(tmp, exist_ok=True)
     counts = {}
+    only = None
+    if os.environ.get('B2D_STILLS'): only = {0, nframes // 2, nframes - 1}
     for f in range(nframes):
+        if only is not None and f not in only: continue
         t = f / fps
         cx, cy, zoom = interp(ckeys, t)
         cx += cam.get('shake', 0) * math.sin(t * 1.3); cy += cam.get('shake', 0) * 0.6 * math.sin(t * 0.9 + 1)
@@ -150,7 +153,7 @@ def render(man, out, stills=False, every=None):
             vis['ATMO'] += [a['kind'] for a in man.get('atmo', [])]
             counts['first' if f == 0 else 'last'] = {k: len(v) for k, v in vis.items()}
         Image.fromarray((np.clip(frame[..., :3], 0, 1) * 255).astype(np.uint8)).save(f'{tmp}/f{f:05d}.png')
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(fps), '-i', f'{tmp}/f%05d.png', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', out], check=True)
+    if only is None: subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(fps), '-i', f'{tmp}/f%05d.png', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', out], check=True)
     need = DENSITY[man.get('shot_size', 'wide')]; ok = True
     for which, c in counts.items():
         bad = [f'{k} {c[k]}<{need[k]}' for k in need if c[k] < need[k]]

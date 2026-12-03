@@ -1,0 +1,303 @@
+{
+ "name": "s1_5 Omaha 1940, the boy",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 13.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    13,
+    1560,
+    540,
+    1.03
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t1/bg.png",
+   "layer": "BG",
+   "depth": 0.35,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "brick buildings x9",
+    "church steeple",
+    "elm trees x4",
+    "telephone poles x3",
+    "painted wall signs"
+   ]
+  },
+  {
+   "src": "../t1/mid.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "grocery storefront",
+    "striped awning",
+    "window produce",
+    "canned goods",
+    "barber pole",
+    "barber shop",
+    "hardware store",
+    "fruit crate stack",
+    "bench",
+    "man reading newspaper"
+   ]
+  },
+  {
+   "src": "../t1/car.png",
+   "layer": "MID",
+   "depth": 0.36,
+   "scale": 0.3,
+   "path": [
+    [
+     0,
+     2250,
+     770
+    ],
+    [
+     6,
+     1300,
+     770
+    ]
+   ],
+   "bob": [
+    -2,
+    3
+   ],
+   "objects": [
+    "1938 sedan"
+   ]
+  },
+  {
+   "src": "../t1/woman1.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.84,
+   "path": [
+    [
+     0,
+     1450,
+     679
+    ],
+    [
+     6,
+     1150,
+     679
+    ]
+   ],
+   "bob": [
+    -4,
+    1.7
+   ],
+   "objects": [
+    "woman with basket"
+   ]
+  },
+  {
+   "src": "../t1/woman2.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.82,
+   "path": [
+    [
+     0,
+     2150,
+     684
+    ],
+    [
+     6,
+     2420,
+     684
+    ]
+   ],
+   "bob": [
+    -4,
+    1.8
+   ],
+   "objects": [
+    "woman walking"
+   ]
+  },
+  {
+   "src": "../t1/bike.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.75,
+   "pos": [
+    2000,
+    830
+   ],
+   "objects": [
+    "bicycle"
+   ]
+  },
+  {
+   "src": "../t1/dog.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "scale": 0.8,
+   "pos": [
+    1290,
+    865
+   ],
+   "sway": [
+    2,
+    1.2
+   ],
+   "objects": [
+    "terrier"
+   ]
+  },
+  {
+   "src": "../t1/hero0.png",
+   "frames": [
+    "../t1/hero0.png",
+    "../t1/hero1.png"
+   ],
+   "blinks": [
+    1.6,
+    4.3
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "scale": 0.62,
+   "path": [
+    [
+     0,
+     760,
+     660
+    ],
+    [
+     6,
+     1300,
+     660
+    ]
+   ],
+   "bob": [
+    -7,
+    1.8
+   ],
+   "objects": [
+    "child Warren with soda carrier"
+   ]
+  },
+  {
+   "src": "../t1/crate.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "scale": 1.1,
+   "blur": 2.5,
+   "objects": [
+    "soda crate"
+   ],
+   "path": [
+    [
+     0,
+     60,
+     790
+    ],
+    [
+     6,
+     700,
+     790
+    ]
+   ]
+  },
+  {
+   "src": "../t1/lamp.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "scale": 0.95,
+   "pos": [
+    1900,
+    -60
+   ],
+   "blur": 2.0,
+   "objects": [
+    "lamp post"
+   ]
+  },
+  {
+   "src": "../t1/branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "scale": 1.2,
+   "pos": [
+    -150,
+    -110
+   ],
+   "blur": 4,
+   "sway": [
+    1.2,
+    4
+   ],
+   "objects": [
+    "elm branch"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": 28,
+   "count": 5,
+   "color": "#FFE2A0",
+   "opacity": 0.9
+  },
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    200,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.5
+  },
+  {
+   "kind": "leaves",
+   "count": 14,
+   "color": "#8A9A50",
+   "drift": 260,
+   "life": 5
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 180
+  },
+  {
+   "kind": "haze",
+   "y": 520,
+   "height": 260,
+   "color": "#F6DDB0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.04,
+  "lift": 0.0
+ },
+ "vignette": 0.22
+}

@@ -1,0 +1,139 @@
+{
+ "name": "s2_5 Forty acres in Nebraska",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 11.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    816.0,
+    540,
+    1.0
+   ],
+   [
+    11.0,
+    1104.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -150,
+    -80
+   ],
+   "objects": [
+    "plains horizon",
+    "big sky clouds",
+    "windmill",
+    "red barn",
+    "silo"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -150,
+    -60
+   ],
+   "objects": [
+    "wheat field rows",
+    "tractor",
+    "fence posts",
+    "dirt track",
+    "farmer",
+    "sheep",
+    "feed trough",
+    "hay bales"
+   ]
+  },
+  {
+   "src": "teen.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    1150,
+    120
+   ],
+   "objects": [
+    "teen Warren in the foreground"
+   ],
+   "blinks": [
+    3.5,
+    8.0
+   ]
+  },
+  {
+   "src": "wheat.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -250,
+    760
+   ],
+   "objects": [
+    "wheat stalks"
+   ],
+   "blur": 3.5,
+   "sway": [
+    1.5,
+    3
+   ]
+  },
+  {
+   "src": "post.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    60,
+    300
+   ],
+   "objects": [
+    "fence post with wire"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 6,
+   "y": 220
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    500,
+    1920,
+    1080
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 640,
+   "height": 160,
+   "color": "#F2E2B8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

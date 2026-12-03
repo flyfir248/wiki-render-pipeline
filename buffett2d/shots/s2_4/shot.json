@@ -1,0 +1,153 @@
+{
+ "name": "s2_4 Washington paper route, 1944",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1440.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -150,
+    -100
+   ],
+   "objects": [
+    "Capitol dome (distant)",
+    "apartment block 0",
+    "apartment block 1",
+    "apartment block 2",
+    "apartment block 3",
+    "apartment block 4",
+    "apartment block 5",
+    "apartment block 6",
+    "apartment block 7",
+    "street"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -150,
+    -60
+   ],
+   "objects": [
+    "street lamp 150",
+    "street lamp 670",
+    "street lamp 1190",
+    "street lamp 1710",
+    "street lamp 2230",
+    "street lamp 2750",
+    "milk truck",
+    "milkman",
+    "doorsteps"
+   ]
+  },
+  {
+   "src": "teen.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "teen Warren cycling with newspaper bag"
+   ],
+   "path": [
+    [
+     0,
+     200,
+     520
+    ],
+    [
+     10,
+     1450,
+     520
+    ]
+   ],
+   "bob": [
+    -3,
+    3
+   ]
+  },
+  {
+   "src": "hedge.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -200,
+    760
+   ],
+   "objects": [
+    "hedge"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "lamp.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    1300,
+    -80
+   ],
+   "objects": [
+    "street lamp"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 700,
+   "height": 300,
+   "color": "#F6D8C8",
+   "opacity": 0.25
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 200
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    400,
+    1920,
+    1000
+   ],
+   "color": "#FFE8D0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,157 @@
+{
+ "name": "T3 Oracle at his desk, Omaha 2020s (code-painted)",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 6.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    6,
+    985,
+    535,
+    1.025
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -50
+   ],
+   "objects": [
+    "wood-panelled wall",
+    "Omaha skyline at golden hour",
+    "bookshelves with books",
+    "framed memorabilia",
+    "window"
+   ]
+  },
+  {
+   "src": "hero0.png",
+   "frames": [
+    "hero0.png",
+    "hero1.png",
+    "hero2.png",
+    "hero3.png"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     3.0,
+     2
+    ]
+   ],
+   "blinks": [
+    1.5,
+    4.7
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    18,
+    -120
+   ],
+   "objects": [
+    "elderly Warren reading newspaper"
+   ],
+   "scale": 1.35
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.95,
+   "pos": [
+    -90,
+    90
+   ],
+   "objects": [
+    "desk",
+    "stack of annual reports",
+    "binders",
+    "soda can",
+    "bowl of peanuts",
+    "framed family photo",
+    "notepad",
+    "desk phone"
+   ]
+  },
+  {
+   "src": "chair.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -260,
+    260
+   ],
+   "blur": 3,
+   "objects": [
+    "leather armchair"
+   ]
+  },
+  {
+   "src": "lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    1560,
+    260
+   ],
+   "blur": 2.5,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1550,
+   "angle": -22,
+   "count": 4,
+   "spread": 400,
+   "color": "#FFD9A0",
+   "opacity": 1.0
+  },
+  {
+   "kind": "dust",
+   "count": 110,
+   "box": [
+    700,
+    50,
+    1900,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 400,
+   "color": "#F2C88A",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.03,
+  "lift": 0.03
+ },
+ "vignette": 0.28
+}

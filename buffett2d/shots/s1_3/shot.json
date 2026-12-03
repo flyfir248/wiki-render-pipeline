@@ -1,0 +1,127 @@
+{
+ "name": "s1_3 Hands and the annual report",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    8,
+    980,
+    540,
+    1.03
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.4,
+   "pos": [
+    -40,
+    -35
+   ],
+   "objects": [
+    "desk wood grain"
+   ],
+   "blur": 2.5
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    -35
+   ],
+   "objects": [
+    "report stack",
+    "coffee cup and saucer",
+    "soda can",
+    "newspaper"
+   ],
+   "blur": 1.5
+  },
+  {
+   "src": "pg0.png",
+   "frames": [
+    "pg0.png",
+    "pg1.png",
+    "pg2.png"
+   ],
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    0,
+    -35
+   ],
+   "objects": [
+    "elderly hands turning report page"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     3.0,
+     1
+    ],
+    [
+     3.4,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "pencil.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    1350,
+    860
+   ],
+   "objects": [
+    "pencil"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    300,
+    0,
+    1900,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.5
+  },
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": -20,
+   "count": 3,
+   "color": "#FFD9A0",
+   "opacity": 0.8
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

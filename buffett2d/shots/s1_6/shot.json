@@ -1,0 +1,205 @@
+{
+ "name": "s1_6 The boy and his coins",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 14.0,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    1100,
+    450,
+    1.25
+   ],
+   [
+    14,
+    1100,
+    430,
+    1.4
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t1/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -300,
+    -700
+   ],
+   "scale": 1.6,
+   "blur": 2.5,
+   "objects": [
+    "brick buildings",
+    "church steeple",
+    "elm trees",
+    "telephone poles and wires",
+    "painted wall signs"
+   ]
+  },
+  {
+   "src": "../t1/mid.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -500,
+    -980
+   ],
+   "scale": 1.85,
+   "blur": 1.2,
+   "objects": [
+    "grocery storefront",
+    "striped awning",
+    "window produce",
+    "canned goods",
+    "barber pole",
+    "hardware store",
+    "fruit crate stack",
+    "bench with man reading"
+   ]
+  },
+  {
+   "src": "../t1/woman1.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "scale": 1.5,
+   "path": [
+    [
+     0,
+     1900,
+     370
+    ],
+    [
+     6,
+     1300,
+     370
+    ]
+   ],
+   "bob": [
+    -5,
+    1.7
+   ],
+   "blur": 1.2,
+   "objects": [
+    "woman with basket"
+   ]
+  },
+  {
+   "src": "../t1/dog.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "scale": 1.4,
+   "pos": [
+    1700,
+    760
+   ],
+   "sway": [
+    2,
+    1.2
+   ],
+   "blur": 1.2,
+   "objects": [
+    "terrier"
+   ]
+  },
+  {
+   "src": "../t1/kid0.png",
+   "frames": [
+    "../t1/kid0.png",
+    "../t1/kid1.png"
+   ],
+   "blinks": [
+    1.8,
+    4.6
+   ],
+   "layer": "HERO",
+   "depth": 1.0,
+   "path": [
+    [
+     0,
+     260,
+     -10
+    ],
+    [
+     6,
+     760,
+     -10
+    ]
+   ],
+   "bob": [
+    -10,
+    1.8
+   ],
+   "scale": 1.15,
+   "objects": [
+    "child Warren with six soda bottles"
+   ]
+  },
+  {
+   "src": "../t1/lamp.png",
+   "layer": "FG",
+   "depth": 1.45,
+   "pos": [
+    2300,
+    -120
+   ],
+   "scale": 1.1,
+   "blur": 4,
+   "objects": [
+    "lamp post"
+   ]
+  },
+  {
+   "src": "../t1/crate.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "scale": 1.4,
+   "pos": [
+    60,
+    780
+   ],
+   "blur": 5,
+   "objects": [
+    "soda crate"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1500,
+   "angle": 28,
+   "count": 5,
+   "color": "#FFE2A0",
+   "opacity": 0.8
+  },
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    100,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.5
+  },
+  {
+   "kind": "leaves",
+   "count": 10,
+   "color": "#8A9A50",
+   "drift": 260,
+   "life": 5
+  }
+ ],
+ "grade": {
+  "contrast": 1.04
+ },
+ "vignette": 0.22
+}

@@ -1,0 +1,153 @@
+{
+ "name": "s1_2 The Oracle reading",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 9.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    9,
+    1000,
+    520,
+    1.09
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../t3/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -50
+   ],
+   "objects": [
+    "wood-panelled wall",
+    "Omaha skyline at golden hour",
+    "bookshelves with books",
+    "framed memorabilia",
+    "window"
+   ]
+  },
+  {
+   "src": "../t3/hero0.png",
+   "frames": [
+    "../t3/hero0.png",
+    "../t3/hero1.png",
+    "../t3/hero2.png",
+    "../t3/hero3.png"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ]
+   ],
+   "blinks": [
+    2.0,
+    6.5
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    18,
+    -120
+   ],
+   "objects": [
+    "elderly Warren reading newspaper"
+   ],
+   "scale": 1.35
+  },
+  {
+   "src": "../t3/mid.png",
+   "layer": "MID",
+   "depth": 0.95,
+   "pos": [
+    -90,
+    90
+   ],
+   "objects": [
+    "desk",
+    "stack of annual reports",
+    "binders",
+    "soda can",
+    "bowl of peanuts",
+    "framed family photo",
+    "notepad",
+    "desk phone"
+   ]
+  },
+  {
+   "src": "../t3/chair.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -260,
+    260
+   ],
+   "blur": 3,
+   "objects": [
+    "leather armchair"
+   ]
+  },
+  {
+   "src": "../t3/lamp.png",
+   "layer": "FG",
+   "depth": 1.25,
+   "pos": [
+    1560,
+    260
+   ],
+   "blur": 2.5,
+   "objects": [
+    "desk lamp"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 1550,
+   "angle": -22,
+   "count": 4,
+   "spread": 400,
+   "color": "#FFD9A0",
+   "opacity": 1.0
+  },
+  {
+   "kind": "dust",
+   "count": 110,
+   "box": [
+    700,
+    50,
+    1900,
+    900
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 400,
+   "color": "#F2C88A",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.03,
+  "lift": 0.03
+ },
+ "vignette": 0.28
+}

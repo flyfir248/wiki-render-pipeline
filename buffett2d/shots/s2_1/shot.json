@@ -1,0 +1,156 @@
+{
+ "name": "s2_1 Omaha 1930",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 8.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.04
+   ],
+   [
+    8,
+    1010,
+    560,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -140,
+    -90
+   ],
+   "objects": [
+    "downtown 1930 block 0",
+    "downtown 1930 block 1",
+    "downtown 1930 block 2",
+    "downtown 1930 block 3",
+    "downtown 1930 block 4",
+    "downtown 1930 block 5",
+    "downtown 1930 block 6",
+    "church spire",
+    "plains horizon"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -140,
+    -150
+   ],
+   "objects": [
+    "bungalows",
+    "street rows",
+    "elm trees",
+    "chimney smoke",
+    "unpaved side streets",
+    "Model A car",
+    "Model A car 2",
+    "man walking",
+    "woman with pram"
+   ]
+  },
+  {
+   "src": "cart.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "horse-drawn delivery wagon"
+   ],
+   "path": [
+    [
+     0,
+     1400,
+     760
+    ],
+    [
+     8,
+     900,
+     760
+    ]
+   ],
+   "bob": [
+    -2,
+    2
+   ]
+  },
+  {
+   "src": "fence.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -200,
+    820
+   ],
+   "objects": [
+    "picket fence"
+   ],
+   "blur": 3.5
+  },
+  {
+   "src": "branch.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    1300,
+    -140
+   ],
+   "objects": [
+    "elm branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1.0,
+    4
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 180
+  },
+  {
+   "kind": "haze",
+   "y": 560,
+   "height": 220,
+   "color": "#F6E2C0",
+   "opacity": 0.18
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    300,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

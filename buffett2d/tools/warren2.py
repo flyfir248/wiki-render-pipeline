@@ -10,12 +10,19 @@ AGE = {
  'middle': dict(skin='#E6A27C', sh='#C06E54', sh2='#9E5442', blush='#DC806C', hair='#8C8680', hair_hi='#B8B2AA', brow='#4A4440', glasses='big', suit=('#55585C', '#7A7E82', '#7A2E35')),
  'elder':  dict(skin='#E8A88A', sh='#C27866', sh2='#9C5A4E', blush='#DE8878', hair='#E9E6E0', hair_hi='#FFFFFF', brow='#F2EFEA', glasses='big', suit=('#3E4658', '#5E6678', '#B23A3A')),
 }
+AGE['howard'] = {**AGE['young'], 'hair': '#2E2018', 'hair_hi': '#5A4030', 'brow': '#2A1C14', 'glasses': 'round', 'suit': ('#5A4A3A', '#7A6A58', '#6E2E2A'), 'base': 'middle', 'skin': '#E8A680', 'head_scale': (0.92, 1.04)}
+AGE['doris'] = {**AGE['child'], 'hair': '#5A3420', 'hair_hi': '#8A5A3A', 'brow': '#4A2A18', 'base': 'child', 'bob': True, 'skin': '#F2B890', 'blush': '#F0907A', 'head_scale': (0.96, 0.95)}
+AGE['graham'] = {**AGE['middle'], 'hair': '#A8A29A', 'hair_hi': '#D2CCC4', 'brow': '#6E6862', 'glasses': None, 'suit': ('#6A5A48', '#8A7A66', '#3A3A5E'), 'base': 'middle', 'skin': '#EAB090', 'head_scale': (1.2, 0.9)}
+AGE['munger'] = {**AGE['young'], 'hair': '#2A2420', 'hair_hi': '#4A4038', 'brow': '#1E1814', 'glasses': 'big', 'suit': ('#3E4450', '#5E6470', '#5A2E2E'), 'base': 'young', 'skin': '#E6A882', 'long': True, 'head_scale': (0.82, 1.18)}
+AGE['abel'] = {**AGE['middle'], 'hair': '#6E6660', 'hair_hi': '#9A928A', 'brow': '#4A4440', 'glasses': None, 'suit': ('#2E3440', '#4E5460', '#3A4A6E'), 'base': 'young', 'skin': '#E8AC88', 'head_scale': (1.04, 0.98)}
 LINE = '#2A1A14'
 
 class Rig:
     def __init__(self, L, cx, cy, size, flip=False):
         self.L, self.cx, self.cy, self.s, self.flip = L, cx, cy, size / 1000.0, flip
+        self.hx, self.hy = 1.0, 1.0
     def p(self, x, y):
+        x = 560 + (x - 560) * self.hx; y = 500 + (y - 500) * self.hy
         if self.flip: x = 1000 - x
         return (self.cx + (x - 500) * self.s, self.cy + (y - 500) * self.s)
     def pts(self, P): return [self.p(*q) for q in P]
@@ -28,7 +35,8 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
     """cx, cy = centre of the head; size = head height in px. Draws shoulders + head."""
     A = AGE[age]; R = Rig(L, cx, cy, size, flip)
     light = (-1 if flip else 1, -1)
-    child = age == 'child'; old = age in ('middle', 'elder'); elder = age == 'elder'
+    kind = A.get('base', age)
+    child = kind == 'child'; old = kind in ('middle', 'elder'); elder = kind == 'elder'
     # ---------- body / clothes ----------
     if body:
         o = outfit or {}
@@ -40,7 +48,7 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
         R.poly([(500, 960), (650, 960), (600, 1010)], A['sh2'], alpha=0.5)
         torso = [(60, 1700), (120, 1240), (260, 1080), (420, 1020), (560, 1050), (720, 1010), (900, 1090), (1000, 1250), (1040, 1700)]
         if child: torso = [(220, 1700), (240, 1120), (330, 950), (440, 905), (560, 925), (680, 900), (800, 960), (870, 1120), (890, 1700)]
-        elif age == 'teen': torso = [(130, 1700), (170, 1230), (290, 1070), (430, 1010), (560, 1040), (700, 1000), (860, 1080), (950, 1240), (980, 1700)]
+        elif kind == 'teen': torso = [(130, 1700), (170, 1230), (290, 1070), (430, 1010), (560, 1040), (700, 1000), (860, 1080), (950, 1240), (980, 1700)]
         tm = R.poly(torso, jac, grad=0.22, light=light, streak=0.06)
         # far-side shadow on torso
         R.poly([(60, 1700), (120, 1240), (260, 1080), (380, 1050), (330, 1300), (300, 1700)], '#1E2230', alpha=0.25, clip=tm)
@@ -68,6 +76,7 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
                 R.poly([(300, 1150), (450, 1060), (560, 1300), (670, 1060), (840, 1150), (880, 1700), (240, 1700)], o['vest'], grad=0.2, light=light, streak=0.1)
         if A['suit']: R.stroke([(260, 1080), (120, 1240), (60, 1700)], LINE, 4, alpha=0.5)
     # ---------- head ----------
+    R.hx, R.hy = A.get('head_scale', (1.0, 1.0))
     jaw = 30 if old else 0; jowl = 25 if elder else 0
     cs = 0.86 if child else 1.0   # child: shorter lower face
     def cy_(y): return 500 + (y - 500) * cs if y > 500 else y
@@ -103,10 +112,13 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
     hc, hh = A['hair'], A['hair_hi']
     if elder:
         hair = [(300, 560), (278, 420), (292, 290), (350, 170), (460, 105), (600, 92), (715, 120), (785, 190), (792, 250), (740, 240), (650, 236), (560, 246), (460, 270), (398, 335), (365, 430), (352, 520)]
-    elif age == 'middle':
+    elif kind == 'middle':
         hair = [(300, 560), (276, 420), (292, 285), (352, 160), (470, 92), (610, 78), (730, 108), (800, 180), (808, 250), (760, 245), (680, 232), (580, 240), (470, 266), (400, 335), (364, 430), (350, 520)]
     else:
         hair = [(300, 565), (272, 420), (288, 280), (350, 150), (470, 70), (620, 52), (750, 90), (822, 170), (830, 255), (790, 262), (720, 240), (600, 238), (480, 262), (405, 330), (368, 430), (352, 525)]
+    if A.get('bob'):
+        R.poly([(300, 560), (262, 420), (290, 260), (380, 140), (520, 90), (680, 100), (790, 170), (830, 260), (800, 300), (700, 250), (560, 250), (450, 300), (420, 420), (440, 620), (470, 760), (380, 790), (300, 720)], hc, grad=0.25, light=light, streak=0.03)
+        R.ell(760, 200, 40, 26, '#C8322B')   # hair ribbon
     hm = R.poly(hair, hc, grad=0.25, light=light, streak=0.03)
     # sideburn shade + combed strands
     for k in range(8):
@@ -115,8 +127,8 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
         R.stroke([(x0, y0), (x0 - 110, 105 + k * 10), (x0 - 260, 140 + k * 22)], hh, 8, 2, alpha=0.55, clip=hm)
     for k in range(6):
         x0 = 770 - k * 70
-        R.stroke([(x0, 245 + k * 8), (x0 - 100, 128 + k * 12), (x0 - 230, 170 + k * 26)], LINE if age not in ('elder', 'middle') else '#6E6862', 3, 1, alpha=0.4, clip=hm)
-    if child:   # cowlick
+        R.stroke([(x0, 245 + k * 8), (x0 - 100, 128 + k * 12), (x0 - 230, 170 + k * 26)], LINE if kind not in ('elder', 'middle') else '#6E6862', 3, 1, alpha=0.4, clip=hm)
+    if child and not A.get('bob'):   # cowlick
         R.stroke([(470, 115), (440, 50), (480, 20), (530, 40)], hc, 26, 6)
         R.stroke([(500, 112), (500, 45), (560, 30)], hc, 18, 4)
     if elder:   # flyaways
@@ -145,7 +157,8 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
                 R.stroke([(ex - rx * 1.15, ey + 6 + k * 14), (ex - rx * 1.45, ey + 18 + k * 20)], A['sh2'], 5, 2, alpha=0.75)
         if old: R.stroke([(ex - rx * 0.8, ey + ry + 14), (ex, ey + ry + 22), (ex + rx * 0.7, ey + ry + 12)], A['sh'], 5, 2, alpha=0.8)
     # brows
-    bw = {'child': 24, 'teen': 26, 'young': 32, 'middle': 38, 'elder': 46}[age]
+    bw = {'child': 24, 'teen': 26, 'young': 32, 'middle': 38, 'elder': 46}[kind if kind in ('child', 'teen', 'young', 'middle', 'elder') else 'young']
+    if A.get('bob'): bw = 16
     by = 395 + raise_
     brow_tilt = {'focus': 18, 'surprise': -10}.get(expr, 0)
     R.stroke([(615, by + 18), (665, by - 6), (730, by - 2 + brow_tilt * 0.5), (770, by + 10 + brow_tilt)], A['brow'], bw, bw * 0.5)
@@ -202,4 +215,5 @@ def bust(L, cx, cy, size, age='young', expr='neutral', look=(1, 0), blink=0.0, m
     R.stroke([(808, cy_(842 + jaw)), (782, cy_(885 + jaw)), (720, cy_(910 + jaw + jowl))], LINE, 5, 2, alpha=0.6)
     # warm rim light on lit profile
     R.stroke([(642, 182), (758, 244), (796, 330)], '#FFE2B8', 6, 1, alpha=0.6)
+    R.hx, R.hy = 1.0, 1.0
     return fm

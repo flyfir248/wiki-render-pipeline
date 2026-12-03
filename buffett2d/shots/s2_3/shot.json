@@ -1,0 +1,135 @@
+{
+ "name": "s2_3 Door to door",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 10.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    10.0,
+    1350.0,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.45,
+   "pos": [
+    -150,
+    -170
+   ],
+   "objects": [
+    "porch house 0",
+    "porch house 1",
+    "porch house 2",
+    "porch house 3",
+    "porch house 4",
+    "porch house 5",
+    "porch house 6",
+    "front lawns"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -150,
+    -40
+   ],
+   "objects": [
+    "woman on porch",
+    "neighbour",
+    "housewife paying a nickel",
+    "dog",
+    "mailbox",
+    "red wagon"
+   ]
+  },
+  {
+   "src": "../t1/kid0.png",
+   "frames": [
+    "../t1/kid0.png",
+    "../t1/kid1.png"
+   ],
+   "blinks": [
+    2.4,
+    7.0
+   ],
+   "layer": "HERO",
+   "depth": 1.0,
+   "path": [
+    [
+     0,
+     260,
+     -10
+    ],
+    [
+     10,
+     650,
+     -10
+    ]
+   ],
+   "scale": 1.15,
+   "bob": [
+    -10,
+    1.8
+   ],
+   "objects": [
+    "child Warren with six soda bottles"
+   ]
+  },
+  {
+   "src": "fence.png",
+   "layer": "FG",
+   "depth": 1.6,
+   "pos": [
+    -300,
+    930
+   ],
+   "objects": [
+    "picket fence"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 10,
+   "color": "#8A9A50",
+   "drift": 200,
+   "life": 5
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    100,
+    1920,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

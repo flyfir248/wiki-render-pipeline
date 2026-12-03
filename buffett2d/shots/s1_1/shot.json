@@ -1,0 +1,158 @@
+{
+ "name": "s1_1 Omaha today, golden hour",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 7.0,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    400.0,
+    1.0
+   ],
+   [
+    7.0,
+    960,
+    540,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -190,
+    -110
+   ],
+   "objects": [
+    "downtown Omaha skyline",
+    "office towers",
+    "sky with clouds",
+    "low sun",
+    "distant street"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -190,
+    -170
+   ],
+   "objects": [
+    "house 0",
+    "house 1",
+    "house 2",
+    "house 3",
+    "house 4",
+    "house 5",
+    "house 6",
+    "house 7",
+    "parked car",
+    "parked car 2",
+    "maple trees",
+    "sidewalk"
+   ]
+  },
+  {
+   "src": "cyclist.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    0,
+    0
+   ],
+   "objects": [
+    "cyclist"
+   ],
+   "path": [
+    [
+     0,
+     200,
+     650
+    ],
+    [
+     7,
+     1500,
+     650
+    ]
+   ],
+   "bob": [
+    -3,
+    2
+   ]
+  },
+  {
+   "src": "leaves.png",
+   "layer": "FG",
+   "depth": 1.5,
+   "pos": [
+    -120,
+    -90
+   ],
+   "objects": [
+    "maple branch"
+   ],
+   "blur": 4,
+   "sway": [
+    1.0,
+    4
+   ]
+  },
+  {
+   "src": "post.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    1700,
+    -100
+   ],
+   "objects": [
+    "street sign post"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 16,
+   "color": "#C87A3A",
+   "drift": 200,
+   "life": 6
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 200
+  },
+  {
+   "kind": "shafts",
+   "x": 1700,
+   "angle": 30,
+   "count": 4,
+   "color": "#FFD9A0",
+   "opacity": 0.7
+  },
+  {
+   "kind": "haze",
+   "y": 700,
+   "height": 300,
+   "color": "#F6D0A0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

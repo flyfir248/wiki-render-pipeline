@@ -1,0 +1,146 @@
+{
+ "name": "s2_2 Father's investment office",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "duration": 9.0,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ],
+   [
+    9.0,
+    960,
+    540,
+    1.036
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -90,
+    -60
+   ],
+   "objects": [
+    "quotation board",
+    "window with blinds",
+    "office doorway",
+    "coat stand"
+   ]
+  },
+  {
+   "src": "boy.png",
+   "layer": "MID",
+   "depth": 0.32,
+   "pos": [
+    650,
+    330
+   ],
+   "objects": [
+    "young Warren watching from doorway"
+   ],
+   "blinks": [
+    3.0
+   ]
+  },
+  {
+   "src": "clerk.png",
+   "layer": "MID",
+   "depth": 0.32,
+   "pos": [
+    1350,
+    380
+   ],
+   "objects": [
+    "clerk chalking prices"
+   ],
+   "sway": [
+    1.5,
+    3
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -90,
+    60
+   ],
+   "objects": [
+    "desk",
+    "ledgers",
+    "candlestick telephone",
+    "ticker machine",
+    "ticker tape",
+    "inkwell and blotter"
+   ]
+  },
+  {
+   "src": "howard.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -80,
+    60
+   ],
+   "objects": [
+    "Howard Buffett at his desk"
+   ],
+   "blinks": [
+    2.2,
+    6.8
+   ]
+  },
+  {
+   "src": "doorframe.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    1780,
+    -100
+   ],
+   "objects": [
+    "door frame"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 500,
+   "angle": 18,
+   "count": 4,
+   "color": "#FFE2A8",
+   "opacity": 0.8
+  },
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1200,
+    1000
+   ],
+   "color": "#FFF0C8",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
