@@ -314,8 +314,8 @@ def audio():
     env = np.convolve(env, np.ones(k) / k, 'same'); rel = np.exp(-1 / (0.6 * R)); out = np.empty_like(env); v = 0.0
     for j in range(0, len(env), 256):
         blk = env[j:j + 256].max(); v = max(blk, v * rel ** 256); out[j:j + 256] = v
-    duck = np.clip(1 - out / 0.08, 0, 1)
-    gain = 0.16 + 0.22 * duck            # ~-16 dB under the voice, up to ~-8 dB in the gaps
+    duck = np.clip(1 - out / 0.03, 0, 1)
+    gain = 0.03 + 0.08 * duck            # music ~-20 dB under the voice, ~-11 dB in the gaps
     mus *= gain[:, None]
     # effects
     rng = np.random.default_rng(3); fx = np.zeros(N, np.float32)
@@ -333,6 +333,7 @@ def audio():
             b *= 0.06 * np.minimum(1, np.minimum(np.arange(n_), n_ - np.arange(n_)) / (0.5 * R)); put(e['start'], b, 1.0)
     te = [e for e in tl['shots'] if e['sid'] == MAIN_TITLE[0]][0]; put(te['start'] + te['dur'] - 3.6, sfx.chime(rng), 0.35)
     e9 = [e for e in tl['shots'] if e['sid'] == 's9_7'][0]; put(e9['start'] + 0.4, sfx.chime(rng), 0.3)
+    np.save(f'{CUT}/stem_voice.npy', voice); np.save(f'{CUT}/stem_music.npy', mus.mean(1)); np.save(f'{CUT}/stem_fx.npy', fx)
     mix = mus + (voice + fx)[:, None]
     fo = int(1.6 * R); end = int(total * R); mix[end - fo:end] *= np.linspace(1, 0, fo)[:, None]; mix[end:] = 0
     mix *= 0.89 / max(1e-6, np.abs(mix).max())
