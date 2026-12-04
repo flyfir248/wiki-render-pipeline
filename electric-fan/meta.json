@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "electric-fan",
+  "query": "electric fan",
+  "source": "sketchfab",
+  "uid": "sketchfab:feabb8d50d304af082461b9289289c92",
+  "title": "Electric Fan",
+  "author": "Js_TuruokaJunpei",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-feabb8d50d304af082461b9289289c92",
+  "checked": "vision",
+  "triangles": 15120,
+  "bytes": 2637388,
+  "size": [
+    4.081,
+    5.5864,
+    3.1222
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "modern white plastic ceiling fan with a small motor and a metal grill",
+  "added": "2026-12-04T17:16:05+00:00"
+}
