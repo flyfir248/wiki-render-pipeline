@@ -1,0 +1,17 @@
+[Shortcuts]
+previous_frame=Alt+,
+next_frame=Alt+.
+previous_keyframe=Shift+,
+next_keyframe=Shift+.
+toggle_playback=Ctrl+Alt+P
+stop_playback=Ctrl+Alt+Shift+P
+add_blank_frame=Ctrl+Alt+B
+add_duplicate_frame=Ctrl+Alt+D
+insert_hold_frame=Alt+H
+remove_hold_frame=Ctrl+Alt+H
+toggle_onion_skin=Alt+O
+first_frame=Ctrl+Alt+Home
+last_frame=Ctrl+Alt+End
+add_scalar_keyframes=Ctrl+Alt+K
+toggle_layer_inherit_alpha=Ctrl+Alt+A
+preserve_alpha=Ctrl+Alt+Shift+A

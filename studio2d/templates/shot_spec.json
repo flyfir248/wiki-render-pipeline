@@ -1,0 +1,44 @@
+{
+  "shot_id": "F1",
+  "film": "buffett2d",
+  "scene": "F childhood (60 s quality gate)",
+  "narration": "Exact voiceover words for this shot.",
+  "narration_wav": "audio/narration/F1.wav",
+  "duration_s": 6.0,
+  "frames": 144,
+  "fps": 24,
+  "drawings_per_second": 12,
+  "location": "Grocery street, Omaha, Nebraska",
+  "period": "1940, late afternoon",
+  "characters": [{"name": "Warren", "age_model": "characters/warren/child", "expression_keys": ["curious", "delighted"]}],
+  "composition": "wide | medium | close-up | over-the-shoulder | insert",
+  "action": [
+    {"frames": "0-14", "beat": "Warren walks into frame left, eyes on the pavement"},
+    {"frames": "14-20", "beat": "eyes flick to the Coke cooler in the window (anticipation)"},
+    {"frames": "20-40", "beat": "head follows, he stops, weight settles back"}
+  ],
+  "animation": {
+    "frame_by_frame": ["body", "head", "arms", "hands"],
+    "transform_mask": ["carrier swing", "awning sway"],
+    "opacity_keys": [],
+    "compositor_atmo": ["dust in low sun", "leaves", "pigeons"]
+  },
+  "camera": {"move": "lateral track left to right", "ease": "in 12 f / out 18 f", "differs_from_previous": true},
+  "layers": {
+    "dressing_plan": "Location and period; then each layer as named objects; then who moves where.",
+    "FG": ["lamp post", "crate corner"],
+    "HERO": ["child Warren", "six-bottle carrier"],
+    "MID": ["grocery storefront", "Coke cooler", "awning", "barber pole", "parked 1937 sedan", "bench + man reading"],
+    "BG": ["brick blocks", "church steeple", "telephone poles", "elms", "skyline haze"],
+    "ATMO": ["dust", "leaves"],
+    "shot_size_for_density": "wide"
+  },
+  "lighting": {"time_of_day": "golden afternoon", "key_direction": "screen right, low", "palette": "chapter 1: key #F2C27A, shadow #6F8299, accent #C8322B"},
+  "sound": {"ambience": "1940 street, distant traffic, birds", "fx": [{"frame": 30, "sfx": "bottles clink"}], "music": "warm orchestral, under voice"},
+  "transition_in": "cut on action",
+  "transition_out": "match cut: coin in palm",
+  "drawing_source": "A image-model key | B code | C hand-painted",
+  "image_prompt": "Only for option A: locked style block + model sheet attached + this pose.",
+  "files": {"kra": "shots/F1/F1.kra", "render": "shots/F1/out/", "qc": "qc/F1.md"},
+  "status": "board | animatic | layout | keys | breakdowns | inbetweens | paint | comp | approved"
+}
