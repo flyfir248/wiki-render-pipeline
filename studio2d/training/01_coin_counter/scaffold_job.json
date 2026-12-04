@@ -1,0 +1,156 @@
+{
+ "out": "D:\\BlenderWorkspace\\01_PROJECTS\\studio2d\\ex01_coin_counter\\kra\\ex01_rough.kra",
+ "log": "D:\\BlenderWorkspace\\01_PROJECTS\\studio2d\\ex01_coin_counter\\kra\\scaffold.log",
+ "W": 960,
+ "H": 540,
+ "fps": 24,
+ "frames": 264,
+ "bg_color": "#B9B2A6",
+ "groups": [
+  {
+   "name": "BG",
+   "layers": [
+    {
+     "name": "BG_plate"
+    },
+    {
+     "name": "BG_curtain"
+    }
+   ]
+  },
+  {
+   "name": "HERO_body",
+   "layers": [
+    {
+     "name": "body"
+    },
+    {
+     "name": "chair_back"
+    }
+   ]
+  },
+  {
+   "name": "HERO_head",
+   "layers": [
+    {
+     "name": "head",
+     "animated": true
+    },
+    {
+     "name": "hair_cowlick",
+     "animated": true
+    },
+    {
+     "name": "eyes",
+     "animated": true
+    },
+    {
+     "name": "pupils",
+     "animated": true,
+     "inherit_alpha": true
+    },
+    {
+     "name": "lids",
+     "animated": true
+    },
+    {
+     "name": "brows",
+     "animated": true
+    },
+    {
+     "name": "mouth",
+     "animated": true
+    }
+   ]
+  },
+  {
+   "name": "TABLE",
+   "layers": [
+    {
+     "name": "table_top"
+    }
+   ]
+  },
+  {
+   "name": "MID_props",
+   "layers": [
+    {
+     "name": "ledger_pencil"
+    },
+    {
+     "name": "tin_bank"
+    },
+    {
+     "name": "milk_glass"
+    },
+    {
+     "name": "newspaper_gum"
+    }
+   ]
+  },
+  {
+   "name": "COINS",
+   "layers": [
+    {
+     "name": "piles",
+     "animated": true
+    },
+    {
+     "name": "coins_loose",
+     "animated": true
+    }
+   ]
+  },
+  {
+   "name": "HANDS",
+   "layers": [
+    {
+     "name": "HAND_L",
+     "animated": true
+    },
+    {
+     "name": "HAND_R",
+     "animated": true
+    }
+   ]
+  },
+  {
+   "name": "FG",
+   "layers": [
+    {
+     "name": "FG_jar"
+    }
+   ]
+  },
+  {
+   "name": "REF",
+   "layers": []
+  }
+ ],
+ "keys": [
+  0,
+  8,
+  20,
+  32,
+  46,
+  60,
+  82,
+  100,
+  124,
+  140,
+  164,
+  196,
+  204,
+  228,
+  250
+ ],
+ "file_layers": [
+  {
+   "name": "REF_layout_guide",
+   "path": "D:\\BlenderWorkspace\\01_PROJECTS\\studio2d\\ex01_coin_counter\\refs\\layout_guide_annotated.png",
+   "group": "REF",
+   "opacity": 40,
+   "visible": true
+  }
+ ]
+}

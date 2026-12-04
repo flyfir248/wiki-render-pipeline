@@ -1,10 +1,19 @@
-# Training exercises
+# Training exercises (owner's benchmark list, 4 Dec 2026, option A)
 
-Order: C, B, E, A, D, then F (quality gate). See ../TRAINING_ROADMAP.md.
+Run one at a time; each ends with a critical review and waits for the owner before the next.
+Owner's gate order: 1 Coin Counter -> 4 Selling Coca-Cola -> 2 Walk Through Omaha -> 5 The Lesson -> 7 A Lifetime in One Shot (3 and 6 slot in as the owner directs).
 
-- [A_walk_street](A_walk_street/README.md): A character walks through an illustrated street
-- [B_pick_up_object](B_pick_up_object/README.md): A character picks up and examines an object
-- [C_count_coins](C_count_coins/README.md): A character counts coins on a table
-- [D_turn_and_speak](D_turn_and_speak/README.md): A character turns towards another person and speaks
-- [E_parallax_street](E_parallax_street/README.md): A detailed background with multiple parallax layers and camera movement
-- [F_childhood_60s](F_childhood_60s/README.md): A 60-second documentary scene with narration, sound design and multiple animated shots
+| # | Exercise | Length | Tests | Folder | Status |
+|---|---|---|---|---|---|
+| 1 | The Coin Counter | 10-12 s | hands, fingers, face, object interaction, timing, secondary | 01_coin_counter/ | plan + generation pack + Krita scaffold ready; waiting for generated art |
+| 2 | A Walk Through Omaha | 8-10 s | walk cycle, consistency, parallax, environmental animation | — | not started |
+| 3 | The First Investment | 12-15 s | facial acting, eye direction, gestures, props | — | not started |
+| 4 | Selling Coca-Cola | 10 s | two-character interaction, hand-to-hand contact | — | not started |
+| 5 | The Lesson | 12-15 s | multi-character acting, lip movement, staging | — | not started |
+| 6 | The Living City | 8-10 s | layers, parallax, perspective, lighting | — | not started |
+| 7 | A Lifetime in One Shot | 10-12 s | age consistency, matched composition, compositing | — | not started |
+
+Hybrid rule (owner): hand-drawn frames for expressive actions and chosen inbetweens; layered compositing for
+backgrounds and suitable secondary movement. Not every shot is fully hand-drawn.
+
+The earlier A-F briefs in this folder are superseded by this list (kept for reference).
