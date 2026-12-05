@@ -87,6 +87,7 @@ def main(argv: list[str] | None = None) -> None:
     rl.add_argument("--post", action="store_true", help="post it to Instagram now")
     rl = sub.add_parser("reels", help="post Shorts that are public on YouTube to Instagram, Facebook and Threads (*.publish)")
     rl.add_argument("--hours", type=float, default=None, help="look back this far for Shorts not posted yet (default: instagram.max_age_hours)")
+    rl.add_argument("--retry", action="store_true", help="give Shorts that ran out of tries in that time their tries back first")
     it = sub.add_parser("ig-token", help="make the INSTAGRAM_TOKEN and INSTAGRAM_USER_ID secrets from a Graph API Explorer token")
     it.add_argument("--app-id", required=True)
     it.add_argument("--app-secret", required=True)
@@ -336,16 +337,18 @@ def main(argv: list[str] | None = None) -> None:
                 Uploads(cfg).reel_done(job.meta["youtube_id"], media_id)
     elif args.cmd == "reels":
         import tempfile
+        from datetime import datetime, timedelta, timezone
 
-        from fyt import crosspost, instagram
+        from fyt import crosspost
 
         if args.hours:  # catching up after the platforms were down: the runs keep their videos for a week
             cfg.instagram.max_age_hours = args.hours
-        with tempfile.TemporaryDirectory() as tmp:  # run artifacts are fetched once for all three
-            print(f"posted {instagram.post_due(cfg, tmp=Path(tmp))} Reels")
-            for platform in crosspost.PLATFORMS:
-                if getattr(cfg, platform).publish:
-                    print(f"posted {crosspost.post_due(cfg, platform, tmp=Path(tmp))} to {platform.title()}")
+        if args.retry:  # Shorts that ran out of tries while a platform or the temporary host was down
+            since = (datetime.now(timezone.utc) - timedelta(hours=cfg.instagram.max_age_hours)).isoformat(timespec="seconds")
+            print(f"{Uploads(cfg).retry_crossposts(since)} failed cross-posts get their tries back")
+        with tempfile.TemporaryDirectory() as tmp:  # each Short goes to every platform at the same time
+            for platform, n in crosspost.post_all(cfg, tmp=Path(tmp)).items():
+                print(f"posted {n} to {'Instagram' if platform == 'instagram' else platform.title()}")
     elif args.cmd == "ig-token":
         from fyt import instagram
 

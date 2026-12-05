@@ -241,3 +241,29 @@ def test_a_failing_litterbox_is_asked_again_then_uguu_is_used(tmp_path):
 
     assert instagram.litterbox(video, S(), sleep=waits.append) == "https://h.uguu.se/abc.mp4"
     assert asked == [instagram.LITTERBOX] * 3 + [instagram.UGUU] and waits == [0, 20, 60]
+
+
+def test_without_a_link_or_when_instagram_cant_fetch_it_the_file_is_uploaded(tmp_path, monkeypatch):
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "tok")
+    monkeypatch.setenv("INSTAGRAM_USER_ID", "17841")
+    video = tmp_path / "video.mp4"
+    video.write_bytes(b"x" * 10)
+    s = _Session(["FINISHED"])
+    assert instagram.publish(_cfg(tmp_path, host="litterbox"), video, "hi", session=s, sleep=lambda _: None, link=None, ready=True) == "M1"
+    assert s.calls[0][2]["upload_type"] == "resumable" and "rupload" in s.calls[1][1]
+
+    s = _Session(["ERROR", "FINISHED"])  # Instagram couldn't fetch the link
+    assert instagram.publish(_cfg(tmp_path), video, "hi", session=s, sleep=lambda _: None, link="https://h/x.mp4", ready=True) == "M1"
+    creates = [c[2] for c in s.calls if c[1].endswith("/media")]
+    assert creates[0]["video_url"] == "https://h/x.mp4" and creates[1]["upload_type"] == "resumable"
+
+
+def test_a_host_that_is_down_gives_no_link_instead_of_an_error(tmp_path):
+    class S:
+        def post(self, *a, **kw):
+            raise __import__("requests").ConnectionError("uguu.se: name not resolved")
+
+    video = tmp_path / "video.mp4"
+    video.write_bytes(b"x")
+    assert instagram.hosted(_cfg(tmp_path, host="litterbox"), video, S(), sleep=lambda _: None) is None
+    assert instagram.hosted(_cfg(tmp_path), video, S()) is None  # no host set

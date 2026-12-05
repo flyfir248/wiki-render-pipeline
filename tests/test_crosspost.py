@@ -179,3 +179,79 @@ def test_a_facebook_reel_whose_status_cant_be_read_counts_as_posted(tmp_path, mo
             return super().get(url, params, headers, timeout)
 
     assert crosspost.post_facebook(_cfg(tmp_path), video, "hi", session=S(), sleep=lambda _: None) == "V1"
+
+
+def _all_on(tmp_path, monkeypatch, now):
+    cfg = _cfg(tmp_path, facebook={"publish": True}, threads={"publish": True})
+    job = _folder(cfg)
+    Uploads(cfg).queue_reel("yt1", job.id, (now - timedelta(hours=1)).isoformat(timespec="seconds"))
+    monkeypatch.setattr(crosspost, "_ready", lambda cfg, p: True)
+    monkeypatch.setattr(instagram, "for_instagram", lambda video, out: video)
+    return cfg
+
+
+def test_a_short_goes_to_instagram_facebook_and_threads_at_the_same_time(tmp_path, monkeypatch):
+    import threading
+
+    now = datetime(2026, 12, 5, 3, 0, tzinfo=timezone.utc)
+    cfg = _all_on(tmp_path, monkeypatch, now)
+    hosted = []
+    monkeypatch.setattr(instagram, "hosted", lambda cfg, upload, *a, **kw: hosted.append(upload) or "https://litter.catbox.moe/abc.mp4")
+    together = threading.Barrier(3, timeout=5)  # breaks unless all three are posting at once
+    seen = {}
+
+    def poster(name, post_id):
+        def post(cfg, video, text, link=None, ready=False):
+            together.wait()
+            seen[name] = link() if callable(link) else link
+            return post_id
+        return post
+
+    monkeypatch.setattr(instagram, "publish", poster("instagram", "M1"))
+    monkeypatch.setattr(crosspost, "post_facebook", poster("facebook", "V1"))
+    monkeypatch.setattr(crosspost, "post_threads", poster("threads", "T1"))
+    assert crosspost.post_all(cfg, now) == {"instagram": 1, "facebook": 1, "threads": 1}
+    assert len(hosted) == 1  # the video goes to the temporary host once, for all three
+    assert set(seen.values()) == {"https://litter.catbox.moe/abc.mp4"}
+    assert crosspost.post_all(cfg, now) == {"instagram": 0, "facebook": 0, "threads": 0}  # posted once
+
+
+def test_with_the_host_down_threads_fetches_the_copy_on_instagram(tmp_path, monkeypatch):
+    now = datetime(2026, 12, 5, 3, 0, tzinfo=timezone.utc)
+    cfg = _all_on(tmp_path, monkeypatch, now)
+    monkeypatch.setattr(instagram, "hosted", lambda *a, **kw: None)
+    monkeypatch.setattr(instagram, "media_url", lambda cfg, media: f"https://cdninstagram.com/{media}.mp4")
+    links = {}
+
+    def poster(name, post_id):
+        def post(cfg, video, text, link=None, ready=False):
+            links[name] = link() if callable(link) else link
+            return post_id
+        return post
+
+    monkeypatch.setattr(instagram, "publish", poster("instagram", "M1"))
+    monkeypatch.setattr(crosspost, "post_facebook", poster("facebook", "V1"))
+    monkeypatch.setattr(crosspost, "post_threads", poster("threads", "T1"))
+    assert crosspost.post_all(cfg, now) == {"instagram": 1, "facebook": 1, "threads": 1}
+    assert links == {"instagram": None, "facebook": None, "threads": "https://cdninstagram.com/M1.mp4"}
+
+
+def test_one_platform_failing_costs_only_its_own_try_and_retry_gives_it_back(tmp_path, monkeypatch):
+    now = datetime(2026, 12, 5, 3, 0, tzinfo=timezone.utc)
+    cfg = _all_on(tmp_path, monkeypatch, now)
+    monkeypatch.setattr(instagram, "hosted", lambda *a, **kw: None)
+    monkeypatch.setattr(instagram, "publish", lambda *a, **kw: (_ for _ in ()).throw(RuntimeError("Instagram is down")))
+    monkeypatch.setattr(crosspost, "video_source", lambda cfg, vid: f"https://video.xx.fbcdn.net/{vid}.mp4")
+    got = {}
+    monkeypatch.setattr(crosspost, "post_facebook", lambda cfg, video, text, link=None, ready=False: "V1")
+    monkeypatch.setattr(crosspost, "post_threads", lambda cfg, video, text, link=None, ready=False: got.setdefault("link", link()) and "T1")
+    for _ in range(6):
+        crosspost.post_all(cfg, now)
+    assert got["link"] == "https://video.xx.fbcdn.net/V1.mp4"  # Instagram failed, so Facebook's copy is linked
+    uploads = Uploads(cfg)
+    assert uploads.posted_id("yt1", "facebook") == "V1" and uploads.posted_id("yt1", "threads") == "T1"
+    since = (now - timedelta(days=2)).isoformat()
+    assert not uploads.due_reels(now.isoformat(), since)  # out of tries
+    assert uploads.retry_crossposts(since) == 1
+    monkeypatch.setattr(instagram, "publish", lambda *a, **kw: "M1")
+    assert crosspost.post_all(cfg, now) == {"instagram": 1, "facebook": 0, "threads": 0}

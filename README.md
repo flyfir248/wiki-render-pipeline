@@ -609,6 +609,12 @@ in `channel.yaml`), from the same queue and in the same step as the Reels. Links
 each post links straight to the Short on YouTube. A platform whose access doesn't work yet is skipped with
 a warning in the run, without using up the Shorts' retries.
 
+Each Short goes to Instagram, Facebook and Threads at the same time. Its video is re-encoded once and put
+on the temporary host once, and all three get that link. When the host is down, Instagram and Facebook
+take the file itself, and Threads (which only fetches videos from a link) gets the link to the copy now on
+Instagram or Facebook. A Short that fails on one platform is tried again there in the next runs, six
+times at most; running the workflow by hand with task `reels` gives those that ran out their tries back.
+
 - **Facebook** posts a Reel to the Page the Instagram account is linked to, with the `INSTAGRAM_TOKEN`
   secret. The token needs `pages_manage_posts` on top of the Instagram permissions: in Business Settings,
   **Users > System users**, pick the system user, check it has the Page as an asset (full control), then
@@ -620,7 +626,7 @@ a warning in the run, without using up the Shorts' retries.
   Then generate a token for it in the use case's settings and add it as `THREADS_TOKEN`, with the Threads
   app secret (**App settings > Basic**, Threads app secret) as `THREADS_APP_SECRET`. Threads tokens last
   60 days; with the app secret the run renews it every week and keeps it in `state.db`, encrypted with the
-  app secret. Threads only takes videos from a link, so it always uses the temporary host.
+  app secret. Threads only takes videos from a link: the temporary host's, or Instagram's or Facebook's copy.
 
 ## Monetization: read this before going hands-off
 

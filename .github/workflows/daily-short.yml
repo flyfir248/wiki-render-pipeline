@@ -106,8 +106,9 @@ jobs:
           THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
           GH_TOKEN: ${{ github.token }}
           COUNT: ${{ inputs.count || '1' }}
-        # task reels with count N catches up on the last N days (the runs keep their videos for a week)
-        run: python -m fyt reels $([ "$TASK" = reels ] && [ "$COUNT" -gt 1 ] && echo "--hours $((COUNT * 24))")
+        # Each Short goes to all three at the same time. Task reels (run by hand) also retries Shorts that ran out
+        # of tries; with count N it catches up on the last N days (the runs keep their videos for a week).
+        run: python -m fyt reels $([ "$TASK" = reels ] && echo "--retry") $([ "$TASK" = reels ] && [ "$COUNT" -gt 1 ] && echo "--hours $((COUNT * 24))")
 
       # Uploads YouTube never finished processing: their slots are freed and their files, fetched from
       # the run that made them, go back in jobs/pending so this run uploads them again. Sent as an issue.
