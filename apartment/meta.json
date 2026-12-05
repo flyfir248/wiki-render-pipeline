@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "apartment",
+  "query": "apartment",
+  "source": "sketchfab",
+  "uid": "sketchfab:c7903169915d478898d35b32b0eac7be",
+  "title": "Studio Apartment",
+  "author": "Shaz",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-c7903169915d478898d35b32b0eac7be",
+  "checked": "vision",
+  "triangles": 33726,
+  "bytes": 1359484,
+  "size": [
+    19.558,
+    13.2875,
+    14.3045
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "compact, dimly lit, cluttered with boxes and art, modest furnishings",
+  "added": "2026-12-05T20:42:47+00:00"
+}
