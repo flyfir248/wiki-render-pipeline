@@ -267,3 +267,25 @@ def test_a_host_that_is_down_gives_no_link_instead_of_an_error(tmp_path):
     video.write_bytes(b"x")
     assert instagram.hosted(_cfg(tmp_path, host="litterbox"), video, S(), sleep=lambda _: None) is None
     assert instagram.hosted(_cfg(tmp_path), video, S()) is None  # no host set
+
+
+def test_an_upload_error_after_instagram_got_the_whole_file_still_posts(tmp_path, monkeypatch):
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "tok")
+    monkeypatch.setenv("INSTAGRAM_USER_ID", "1")
+    video = tmp_path / "video.mp4"
+    video.write_bytes(b"x")
+
+    class S(_Session):
+        def post(self, url, data=None, headers=None, timeout=None):
+            if "rupload" in url:
+                return _Resp({"debug_info": {"retriable": False, "type": "ProcessingFailedError"}}, status=400)
+            return super().post(url, data, headers, timeout)
+
+        def get(self, url, params=None, headers=None, timeout=None):
+            if params and params.get("fields") == "status,status_code,video_status":
+                return _Resp({"status_code": "IN_PROGRESS", "video_status": {"uploading_phase": {"status": "complete"}, "processing_phase": {"status": "in_progress"}}})
+            return super().get(url, params, headers, timeout)
+
+    s = S(["IN_PROGRESS", "FINISHED"])
+    assert instagram.publish(_cfg(tmp_path), video, "hi", session=s, sleep=lambda _: None, link=None, ready=True) == "M1"
+    assert s.calls[-2][1].endswith("/1/media_publish")

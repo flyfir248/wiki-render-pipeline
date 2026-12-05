@@ -380,19 +380,29 @@ def post_short(cfg: Config, folder: Path, youtube_id: str, targets: list[str], e
                 if p in targets:
                     running[p] = pool.submit(_attempt, p, youtube_id, posts[p], cfg, upload, texts[p](), link=link, ready=True)
 
-            def threads_link() -> str | None:
-                if link:
-                    return link
-                for p in ("instagram", "facebook"):  # wait for whichever is posting it now, else one already up
-                    post_id = running[p].result() if p in running else earlier.get(p)
-                    url = sources[p](cfg, post_id) if post_id else None
-                    if url:
+            def threads(text: str) -> str:
+                """Threads from the host's link, else from the copy on Instagram, else from the one on Facebook."""
+                error = None
+                for p in ("host", "instagram", "facebook"):
+                    if p == "host":
+                        url = link
+                    else:  # wait for whichever is posting it now, else take one already up
+                        post_id = running[p].result() if p in running else earlier.get(p)
+                        url = sources[p](cfg, post_id) if post_id else None
+                    if not url:
+                        continue
+                    if p != "host":
                         print(f"Threads fetches the video from its copy on {p.title()}")
-                        return url
-                raise RuntimeError("the temporary host is down and the video isn't on Instagram or Facebook yet to link to")
+                    try:
+                        return post_threads(cfg, upload, text, link=url, ready=True)
+                    except RuntimeError as e:
+                        if "could not process" not in str(e):
+                            raise
+                        error = e
+                raise error or RuntimeError("the temporary host is down and the video isn't on Instagram or Facebook to link to")
 
             if "threads" in targets:
-                running["threads"] = pool.submit(_attempt, "threads", youtube_id, post_threads, cfg, upload, texts["threads"](), link=threads_link, ready=True)
+                running["threads"] = pool.submit(_attempt, "threads", youtube_id, threads, texts["threads"]())
             return {p: f.result() for p, f in running.items()}
 
 
