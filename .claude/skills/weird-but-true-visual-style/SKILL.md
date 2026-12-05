@@ -1,12 +1,13 @@
 ---
 name: weird-but-true-visual-style
-description: Apply the permanent Weird But True visual identity (bright cinematic low-poly 3D documentary) when designing, modelling, animating, lighting, rendering, reviewing or packaging any channel scene, Short, long video or thumbnail in Three.js or Blender. Read before building or QC-ing any shot.
+description: Apply the permanent Weird But True visual identity (bright cinematic low-poly 3D documentary, plus the Painted Diorama profile of 2D stickman characters in painted 3D sets) when designing, modelling, animating, lighting, rendering, reviewing or packaging any channel scene, Short, long video or thumbnail in Three.js or Blender. Read before building or QC-ing any shot.
 ---
 
 # Weird But True — Visual Style Skill
 
-Version 1.2 (22 Nov 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
-check, adds Shorts, a pinned palette, thumbnails, a render budget, a colour-blind rule and a growing mistakes list.
+Version 1.3 (3 Dec 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
+check, adds Shorts, a pinned palette, thumbnails, a render budget, a colour-blind rule and a growing mistakes list;
+v1.3 adds the Painted Diorama profile (section 19).
 Where a number and an adjective disagree, the number wins. Where narrative truth and "bright" disagree, truth wins
 and the scene uses the sombre profile (section 4.3).
 
@@ -17,9 +18,14 @@ and the scene uses the sombre profile (section 4.3).
 **Rule zero: rich environments.** Section 3A is mandatory and outranks every other style rule except narrative truth.
 No scene is built without a written dressing plan, and no scene is approved until the density gate passes.
 
-**How to use it.** Before building: read sections 1-10 and 3A and the mistakes list (section 17). Before rendering: run the
+**How to use it.** Before building: read sections 1-10 and 3A, section 19 for a Painted Diorama video, and the mistakes list (section 17). Before rendering: run the
 browser preview and `scripts/wbt_frame_qc.py` (section 14). After a review: put every repeated note into section 17
 and fix the skill, not only the video (section 18).
+
+**Profiles.** Every shot uses one look profile, named in its shot plan: **Low-Poly Documentary** (the default,
+sections 1-18) or **Painted Diorama** (section 19: flat 2D "Ink Folk" characters inside faceted 3D sets with
+painted textures). Section 19 replaces only the rules it names; everything else, including 3A, the palette, the
+exposure numbers, the Shorts rules and the QC gates, applies to both. Never mix profiles inside one video.
 
 ## 1. Creative direction
 
@@ -470,7 +476,90 @@ Iterate new looks on a 20-second test, not a full film: watch, note, fix the ski
 test lives in `test-scene/` (Hachikō at Shibuya Station, three 7 s shots; `wbt_kit.js` is the shared Three.js kit):
 `npm i three@0.186.1 && node test-scene/render_test.mjs wbt_hachiko.js T01 out 0-210` renders a shot without the laptop.
 
+## 19. Painted Diorama profile (2D Ink Folk in painted 3D)
+
+The world is cinematic; the people are drawings. Faceted low-poly sets whose every facet is hand-painted in
+gouache, lit like a film set, with flat 2D paper-cut characters standing on the real floor, hidden by real
+furniture and tinted by the scene's light. The camera makes smooth film moves at 30 fps; the characters act in
+held, snappy drawings at 15 fps. Developed on 3 Dec 2026 from a study of general techniques in two third-party
+Shorts (notes in project files `stickman-style/breakdown.md`); never copy another channel's characters, stories,
+sets, caption styling or names. The Gemini/agent build prompt is `stickman-style/gemini-prompt.md`.
+
+**Replaces:** section 3's facet look for surfaces (geometry stays faceted), section 6's "flat colour per facet",
+section 9's 3D character kit and its walk numbers, section 10's caption look. **Keeps:** everything else.
+
+### 19.1 Painted facets (replaces section 6's flat colour)
+- Geometry stays faceted low-poly (section 3 budgets, real metres, `flatShading: true`).
+- Every facet carries a gouache texture: Krita-painted 1024 px seamless tiles (wrap-around mode), saved as
+  `D:\BlenderWorkspace\04_PIPELINES\threejs\web\tex\painted\<material>_albedo.png` (+ optional `_rough.png`), or the
+  procedural `gouache()` fallback: palette base colour, 3 value steps (±6-9% lightness) as 400-900 brush dabs
+  (6-28 px, opacity 0.06-0.18, along the facet's long axis ±20°), a darker band (−10%, 24-48 px) along seams as baked
+  edge AO, wear ≤ 3% of area, 3% paper grain. Krita: `D:\BlenderWorkspace\Krita\Krita (x64)\bin\krita.exe`.
+- Box-projected UVs at 300-450 texels per metre so brush scale matches on every facet; textures ≤ 2K.
+- Roughness and metalness stay as section 6. Hero props (porcelain, brass, glass, chrome trim) may go to 0.15-0.3.
+- Cutaway cross-sections are a core shot type: a clean cut plane with a 4 cm `#33363B` cap band, painted strata or
+  internal layers, and the dressed world above still alive.
+
+### 19.2 Ink Folk characters (replaces section 9's kit)
+- **2D only:** drawn procedurally into a canvas on a `PlaneGeometry` (`alphaTest 0.5`, depth test and write on),
+  placed at real 3D positions so props occlude it. No 3D spheres or tubes, no GLB people.
+- **Card orientation (M-24):** not a continuous billboard. Yaw the card to face the camera on the shot's first frame
+  and lock it; the angle between card normal and camera stays ≤ 35° for the whole shot; never edge-on.
+- **Scale:** adult 1.65-1.85 m, child 1.0-1.3 m, pivot at the feet on the floor; head 34-40% of total height; check
+  against a 2.05 m door first (M-03).
+- **Line:** ink `#1E2228`, round caps, 3.5 px on screen at 1080 px width (set per shot from the projected card
+  height), over a 3 px `#F6F1E7` paper border around the whole silhouette (the channel signature). Line boil: 3
+  variants jittered ≤ 1.0 px, cycling every 4 frames; feet never boil.
+- **Design:** pebble head (circle squashed 8%, tilted 4°) `#F3EEE2` with one flat shade crescent `#D9D2C5` away from
+  the key; eyes are vertical ink dashes (9% of head height) at 48% height with a paper nick; one thick brow stroke
+  per side; one mouth shape. Rounded-sack torso in a palette costume colour with 1-3 details; limbs are single ink
+  Bézier strokes; hands are ink blobs. Each hero carries exactly one `#FFD23F` accent; side characters never do.
+  Every character differs from the others by head gear, hair shape, height or torso width.
+- **Props in hand** are drawn in the character canvas; on release they swap to a 3D object on that frame.
+- **Light:** a per-shot tint shader (`ambientColor × ambientAmt + keyColor × keyAmt`); raycast head → key each
+  frame and ease `keyAmt` to 0.35 over 0.15 s when blocked. Characters are never on the bloom layer.
+- **Grounding:** a radial contact-shadow decal under the feet (opacity 0.35-0.5); the card casts no shadow-map shadow.
+- **Register** recurring Ink Folk in section 9's table with costume hexes, accent and head gear.
+
+### 19.3 Acting (replaces section 9's walk numbers)
+- Drawings update at 15 fps (`floor(t × 15) / 15`); camera, light and particles stay smooth at 30 fps.
+- Pose library as named joint-angle sets (stand, point, shrug, arms_up, carry, push, pull, dig, sit, sleep, float,
+  sip, phone, startle, slump, lean, 4-drawing walk and run, talk with 3 mouths); expressions swap instantly
+  (neutral, smug, grin, grit, deadpan, skeptical, shocked, worried, angry, sleepy, proud).
+- One expression per narration line, changed on the first frame of the motivating word. Every pose change: one
+  anticipation drawing, the pose, a 120 ms settle (Y 1.06 → 1.00, X 0.97 → 1.00). No fully still drawing over 1.5 s
+  (boil plus 1-2% breathing).
+- Walk: 4 drawings, stride 0.7 m, 1.8 steps/s (1.26 m/s), ≤ 2 cm foot drift; moves ≤ 1 m may be a 3-drawing hop.
+  Path clearance 0.3 m and believable exits still apply (3A, M-29).
+- With 2+ characters, a non-speaker reacts within 0.5 s of the key line. Impacts get a particle burst, a 2-frame
+  impact drawing and shake ≤ 0.4° for ≤ 0.3 s.
+
+### 19.4 Camera, captions and transitions (additions)
+- Rotate through at least 5 shot types per Short: 3/4 medium with hero prop, wide set with foreground occluders,
+  cutaway crane, low-angle authority close-up, tilted exterior track (roll ≤ 12°), macro insert, POV or
+  through-glass (only through openings), high angle into a hole or room. At least one shape match cut.
+- Shots 2-4 s in this profile (section 8's 3 s event rule still applies). Section 7 move limits unchanged.
+- **Captions:** 1-3 words per chunk on a paper chip `#FFF8EA` with ink `#1E2228`, heavy rounded sans, centred at
+  y ≈ 66% inside section 8's caption band; the key noun on signal yellow `#FFD23F`; pop 0.92 → 1.04 → 1.00 over
+  120 ms. Section 10 word limits and M-16 word gap apply.
+- **Ink-stroke wipe:** at most two per Short, at a chapter turn, a `#1E2228` brush stroke sweeps the frame in
+  0.35 s; every other transition is a hard cut.
+
+### 19.5 Script machine (use with section 15)
+Paradox hook (0-3 s, the title's claim in ≤ 14 words) → open question ("But why?") → the rule → the rule-breaker
+(one spoken line ≤ 8 words) → strange consequence shown before it is explained → threat (shots shorten) → twist (the
+one held moment) → "you see" mechanism, every step a physical thing in a set → a last line that loops into the first.
+2.6-3.0 words per second; every claim sourced.
+
+### 19.6 QC
+Same gates as section 14 (exposure, density, empty space, paths). Add to the human review: no card seen edge-on or
+turning with the camera, line width readable at phone size, paper border intact against dark backgrounds, every
+hero accent present and consistent between shots.
+
 ## Changelog
+- 1.3 (3 Dec 2026): Painted Diorama profile (section 19): 2D Ink Folk characters in faceted 3D sets with painted
+  gouache textures (Krita tiles or procedural), locked-per-shot character cards, 15 fps acting, paper captions,
+  ink-stroke wipe, nine-step script machine; profiles named in the intro.
 - 1.2 (22 Nov 2026): environment density made mandatory and top priority (section 3A): five layers, written dressing
   plan, per-layer minimum counts by shot size, empty-space and path-clearance gates in the QC tools; M-28, M-29.
 - 1.1.1 (22 Nov 2026): two lessons from the Hachikō test (subject-to-ground separation, contrast on high wides).
