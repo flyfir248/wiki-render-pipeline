@@ -265,10 +265,16 @@ def publish(cfg: Config, video: Path, text: str, session=requests, sleep=time.sl
             _json(r)
         except RuntimeError as e:
             try:  # the container's own status usually names what Instagram didn't like
-                state = session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status,status_code,video_status"}, headers=auth, timeout=30).text
+                got = session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status,status_code,video_status"}, headers=auth, timeout=30)
+                state = got.text
+                uploaded = (((got.json() or {}).get("video_status") or {}).get("uploading_phase") or {}).get("status") == "complete"
             except Exception:
-                state = "(no status)"
-            raise RuntimeError(f"{e}; container {container}: {state[:500]}") from None
+                state, uploaded = "(no status)", False
+            if not uploaded:
+                raise RuntimeError(f"{e}; container {container}: {state[:500]}") from None
+            # Instagram sometimes answers the upload with ProcessingFailedError although it got the whole
+            # file and is processing it: wait for the container as usual.
+            print(f"::warning::Instagram answered the upload with an error but has the whole video; waiting for it ({str(e)[:160]})")
         return container
 
     def processed(container: str) -> None:

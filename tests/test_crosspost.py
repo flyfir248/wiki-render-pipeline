@@ -244,7 +244,7 @@ def test_one_platform_failing_costs_only_its_own_try_and_retry_gives_it_back(tmp
     monkeypatch.setattr(crosspost, "video_source", lambda cfg, vid: f"https://video.xx.fbcdn.net/{vid}.mp4")
     got = {}
     monkeypatch.setattr(crosspost, "post_facebook", lambda cfg, video, text, link=None, ready=False: "V1")
-    monkeypatch.setattr(crosspost, "post_threads", lambda cfg, video, text, link=None, ready=False: got.setdefault("link", link()) and "T1")
+    monkeypatch.setattr(crosspost, "post_threads", lambda cfg, video, text, link=None, ready=False: got.setdefault("link", link) and "T1")
     for _ in range(6):
         crosspost.post_all(cfg, now)
     assert got["link"] == "https://video.xx.fbcdn.net/V1.mp4"  # Instagram failed, so Facebook's copy is linked
@@ -255,3 +255,24 @@ def test_one_platform_failing_costs_only_its_own_try_and_retry_gives_it_back(tmp
     assert uploads.retry_crossposts(since) == 1
     monkeypatch.setattr(instagram, "publish", lambda *a, **kw: "M1")
     assert crosspost.post_all(cfg, now) == {"instagram": 1, "facebook": 0, "threads": 0}
+
+
+def test_threads_tries_facebooks_copy_when_it_cant_process_instagrams(tmp_path, monkeypatch):
+    now = datetime(2026, 12, 5, 3, 0, tzinfo=timezone.utc)
+    cfg = _all_on(tmp_path, monkeypatch, now)
+    monkeypatch.setattr(instagram, "hosted", lambda *a, **kw: None)
+    monkeypatch.setattr(instagram, "media_url", lambda cfg, media: "https://cdninstagram.com/M1.mp4")
+    monkeypatch.setattr(crosspost, "video_source", lambda cfg, vid: "https://video.xx.fbcdn.net/V1.mp4")
+    monkeypatch.setattr(instagram, "publish", lambda *a, **kw: "M1")
+    monkeypatch.setattr(crosspost, "post_facebook", lambda *a, **kw: "V1")
+    tried = []
+
+    def threads(cfg, video, text, link=None, ready=False):
+        tried.append(link)
+        if "cdninstagram" in link:
+            raise RuntimeError("Threads could not process the video: UNKNOWN")
+        return "T1"
+
+    monkeypatch.setattr(crosspost, "post_threads", threads)
+    assert crosspost.post_all(cfg, now) == {"instagram": 1, "facebook": 1, "threads": 1}
+    assert tried == ["https://cdninstagram.com/M1.mp4", "https://video.xx.fbcdn.net/V1.mp4"]
