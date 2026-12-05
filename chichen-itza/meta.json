@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "chichen-itza",
+  "query": "chichen itza",
+  "source": "sketchfab",
+  "uid": "sketchfab:4fc274effa124494aa7c3ac835c78d69",
+  "title": "Chichen_Itza",
+  "author": "BaderBlade",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-4fc274effa124494aa7c3ac835c78d69",
+  "checked": "vision",
+  "triangles": 2158,
+  "bytes": 2557324,
+  "size": [
+    1.9895,
+    0.9827,
+    2
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "stone pyramid with stepped terraces, sunken court, limestone walls",
+  "added": "2026-12-05T10:56:48+00:00"
+}

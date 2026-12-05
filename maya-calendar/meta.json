@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "maya-calendar",
+  "query": "maya calendar",
+  "source": "sketchfab",
+  "uid": "sketchfab:b58714119c874f569df842cbfda11451",
+  "title": "Mayan Calendar",
+  "author": "idccollective",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-b58714119c874f569df842cbfda11451",
+  "checked": "vision",
+  "triangles": 39992,
+  "bytes": 1796360,
+  "size": [
+    71.4551,
+    57.9172,
+    18.2214
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "ancient stone glyphs with long count numerals",
+  "added": "2026-12-05T10:57:01+00:00"
+}
