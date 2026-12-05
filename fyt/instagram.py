@@ -35,7 +35,7 @@ USER_AGENT = "wiki-render-pipeline/0.1 (https://github.com/flyfir248/wiki-render
 MAX_CAPTION = 2200
 BODY_CHARS = 300
 CHECK_EVERY = 15  # seconds between checks while Instagram processes the video
-MAX_CHECKS = 40  # 10 minutes
+MAX_CHECKS = 80  # 20 minutes: a long Short's Reel can take Instagram more than 10
 SKIP_TAGS = {"shorts", "youtubeshorts", "short", "youtube", "reels"}
 ATTRIBUTION = re.compile(r'Based on the Wikipedia article "(.+?)" \((.+?)\), licensed (CC BY-SA [\d.]+)\.')
 WORKFLOW = "daily-short.yml"
@@ -206,9 +206,59 @@ def _db(level: float | None) -> str:
 AUTO = object()  # publish(link=AUTO): put the video on the temporary host itself, if instagram.host names one
 
 
+# Supabase Storage: a public bucket in the channel's own Supabase project (SUPABASE_URL and
+# SUPABASE_SERVICE_KEY secrets). Unlike the free hosts it serves a plain video/mp4 link, which Threads
+# needs; each video is deleted once the Short is posted.
+SUPABASE_BUCKET = "reels"
+
+
+def _supabase() -> tuple[str, dict] | None:
+    url, key = secret("SUPABASE_URL"), secret("SUPABASE_SERVICE_KEY")
+    if not (url and key):
+        return None
+    headers = {"apikey": key}
+    if key.startswith("eyJ"):  # a legacy service_role JWT; the newer sb_secret_ keys go in apikey alone
+        headers["Authorization"] = f"Bearer {key}"
+    return url.rstrip("/"), headers
+
+
+def supabase(video: Path, session=requests) -> str:
+    """Upload the video to the Supabase bucket; returns its public link."""
+    base, headers = _supabase()
+    name = f"{video.parent.name}-{int(time.time())}.mp4"
+    with video.open("rb") as f:
+        r = session.post(
+            f"{base}/storage/v1/object/{SUPABASE_BUCKET}/{name}",
+            headers={**headers, "Content-Type": "video/mp4", "x-upsert": "true", "cache-control": "300"},
+            data=f,
+            timeout=600,
+        )
+    if r.status_code >= 400:
+        raise RuntimeError(f"Supabase refused the video ({r.status_code}): {r.text[:200]}")
+    return f"{base}/storage/v1/object/public/{SUPABASE_BUCKET}/{name}"
+
+
+def unhost(link: str | None, session=requests) -> None:
+    """Delete a video put in the Supabase bucket, once every platform has fetched it."""
+    sb = _supabase()
+    if not (sb and link and link.startswith(f"{sb[0]}/storage/v1/object/public/{SUPABASE_BUCKET}/")):
+        return
+    name = link.rsplit("/", 1)[1]
+    try:
+        session.delete(f"{sb[0]}/storage/v1/object/{SUPABASE_BUCKET}", json={"prefixes": [name]}, headers=sb[1], timeout=60)
+    except requests.RequestException as e:
+        print(f"::warning::could not delete {name} from Supabase: {e}")
+
+
 def hosted(cfg: Config, upload: Path, session=requests, sleep=time.sleep, always: bool = False) -> str | None:
-    """A public link to the video from the temporary host (instagram.host, or litterbox when `always`),
-    or None with a warning when the host is down, so the caller can upload the file itself instead."""
+    """A public link to the video: from the Supabase bucket when its secrets are set, else from the
+    temporary host (instagram.host, or litterbox when `always`). None, with a warning, when that fails,
+    so the caller can upload the file itself instead."""
+    if _supabase():
+        try:
+            return supabase(upload, session)
+        except (RuntimeError, requests.RequestException) as e:
+            print(f"::warning::{str(e)[:300]}; trying the temporary host")
     host = HOSTS.get(cfg.instagram.host) or (litterbox if always else None)
     if host is None:
         return None

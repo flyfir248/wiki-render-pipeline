@@ -627,6 +627,11 @@ times at most; running the workflow by hand with task `reels` gives those that r
   app secret (**App settings > Basic**, Threads app secret) as `THREADS_APP_SECRET`. Threads tokens last
   60 days; with the app secret the run renews it every week and keeps it in `state.db`, encrypted with the
   app secret. Threads only takes videos from a link: the temporary host's, or Instagram's or Facebook's copy.
+- **Video links (Supabase).** Threads only fetches videos from a plain public link, and the free temporary
+  hosts have been down or refused the uploads since December 2026. With the `SUPABASE_URL` and
+  `SUPABASE_SERVICE_KEY` secrets set (the project's URL, and its secret / service_role key from **Project
+  Settings > API Keys**), each Short's video goes to the public `reels` bucket of that Supabase project,
+  all three platforms fetch it from there, and it is deleted once they have.
 
 ## Monetization: read this before going hands-off
 

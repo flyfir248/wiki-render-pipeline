@@ -403,7 +403,9 @@ def post_short(cfg: Config, folder: Path, youtube_id: str, targets: list[str], e
 
             if "threads" in targets:
                 running["threads"] = pool.submit(_attempt, "threads", youtube_id, threads, texts["threads"]())
-            return {p: f.result() for p, f in running.items()}
+            results = {p: f.result() for p, f in running.items()}
+        instagram.unhost(link)
+        return results
 
 
 def post_all(cfg: Config, now: datetime | None = None, tmp: Path | None = None, platforms: tuple[str, ...] = ("instagram", *PLATFORMS)) -> dict[str, int]:
