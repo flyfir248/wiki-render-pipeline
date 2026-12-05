@@ -289,3 +289,47 @@ def test_an_upload_error_after_instagram_got_the_whole_file_still_posts(tmp_path
     s = S(["IN_PROGRESS", "FINISHED"])
     assert instagram.publish(_cfg(tmp_path), video, "hi", session=s, sleep=lambda _: None, link=None, ready=True) == "M1"
     assert s.calls[-2][1].endswith("/1/media_publish")
+
+
+def test_with_supabase_set_the_video_goes_to_its_bucket_and_is_deleted_after(tmp_path, monkeypatch):
+    monkeypatch.setenv("SUPABASE_URL", "https://abc.supabase.co/")
+    monkeypatch.setenv("SUPABASE_SERVICE_KEY", "sb_secret_x")
+    video = tmp_path / "job1" / "reel.mp4"
+    video.parent.mkdir()
+    video.write_bytes(b"x")
+    calls = []
+
+    class S:
+        def post(self, url, headers=None, data=None, timeout=None, **kw):
+            calls.append(("post", url, headers))
+            return _Resp({"Key": "reels/x"})
+
+        def delete(self, url, json=None, headers=None, timeout=None):
+            calls.append(("delete", url, json))
+            return _Resp({})
+
+    link = instagram.hosted(_cfg(tmp_path, host="litterbox"), video, S())
+    assert link.startswith("https://abc.supabase.co/storage/v1/object/public/reels/job1-") and link.endswith(".mp4")
+    upload = calls[0]
+    assert upload[1].startswith("https://abc.supabase.co/storage/v1/object/reels/job1-")
+    assert upload[2]["apikey"] == "sb_secret_x" and upload[2]["Content-Type"] == "video/mp4" and "Authorization" not in upload[2]
+    instagram.unhost(link, S())
+    assert calls[1] == ("delete", "https://abc.supabase.co/storage/v1/object/reels", {"prefixes": [link.rsplit("/", 1)[1]]})
+    instagram.unhost("https://litter.catbox.moe/abc.mp4", S())  # only its own bucket's files
+    assert len(calls) == 2
+
+
+def test_a_failing_supabase_falls_back_to_the_temporary_host(tmp_path, monkeypatch):
+    monkeypatch.setenv("SUPABASE_URL", "https://abc.supabase.co")
+    monkeypatch.setenv("SUPABASE_SERVICE_KEY", "eyJjwt")
+    monkeypatch.setitem(instagram.HOSTS, "litterbox", lambda video, session, sleep=None: "https://litter.catbox.moe/abc.mp4")
+    monkeypatch.setattr(instagram, "litterbox", instagram.HOSTS["litterbox"])
+    video = tmp_path / "reel.mp4"
+    video.write_bytes(b"x")
+
+    class S:
+        def post(self, url, headers=None, data=None, timeout=None, **kw):
+            assert headers["Authorization"] == "Bearer eyJjwt"
+            return _Resp({"message": "Bucket not found"}, status=404)
+
+    assert instagram.hosted(_cfg(tmp_path, host="litterbox"), video, S(), sleep=lambda _: None) == "https://litter.catbox.moe/abc.mp4"
