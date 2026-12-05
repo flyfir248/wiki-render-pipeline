@@ -203,8 +203,41 @@ def _db(level: float | None) -> str:
     return "none" if level is None else f"{level:.0f} dB"
 
 
-def publish(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep) -> str:
-    """Post a video as a Reel. Returns the Reel's media id."""
+AUTO = object()  # publish(link=AUTO): put the video on the temporary host itself, if instagram.host names one
+
+
+def hosted(cfg: Config, upload: Path, session=requests, sleep=time.sleep, always: bool = False) -> str | None:
+    """A public link to the video from the temporary host (instagram.host, or litterbox when `always`),
+    or None with a warning when the host is down, so the caller can upload the file itself instead."""
+    host = HOSTS.get(cfg.instagram.host) or (litterbox if always else None)
+    if host is None:
+        return None
+    try:
+        return host(upload, session, sleep=sleep) if host is litterbox else host(upload, session)
+    except (RuntimeError, requests.RequestException) as e:
+        print(f"::warning::the temporary host is down, so no link to the video: {str(e)[:300]}")
+        return None
+
+
+def media_url(cfg: Config, media_id: str, session=requests) -> str | None:
+    """The public link to a posted Reel's video on Instagram's own servers (for Threads to fetch)."""
+    creds = credentials()
+    if not creds:
+        return None
+    try:
+        r = session.get(f"{GRAPH}/{cfg.instagram.api_version}/{media_id}", params={"fields": "media_url"}, headers={"Authorization": f"OAuth {creds[0]}"}, timeout=30)
+        url = _json(r).get("media_url")
+    except (RuntimeError, requests.RequestException):
+        return None
+    return url if url and url.startswith("https://") else None
+
+
+def publish(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep, link=AUTO, ready: bool = False) -> str:
+    """Post a video as a Reel. Returns the Reel's media id.
+
+    `link`: a public link to the video already made (or None for none); by default the temporary host is
+    asked here. Without a link, or when Instagram can't fetch it, the file itself is uploaded (resumable).
+    `ready`: the video is already the copy re-encoded for Instagram."""
     creds = credentials()
     if not creds:
         raise RuntimeError("set INSTAGRAM_TOKEN and INSTAGRAM_USER_ID (see `python -m fyt ig-token`)")
@@ -217,40 +250,55 @@ def publish(cfg: Config, video: Path, text: str, session=requests, sleep=time.sl
         "share_to_feed": "true" if cfg.instagram.share_to_feed else "false",
         "thumb_offset": str(int(cfg.instagram.cover_seconds * 1000)),
     }
-    with tempfile.TemporaryDirectory() as tmp:
-        upload = for_instagram(video, Path(tmp) / "reel.mp4")
-        if cfg.instagram.host in HOSTS:
-            # Instagram fetches the video from a public link.
-            fields["video_url"] = HOSTS[cfg.instagram.host](upload, session)
-            container = _json(session.post(f"{GRAPH}/{v}/{user}/media", data=fields, headers=auth, timeout=60))["id"]
-        else:
-            created = _json(session.post(f"{GRAPH}/{v}/{user}/media", data={**fields, "upload_type": "resumable"}, headers=auth, timeout=60))
-            container = created["id"]
-            with upload.open("rb") as f:
-                r = session.post(
-                    created.get("uri") or f"{RUPLOAD}/{v}/{container}",
-                    headers={**auth, "offset": "0", "file_size": str(upload.stat().st_size)},
-                    data=f,
-                    timeout=900,
-                )
-            try:
-                _json(r)
-            except RuntimeError as e:
-                try:  # the container's own status usually names what Instagram didn't like
-                    state = session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status,status_code,video_status"}, headers=auth, timeout=30).text
-                except Exception:
-                    state = "(no status)"
-                raise RuntimeError(f"{e}; container {container}: {state[:500]}") from None
-    for _ in range(MAX_CHECKS):
-        state = _json(session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status_code,status"}, headers=auth, timeout=60))
-        code = state.get("status_code")
-        if code == "FINISHED":
-            break
-        if code in {"ERROR", "EXPIRED"}:
-            raise RuntimeError(f"Instagram could not process the video: {state.get('status') or code}")
-        sleep(CHECK_EVERY)
-    else:
+
+    def resumable(upload: Path) -> str:
+        created = _json(session.post(f"{GRAPH}/{v}/{user}/media", data={**fields, "upload_type": "resumable"}, headers=auth, timeout=60))
+        container = created["id"]
+        with upload.open("rb") as f:
+            r = session.post(
+                created.get("uri") or f"{RUPLOAD}/{v}/{container}",
+                headers={**auth, "offset": "0", "file_size": str(upload.stat().st_size)},
+                data=f,
+                timeout=900,
+            )
+        try:
+            _json(r)
+        except RuntimeError as e:
+            try:  # the container's own status usually names what Instagram didn't like
+                state = session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status,status_code,video_status"}, headers=auth, timeout=30).text
+            except Exception:
+                state = "(no status)"
+            raise RuntimeError(f"{e}; container {container}: {state[:500]}") from None
+        return container
+
+    def processed(container: str) -> None:
+        for _ in range(MAX_CHECKS):
+            state = _json(session.get(f"{GRAPH}/{v}/{container}", params={"fields": "status_code,status"}, headers=auth, timeout=60))
+            code = state.get("status_code")
+            if code == "FINISHED":
+                return
+            if code in {"ERROR", "EXPIRED"}:
+                raise RuntimeError(f"Instagram could not process the video: {state.get('status') or code}")
+            sleep(CHECK_EVERY)
         raise RuntimeError(f"Instagram was still processing the video after {MAX_CHECKS * CHECK_EVERY // 60} minutes")
+
+    with tempfile.TemporaryDirectory() as tmp:
+        upload = video if ready else for_instagram(video, Path(tmp) / "reel.mp4")
+        if link is AUTO:
+            link = hosted(cfg, upload, session, sleep)
+        container = None
+        if link:  # Instagram fetches the video from the public link
+            try:
+                container = _json(session.post(f"{GRAPH}/{v}/{user}/media", data={**fields, "video_url": link}, headers=auth, timeout=60))["id"]
+                processed(container)
+            except RuntimeError as e:
+                if "still processing" in str(e):
+                    raise
+                print(f"::warning::Instagram couldn't take the video from its link ({str(e)[:200]}); uploading the file")
+                container = None
+        if container is None:
+            container = resumable(upload)
+            processed(container)
     media = _json(session.post(f"{GRAPH}/{v}/{user}/media_publish", data={"creation_id": container}, headers=auth, timeout=60))["id"]
     try:
         link = _json(session.get(f"{GRAPH}/{v}/{media}", params={"fields": "permalink"}, headers=auth, timeout=30)).get("permalink")

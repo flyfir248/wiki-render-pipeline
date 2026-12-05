@@ -17,6 +17,7 @@ import hashlib
 import json
 import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -101,8 +102,8 @@ def page(cfg: Config, session=requests) -> tuple[str, str, str]:
     raise RuntimeError("the INSTAGRAM_TOKEN can't see the Facebook Page linked to the Instagram account (give it the Page as an asset)")
 
 
-def post_facebook(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep) -> str:
-    """Post a video as a Reel on the Page. Returns the video id."""
+def post_facebook(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep, link=instagram.AUTO, ready: bool = False) -> str:
+    """Post a video as a Reel on the Page. Returns the video id. `link` and `ready` as in instagram.publish."""
     page_id, _, token = page(cfg, session)
     v = cfg.instagram.api_version
     auth = {"Authorization": f"OAuth {token}"}
@@ -111,17 +112,19 @@ def post_facebook(cfg: Config, video: Path, text: str, session=requests, sleep=t
     video_id = start["video_id"]
     upload_url = start.get("upload_url") or f"{FB_UPLOAD}/{v}/{video_id}"
     with tempfile.TemporaryDirectory() as tmp:
-        upload = instagram.for_instagram(video, Path(tmp) / "reel.mp4")
+        upload = video if ready else instagram.for_instagram(video, Path(tmp) / "reel.mp4")
         r = None
-        if cfg.instagram.host in instagram.HOSTS:
+        if link is instagram.AUTO:
+            link = instagram.hosted(cfg, upload, session, sleep)
+        if link:
             try:
-                url = instagram.HOSTS[cfg.instagram.host](upload, session)
-                r = session.post(upload_url, headers={**auth, "file_url": url}, timeout=300)
+                r = session.post(upload_url, headers={**auth, "file_url": link}, timeout=300)
                 if r.status_code >= 400:  # Facebook couldn't fetch the link: send the file itself
                     print(f"::warning::Facebook couldn't fetch the video from its link ({r.status_code}: {r.text[:160]}); uploading the file")
                     r = None
-            except RuntimeError as e:
+            except requests.RequestException as e:
                 print(f"::warning::{e}; uploading the file to Facebook instead")
+                r = None
         if r is None:  # Facebook, unlike Instagram, takes the file directly
             with upload.open("rb") as f:
                 r = session.post(upload_url, headers={**auth, "offset": "0", "file_size": str(upload.stat().st_size)}, data=f, timeout=900)
@@ -154,6 +157,17 @@ def post_facebook(cfg: Config, video: Path, text: str, session=requests, sleep=t
         link = "https://www.facebook.com" + link
     print(f"posted to Facebook: {link or video_id}")
     return video_id
+
+
+def video_source(cfg: Config, video_id: str, session=requests) -> str | None:
+    """The public link to a posted Facebook Reel's video file (for Threads to fetch)."""
+    try:
+        _, _, token = page(cfg, session)
+        r = session.get(f"{instagram.GRAPH}/{cfg.instagram.api_version}/{video_id}", params={"fields": "source"}, headers={"Authorization": f"OAuth {token}"}, timeout=30)
+        url = _json(r, "Facebook").get("source")
+    except (RuntimeError, KeyError, requests.RequestException):
+        return None
+    return url if url and url.startswith("https://") else None
 
 
 def check_facebook(cfg: Config, session=requests) -> str:
@@ -219,7 +233,9 @@ def threads_token(cfg: Config, session=requests, now: datetime | None = None) ->
     return token
 
 
-def post_threads(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep) -> str:
+def post_threads(cfg: Config, video: Path, text: str, session=requests, sleep=time.sleep, link=instagram.AUTO, ready: bool = False) -> str:
+    """Threads only fetches videos from a link: `link` is one already made, or a function that returns one
+    (called only once the token works); by default the temporary host is asked here."""
     token = threads_token(cfg, session)
     if not token:
         raise RuntimeError("set THREADS_TOKEN")
@@ -227,9 +243,16 @@ def post_threads(cfg: Config, video: Path, text: str, session=requests, sleep=ti
     fields = {"media_type": "VIDEO", "text": text}
     if cfg.threads.topic.strip():
         fields["topic_tag"] = cfg.threads.topic.strip()
-    host = instagram.HOSTS.get(cfg.instagram.host, instagram.litterbox)  # Threads only fetches from a link
-    with tempfile.TemporaryDirectory() as tmp:
-        fields["video_url"] = host(instagram.for_instagram(video, Path(tmp) / "reel.mp4"), session)
+    if link is instagram.AUTO:
+        with tempfile.TemporaryDirectory() as tmp:
+            upload = video if ready else instagram.for_instagram(video, Path(tmp) / "reel.mp4")
+            host = instagram.HOSTS.get(cfg.instagram.host, instagram.litterbox)
+            link = host(upload, session)
+    elif callable(link):
+        link = link()
+    if not link:
+        raise RuntimeError("no public link to the video for Threads to fetch")
+    fields["video_url"] = link
     container = _json(session.post(f"{THREADS}/v1.0/me/threads", data=fields, params=params, timeout=60), "Threads")["id"]
 
     def done() -> bool:
@@ -297,3 +320,117 @@ def post_due(cfg: Config, platform: str, now: datetime | None = None, tmp: Path 
             uploads.crosspost_done(youtube_id, platform, post_id)
             posted += 1
     return posted
+
+
+# All platforms at once
+
+
+def _ready(cfg: Config, platform: str) -> bool:
+    """Whether `platform` is switched on, has its secrets and they work (a setup problem costs no tries)."""
+    if platform == "instagram":
+        ig = cfg.instagram
+        if not instagram.credentials():
+            print("no INSTAGRAM_TOKEN / INSTAGRAM_USER_ID; Reels not posted")
+            return False
+        if not (ig.enabled and ig.publish):
+            print("Instagram posting is off (instagram.enabled and instagram.publish in channel.yaml)")
+            print(instagram.check(cfg))  # so the secrets can be tested before posting is turned on
+            return False
+        works = instagram.check(cfg)
+    else:
+        settings, has_secrets, check, _, _ = PLATFORMS[platform]
+        if not settings(cfg).publish:
+            return False
+        if not has_secrets():
+            print(f"::warning::{platform}.publish is on but its secrets aren't set; nothing posted to {platform.title()}")
+            return False
+        works = check(cfg)
+    print(works)
+    return not works.startswith("::warning::")
+
+
+def _attempt(platform: str, youtube_id: str, post, *args, **kw) -> str | None:
+    try:
+        return post(*args, **kw)
+    except Exception as e:
+        print(f"::warning::https://youtu.be/{youtube_id} not posted to {'Instagram' if platform == 'instagram' else platform.title()}: {e}")
+        return None
+
+
+def post_short(cfg: Config, folder: Path, youtube_id: str, targets: list[str], earlier: dict[str, str] | None = None) -> dict[str, str | None]:
+    """Post one Short to every platform in `targets` at the same time. Returns platform -> post id (None: failed).
+
+    The video is re-encoded once and put on the temporary host once, and all platforms get that link.
+    When the host is down, Instagram and Facebook take the file itself, and Threads (which only fetches
+    from a link) gets the link to the copy Instagram or Facebook now hold, from this run or an earlier one."""
+    earlier = earlier or {}
+    texts = {
+        "instagram": lambda: instagram.caption_for(cfg, folder),
+        "facebook": lambda: facebook_text(cfg, folder, youtube_id),
+        "threads": lambda: threads_text(cfg, folder, youtube_id),
+    }
+    posts = {"instagram": instagram.publish, "facebook": post_facebook}
+    sources = {"instagram": instagram.media_url, "facebook": video_source}
+    with tempfile.TemporaryDirectory() as tmp:
+        upload = instagram.for_instagram(folder / "video.mp4", Path(tmp) / "reel.mp4")
+        link = instagram.hosted(cfg, upload, always="threads" in targets)  # None: no host set, or it is down
+        with ThreadPoolExecutor(max_workers=len(targets) or 1) as pool:
+            running = {}
+            for p in ("instagram", "facebook"):
+                if p in targets:
+                    running[p] = pool.submit(_attempt, p, youtube_id, posts[p], cfg, upload, texts[p](), link=link, ready=True)
+
+            def threads_link() -> str | None:
+                if link:
+                    return link
+                for p in ("instagram", "facebook"):  # wait for whichever is posting it now, else one already up
+                    post_id = running[p].result() if p in running else earlier.get(p)
+                    url = sources[p](cfg, post_id) if post_id else None
+                    if url:
+                        print(f"Threads fetches the video from its copy on {p.title()}")
+                        return url
+                raise RuntimeError("the temporary host is down and the video isn't on Instagram or Facebook yet to link to")
+
+            if "threads" in targets:
+                running["threads"] = pool.submit(_attempt, "threads", youtube_id, post_threads, cfg, upload, texts["threads"](), link=threads_link, ready=True)
+            return {p: f.result() for p, f in running.items()}
+
+
+def post_all(cfg: Config, now: datetime | None = None, tmp: Path | None = None, platforms: tuple[str, ...] = ("instagram", *PLATFORMS)) -> dict[str, int]:
+    """Post the Shorts that have gone public on YouTube to every platform that is on, each Short to all of
+    them at the same time. Returns platform -> how many were posted."""
+    ready = [p for p in platforms if _ready(cfg, p)]
+    counts = {p: 0 for p in ready}
+    if not ready:
+        return counts
+    now = now or datetime.now(timezone.utc)
+    uploads = Uploads(cfg)
+    since = (now - timedelta(hours=cfg.instagram.max_age_hours)).isoformat(timespec="seconds")
+    uploads.queue_recent_shorts(since)
+    at = now.isoformat(timespec="seconds")
+    shorts: dict[str, tuple[str, str | None, list[str]]] = {}
+    for p in ready:
+        rows = uploads.due_reels(at, since) if p == "instagram" else uploads.due_crossposts(p, at, since)
+        limit = cfg.instagram.max_per_run if p == "instagram" else getattr(cfg, p).max_per_run
+        for youtube_id, job_id, run in rows[:limit]:
+            shorts.setdefault(youtube_id, (job_id, run, []))[2].append(p)
+
+    def done(youtube_id: str, p: str, post_id: str | None) -> None:
+        if p == "instagram":
+            uploads.reel_done(youtube_id, post_id)
+        else:
+            uploads.crosspost_done(youtube_id, p, post_id)
+        counts[p] += bool(post_id)
+
+    with tempfile.TemporaryDirectory() as own:
+        for youtube_id, (job_id, run, targets) in shorts.items():
+            folder = instagram.find_files(cfg, job_id, run, tmp or Path(own)) if job_id else None
+            if folder is None:
+                print(f"::warning::no video file for https://youtu.be/{youtube_id}; not posted to {', '.join(targets)}")
+                for p in targets:
+                    done(youtube_id, p, None)
+                continue
+            earlier = {p: uploads.posted_id(youtube_id, p) for p in ("instagram", "facebook") if p not in targets}
+            for p, post_id in post_short(cfg, folder, youtube_id, targets, {k: v for k, v in earlier.items() if v}).items():
+                done(youtube_id, p, post_id)
+    return counts

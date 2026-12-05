@@ -259,6 +259,27 @@ class Uploads:
             self.db.execute("update crossposts set tries=tries+1 where youtube_id=? and platform=?", (youtube_id, platform))
         self.db.commit()
 
+    def posted_id(self, youtube_id: str, platform: str) -> str | None:
+        """The id of the Short's post on `platform` (instagram, facebook, threads), if it is up there."""
+        if platform == "instagram":
+            row = self.db.execute("select media_id from reels where youtube_id=? and posted is not null", (youtube_id,)).fetchone()
+        else:
+            row = self.db.execute(
+                "select post_id from crossposts where youtube_id=? and platform=? and posted is not null", (youtube_id, platform)
+            ).fetchone()
+        return row[0] if row else None
+
+    def retry_crossposts(self, since: str) -> int:
+        """Give Shorts public since `since` that never made it to a platform their tries back. Returns how many."""
+        n = self.db.execute("update reels set tries=0 where posted is null and tries > 0 and coalesce(due, '') >= ?", (since,)).rowcount
+        n += self.db.execute(
+            "update crossposts set tries=0 where posted is null and tries > 0"
+            " and youtube_id in (select youtube_id from reels where coalesce(due, '') >= ?)",
+            (since,),
+        ).rowcount
+        self.db.commit()
+        return n
+
     def filled(self) -> dict[str, tuple[str, str]]:
         """slot -> (youtube_id, publish_at)"""
         rows = self.db.execute("select slot, youtube_id, publish_at from uploads where slot is not null")
