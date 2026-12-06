@@ -1,0 +1,1375 @@
+{
+ "project": "proj-lake-natron",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "drone_hz": 49,
+ "hook": [
+  "THIS LAKE TURNS",
+  "ANIMALS TO STONE"
+ ],
+ "dramatized": [],
+ "characters": {},
+ "lines": [
+  {
+   "say": "In northern Tanzania, there's a lake so harsh it can turn dead animals to stone."
+  },
+  {
+   "say": "Lake Natron's water can reach a pH above twelve.",
+   "show": "Lake Natron's water can reach a pH above 12."
+  },
+  {
+   "say": "And it can heat up to sixty degrees.",
+   "show": "And it can heat up to 60 \u00b0C."
+  },
+  {
+   "say": "Salt-loving microbes stain it blood red."
+  },
+  {
+   "say": "Animals that die in it can end up coated in minerals, preserved like statues."
+  },
+  {
+   "say": "Yet for one bird, it's the safest place on Earth.",
+   "gap": 0.5
+  },
+  {
+   "say": "About three quarters of the world's lesser flamingos are born here.",
+   "show": "About 75% of the world's lesser flamingos are born here."
+  },
+  {
+   "say": "Predators can't cross the caustic water to reach their nests."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "pH 12"
+  },
+  {
+   "shot": "s04",
+   "text": "60 \u00b0C"
+  },
+  {
+   "shot": "s09",
+   "text": "75%",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.4,
+   "size": "wide",
+   "purpose": "hook: a bird turned to stone",
+   "grade": {
+    "contrast": 1.06,
+    "lift": -0.01
+   },
+   "camera": [
+    [
+     0,
+     540,
+     900,
+     1.14
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.02
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "the shore of Lake Natron in northern Tanzania, shallow blood-red and orange soda lake, white salt crust, the volcano Ol Doinyo Lengai on the horizon, hazy hot sky, background plate, no people, vertical composition",
+     "objects": [
+      "red lake",
+      "salt crust",
+      "Ol Doinyo Lengai volcano",
+      "hazy sky",
+      "distant shoreline"
+     ]
+    },
+    {
+     "name": "shore",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1050
+     ],
+     "size": [
+      1200,
+      700
+     ],
+     "prompt": "a cluster of shoreline details: white trona salt crust plates, cracked soda mud, dead dry reeds, pale pebbles, small salt pillars, a bleached branch, mineral-crusted stones, shallow red pools",
+     "key": true,
+     "objects": [
+      "salt crust plates",
+      "cracked soda mud",
+      "dead reeds",
+      "pale pebbles",
+      "salt pillars",
+      "bleached branch",
+      "crusted stones",
+      "red pools"
+     ]
+    },
+    {
+     "name": "bird",
+     "kind": "HERO",
+     "depth": 0.95,
+     "pos": [
+      300,
+      780
+     ],
+     "size": [
+      520,
+      620
+     ],
+     "prompt": "a small dead bird calcified into a chalky white mineral statue, wings folded, perched upright on a rock, side view",
+     "key": true,
+     "objects": [
+      "calcified bird statue"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a foreground slab of white salt crust and a dead reed stem",
+     "key": true,
+     "objects": [
+      "salt slab",
+      "dead reed"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 320,
+     "color": "#F4D6C0",
+     "opacity": 0.28
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFE6D0",
+     "opacity": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "size": "wide",
+   "purpose": "place and scale from above",
+   "camera": [
+    [
+     0,
+     540,
+     820,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     1000,
+     1.07
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "high aerial view of Lake Natron in northern Tanzania, shallow blood-red and orange soda lake, white salt crust, the volcano Ol Doinyo Lengai on the horizon, hazy hot sky, swirling red, orange and pink water patterns, white salt flats, a dark volcanic cone, background plate, no people, vertical composition",
+     "objects": [
+      "red water swirls",
+      "salt flats",
+      "volcano",
+      "escarpment",
+      "sky"
+     ]
+    },
+    {
+     "name": "flats",
+     "kind": "MID",
+     "depth": 0.55,
+     "pos": [
+      -60,
+      1050
+     ],
+     "size": [
+      1200,
+      700
+     ],
+     "prompt": "aerial detail cluster: small salt islands, dry river channels, soda crust ridges, a dirt track, thorn trees, a Maasai boma enclosure, a lone acacia, scattered rocks",
+     "key": true,
+     "objects": [
+      "salt islands",
+      "river channels",
+      "crust ridges",
+      "dirt track",
+      "thorn trees",
+      "boma",
+      "acacia",
+      "rocks"
+     ]
+    },
+    {
+     "name": "cloud",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      -100,
+      500
+     ],
+     "size": [
+      900,
+      360
+     ],
+     "prompt": "a long drifting white cloud seen from above, soft edges",
+     "key": true,
+     "objects": [
+      "drifting cloud"
+     ],
+     "path": [
+      [
+       0,
+       -160,
+       500
+      ],
+      [
+       5,
+       40,
+       480
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.4,
+     "pos": [
+      -160,
+      -200
+     ],
+     "size": [
+      1300,
+      600
+     ],
+     "prompt": "the blurred tip of a light aircraft wing strut at the top edge of frame",
+     "key": true,
+     "objects": [
+      "aircraft wing strut"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 700,
+     "height": 400,
+     "color": "#F4D6C0",
+     "opacity": 0.3
+    },
+    {
+     "kind": "birds",
+     "count": 4,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "medium",
+   "purpose": "caustic: pH above 12",
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.1
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "close view of the caustic edge of a red soda lake, foamy alkaline scum, white crystals growing on the mud, bright harsh light, background plate, no people, vertical composition",
+     "objects": [
+      "red water",
+      "alkaline foam",
+      "white crystals",
+      "mud bank"
+     ]
+    },
+    {
+     "name": "edge",
+     "kind": "MID",
+     "depth": 0.8,
+     "pos": [
+      -40,
+      1150
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "a cluster of shoreline details: soda crystal crusts, foam clumps, dead reed stalks, cracked mud plates, a bleached bone, small salt pillars",
+     "key": true,
+     "objects": [
+      "soda crystals",
+      "foam clumps",
+      "dead reeds",
+      "mud plates",
+      "bleached bone",
+      "salt pillars"
+     ]
+    },
+    {
+     "name": "jar",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      330,
+      640
+     ],
+     "size": [
+      440,
+      720
+     ],
+     "prompt": "a glass sample bottle filled with blood-red lake water standing on a white salt crust rock, a paper pH strip turned deep purple leaning against it",
+     "key": true,
+     "objects": [
+      "sample bottle and pH strip"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1350
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a foreground white salt crust ledge",
+     "key": true,
+     "objects": [
+      "salt ledge"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 300,
+     "color": "#FFE8D8",
+     "opacity": 0.25
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      800,
+      1080,
+      1800
+     ],
+     "color": "#FFFFFF",
+     "opacity": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium",
+   "purpose": "heat: up to 60 C",
+   "grade": {
+    "contrast": 1.03,
+    "lift": 0.03
+   },
+   "camera": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     940,
+     1.09
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "shimmering hot shallows of a red soda lake at noon, white-hot sky, heat haze over the water, steam-like shimmer, distant volcano, background plate, no people, vertical composition",
+     "objects": [
+      "white-hot sky",
+      "heat shimmer",
+      "red shallows",
+      "distant volcano"
+     ]
+    },
+    {
+     "name": "shallows",
+     "kind": "MID",
+     "depth": 0.75,
+     "pos": [
+      -40,
+      1150
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "a cluster of hot shallows details: bubbling mud pockets, cracked salt plates, dead reeds, a sun-bleached log, small rocks, crusted pools",
+     "key": true,
+     "objects": [
+      "mud pockets",
+      "salt plates",
+      "dead reeds",
+      "bleached log",
+      "rocks",
+      "crusted pools"
+     ]
+    },
+    {
+     "name": "probe",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      360,
+      560
+     ],
+     "size": [
+      400,
+      900
+     ],
+     "prompt": "an old field thermometer with a long metal probe stuck into red mud, round dial with the needle pointing high, sun glare on the glass",
+     "key": true,
+     "objects": [
+      "field thermometer"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a foreground dry thorn branch in harsh sunlight",
+     "key": true,
+     "objects": [
+      "thorn branch"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 460,
+     "color": "#FFF0D8",
+     "opacity": 0.38
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFF0D8",
+     "opacity": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide",
+   "purpose": "why red: microbial mats from above",
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.08
+    ],
+    [
+     1.0,
+     560,
+     920,
+     1.0
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "top-down view of a soda lake surface, abstract patterns of blood-red, orange, pink and white microbial mats and salt crust polygons, like a painting, background plate, no people, vertical composition",
+     "objects": [
+      "red microbial mats",
+      "orange swirls",
+      "pink shallows",
+      "salt polygons",
+      "white crust"
+     ]
+    },
+    {
+     "name": "mats",
+     "kind": "MID",
+     "depth": 0.5,
+     "pos": [
+      -60,
+      900
+     ],
+     "size": [
+      1200,
+      800
+     ],
+     "prompt": "a cluster of floating details on a red soda lake seen from above: salt rafts, foam lines, small crust islands, flamingo feathers, ripples, reed debris, crystal plates, a dark channel",
+     "key": true,
+     "objects": [
+      "salt rafts",
+      "foam lines",
+      "crust islands",
+      "feathers",
+      "ripples",
+      "reed debris",
+      "crystal plates",
+      "dark channel"
+     ]
+    },
+    {
+     "name": "flock",
+     "kind": "HERO",
+     "depth": 1.0,
+     "pos": [
+      200,
+      520
+     ],
+     "size": [
+      640,
+      420
+     ],
+     "prompt": "a small V of pink lesser flamingos flying, seen from above, wings spread",
+     "key": true,
+     "objects": [
+      "flamingos flying"
+     ],
+     "path": [
+      [
+       0,
+       120,
+       600
+      ],
+      [
+       4,
+       420,
+       420
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.5,
+     "pos": [
+      -200,
+      1400
+     ],
+     "size": [
+      900,
+      700
+     ],
+     "prompt": "soft out-of-focus pink feather at the frame edge",
+     "key": true,
+     "objects": [
+      "feather"
+     ],
+     "blur": 6
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 500,
+     "height": 400,
+     "color": "#FFD0C0",
+     "opacity": 0.2
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "color": "#FFFFFF",
+     "opacity": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "share": 1.2,
+   "size": "medium",
+   "purpose": "the statues: calcified animals on a ledge",
+   "grade": {
+    "contrast": 1.06,
+    "lift": -0.01
+   },
+   "vignette": 0.32,
+   "camera": [
+    [
+     0,
+     500,
+     960,
+     1.04
+    ],
+    [
+     1.0,
+     580,
+     960,
+     1.04
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a grey stone ledge above a red soda lake under an overcast sky, muted sombre light, dead reeds, background plate, no people, vertical composition",
+     "objects": [
+      "stone ledge",
+      "red lake",
+      "overcast sky",
+      "dead reeds"
+     ]
+    },
+    {
+     "name": "ledge",
+     "kind": "MID",
+     "depth": 0.7,
+     "pos": [
+      -40,
+      820
+     ],
+     "size": [
+      1150,
+      700
+     ],
+     "prompt": "a cluster of mineral-crusted remains on a ledge: a chalky white calcified bat, a calcified swallow, a calcified fish eagle, a crusted dove, white mineral crusts, dead twigs",
+     "key": true,
+     "objects": [
+      "calcified bat",
+      "calcified swallow",
+      "calcified fish eagle",
+      "crusted dove",
+      "mineral crusts",
+      "dead twigs"
+     ]
+    },
+    {
+     "name": "eagle",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      300,
+      520
+     ],
+     "size": [
+      560,
+      700
+     ],
+     "prompt": "a calcified fish eagle statue, chalky white mineral crust, wings half open, perched on a stone, three-quarter view, eerie",
+     "key": true,
+     "objects": [
+      "calcified fish eagle"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a foreground dark stone and dead reed silhouettes",
+     "key": true,
+     "objects": [
+      "dark stone",
+      "dead reeds"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 300,
+     "color": "#C8C0C0",
+     "opacity": 0.25
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      200,
+      600,
+      900,
+      1500
+     ],
+     "color": "#E0E0E0",
+     "opacity": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "medium",
+   "purpose": "turn: one living bird lands",
+   "camera": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     940,
+     1.08
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a red soda lake at golden hour, warm pink light, calm water reflections, the volcano silhouette, background plate, no people, vertical composition",
+     "objects": [
+      "red lake",
+      "golden light",
+      "reflections",
+      "volcano silhouette"
+     ]
+    },
+    {
+     "name": "flock",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -40,
+      1000
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "a loose group of pink lesser flamingos standing in red shallow water, heads down feeding",
+     "key": true,
+     "objects": [
+      "flamingo group",
+      "feeding flamingos",
+      "ripples",
+      "salt crust",
+      "reeds",
+      "nest mounds"
+     ]
+    },
+    {
+     "name": "flamingo",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      180,
+      420
+     ],
+     "size": [
+      720,
+      720
+     ],
+     "prompt": "a single lesser flamingo landing with wings spread wide, legs down, deep pink, side view",
+     "key": true,
+     "objects": [
+      "landing flamingo"
+     ],
+     "path": [
+      [
+       0,
+       120,
+       360
+      ],
+      [
+       1.6,
+       220,
+       520
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1350
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "foreground red water ripples and a salt crust edge",
+     "key": true,
+     "objects": [
+      "ripples",
+      "salt crust"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 300,
+     "color": "#FFC8B0",
+     "opacity": 0.22
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFE0D0",
+     "opacity": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "share": 1.2,
+   "size": "wide",
+   "purpose": "scale: the nursery of a species",
+   "camera": [
+    [
+     0,
+     540,
+     1000,
+     1.12
+    ],
+    [
+     1.0,
+     540,
+     920,
+     1.0
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a vast pink carpet of hundreds of thousands of lesser flamingos on the white salt flats of a red soda lake, the volcano behind, golden hour, background plate, no people, vertical composition",
+     "objects": [
+      "flamingo multitudes",
+      "salt flats",
+      "red lake",
+      "volcano",
+      "golden sky"
+     ]
+    },
+    {
+     "name": "nests",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1000
+     ],
+     "size": [
+      1200,
+      700
+     ],
+     "prompt": "a cluster of flamingo nest mounds made of mud on salt flats, grey fluffy chicks, eggs, adult flamingos standing, feathers, footprints, a cr\u00e8che of chicks",
+     "key": true,
+     "objects": [
+      "mud nest mounds",
+      "grey chicks",
+      "eggs",
+      "adult flamingos",
+      "feathers",
+      "footprints",
+      "chick cr\u00e8che",
+      "salt flat"
+     ]
+    },
+    {
+     "name": "chick",
+     "kind": "HERO",
+     "depth": 0.95,
+     "pos": [
+      360,
+      820
+     ],
+     "size": [
+      420,
+      520
+     ],
+     "prompt": "a fluffy grey lesser flamingo chick standing on a mud nest mound, front view",
+     "key": true,
+     "objects": [
+      "flamingo chick"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1250
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "foreground pink flamingo legs and bodies out of focus at the frame edge",
+     "key": true,
+     "objects": [
+      "flamingo bodies"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 320,
+     "color": "#FFC8B0",
+     "opacity": 0.25
+    },
+    {
+     "kind": "birds",
+     "count": 6,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "size": "medium",
+   "purpose": "payoff: predators stop at the water",
+   "camera": [
+    [
+     0,
+     520,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     580,
+     960,
+     1.05
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "looking across a wide red caustic lagoon toward a distant salt island covered in pink flamingo nests, hot hazy light, background plate, no people, vertical composition",
+     "objects": [
+      "red lagoon",
+      "salt island",
+      "flamingo nests",
+      "hazy sky"
+     ]
+    },
+    {
+     "name": "bank",
+     "kind": "MID",
+     "depth": 0.8,
+     "pos": [
+      -40,
+      1150
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "a cluster of near-shore details: cracked soda mud, paw prints, dead reeds, crusted stones, a bleached bone, foam lines",
+     "key": true,
+     "objects": [
+      "cracked mud",
+      "paw prints",
+      "dead reeds",
+      "crusted stones",
+      "bleached bone",
+      "foam lines"
+     ]
+    },
+    {
+     "name": "jackal",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      60,
+      700
+     ],
+     "size": [
+      560,
+      520
+     ],
+     "prompt": "a golden jackal standing at the edge of red water, hesitating, one paw raised, side view facing right",
+     "key": true,
+     "objects": [
+      "jackal at water edge"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a foreground thorn bush silhouette",
+     "key": true,
+     "objects": [
+      "thorn bush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 380,
+     "color": "#FFE0C8",
+     "opacity": 0.3
+    },
+    {
+     "kind": "birds",
+     "count": 5,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide",
+   "purpose": "loop: the stone bird and the living flock",
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.02
+    ],
+    [
+     1.0,
+     540,
+     900,
+     1.12
+    ]
+   ],
+   "layers": [
+    {
+     "name": "bg",
+     "borrow": "s01",
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "objects": [
+      "red lake",
+      "salt crust",
+      "volcano",
+      "hazy sky",
+      "shoreline"
+     ]
+    },
+    {
+     "name": "shore",
+     "borrow": "s01",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1050
+     ],
+     "size": [
+      1200,
+      700
+     ],
+     "objects": [
+      "salt crust plates",
+      "cracked soda mud",
+      "dead reeds",
+      "pale pebbles",
+      "salt pillars",
+      "bleached branch",
+      "crusted stones",
+      "red pools"
+     ]
+    },
+    {
+     "name": "flock",
+     "borrow": "s05",
+     "kind": "MID",
+     "depth": 0.4,
+     "pos": [
+      -200,
+      300
+     ],
+     "size": [
+      640,
+      420
+     ],
+     "path": [
+      [
+       0,
+       -300,
+       320
+      ],
+      [
+       3,
+       500,
+       260
+      ]
+     ],
+     "objects": [
+      "flamingos crossing"
+     ]
+    },
+    {
+     "name": "bird",
+     "borrow": "s01",
+     "kind": "HERO",
+     "depth": 0.95,
+     "pos": [
+      300,
+      780
+     ],
+     "size": [
+      520,
+      620
+     ],
+     "objects": [
+      "calcified bird statue"
+     ]
+    },
+    {
+     "name": "fg",
+     "borrow": "s01",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "objects": [
+      "salt slab",
+      "dead reed"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 320,
+     "color": "#F4D6C0",
+     "opacity": 0.28
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFE6D0",
+     "opacity": 0.35
+    }
+   ]
+  }
+ ]
+}
