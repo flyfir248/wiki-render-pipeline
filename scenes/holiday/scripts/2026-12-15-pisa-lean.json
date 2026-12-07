@@ -1,0 +1,22 @@
+{
+  "core_message": "The Leaning Tower of Pisa reopened on 15 December 2001 after eleven years of repairs that straightened it by only 45 cm, on purpose, so it still leans.",
+  "mood": "curious",
+  "title": "The Tower They Fixed by Keeping the Lean",
+  "description": "Work on the bell tower of Pisa's cathedral began in August 1173, on soft ground and with a foundation only about three metres deep. It started to tilt while it was still being built. By 1990 the lean had reached 5.5 degrees, and the tower was closed to the public on 7 January 1990. Engineers then spent eleven years stabilising it: from 1993 they stacked 870 tonnes of lead counterweights at its foot, and later drew about 70 tonnes of soil out from under the raised side, with cables round the third storey for safety. The tower moved back by 45 cm, to the tilt it had in 1838, about 3.97 degrees. It reopened on 15 December 2001, still leaning. In May 2008 engineers said it had stopped moving for the first time in its history.\n\nSources: Wikipedia, Leaning Tower of Pisa.\n\nAnimated 3D illustration made with Three.js; places, buildings and people are stylised reconstructions, not archival footage.",
+  "tags": ["leaning tower of pisa", "pisa", "italy", "engineering", "architecture", "history", "on this day", "weird but true", "shorts"],
+  "thumbnail_text": "STILL LEANING",
+  "thumbnail_kicker": "Pisa, 2001",
+  "thumbnail_query": "leaning tower of pisa",
+  "comment_question": "Would you have straightened it all the way?",
+  "series": "On This Day",
+  "blender": "pisa-lean",
+  "scenes": [
+    {"type": "broll", "blender_shot": "P01", "narration": "In December 2001, the Leaning Tower of Pisa reopened after eleven years of repairs. And the engineers had made sure it still leaned.", "purpose": "hook"},
+    {"type": "broll", "blender_shot": "P02", "narration": "Building began in 1173, on soft ground, with a foundation only about three metres deep. Before it was finished, the tower had already started to tilt.", "purpose": "the start"},
+    {"type": "broll", "blender_shot": "P03", "narration": "By 1990 it leaned five and a half degrees, and it was closed to visitors. Experts feared it could one day fall.", "purpose": "the danger"},
+    {"type": "broll", "blender_shot": "P04", "narration": "So engineers stacked 870 tonnes of lead at its foot, then slowly drew soil out from under the high side, a little at a time.", "purpose": "the fix"},
+    {"type": "broll", "blender_shot": "P05", "narration": "The tower settled back by 45 centimetres, to the tilt it had in 1838. Straightening it fully was never the plan.", "purpose": "the result"},
+    {"type": "broll", "blender_shot": "P06", "narration": "The lean is what people come to see. And in 2008, engineers said it had stopped moving for the first time in its history.", "purpose": "payoff"}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"]
+}

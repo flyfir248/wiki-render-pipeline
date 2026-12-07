@@ -1,0 +1,65 @@
+{
+  "core_message": "On 16 December 1965 the Gemini 6A crew faked a UFO report to Mission Control, then played Jingle Bells on a smuggled harmonica and bells: the first music played in space.",
+  "mood": "playful",
+  "title": "The First Song Ever Played in Space",
+  "description": "Gemini 6A launched on 15 December 1965 with Wally Schirra and Tom Stafford, and that day flew within about 30 cm of Gemini 7, the first crewed space rendezvous. On 16 December, before heading home, Stafford radioed that he could see an object like a satellite going from north to south in a polar orbit, which looked as if it might re-enter soon. Then the crew played Jingle Bells: Schirra on an eight-note Hohner Little Lady harmonica and Stafford on a handful of small bells, both smuggled aboard. The capsule splashed down in the Atlantic the same day and was recovered by USS Wasp. The Smithsonian, which has the harmonica and bells on display, calls them the first musical instruments played in space.\n\nSources: Wikipedia, Gemini 6A; Smithsonian National Air and Space Museum.\n\nAnimated 3D illustration made with Three.js; spacecraft, places and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "gemini 6a",
+    "jingle bells",
+    "nasa",
+    "space history",
+    "christmas",
+    "astronauts",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "SANTA IN ORBIT?",
+  "thumbnail_kicker": "Gemini 6A, 1965",
+  "thumbnail_query": "gemini 6a jingle bells harmonica",
+  "comment_question": "What song would you play first in space?",
+  "series": "On This Day",
+  "blender": "gemini-jingle-bells",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "J01",
+      "narration": "On the sixteenth of December 1965, two astronauts in orbit told Mission Control they had spotted something strange.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "J02",
+      "narration": "Wally Schirra and Tom Stafford had just flown Gemini 6 to within about thirty centimetres of Gemini 7. The first rendezvous in space.",
+      "purpose": "context"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "J03",
+      "narration": "Then, calm as ever, Stafford reported a new object in a polar orbit, heading north to south, that looked like it might re-enter soon.",
+      "purpose": "the report"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "J04",
+      "narration": "And the crew played Jingle Bells. Schirra on a tiny harmonica, Stafford on a handful of bells. Both smuggled aboard.",
+      "purpose": "the twist"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "J05",
+      "narration": "Down in Houston, the flight controllers realised what was going on. It was mid December, and the strange object heading their way was Santa Claus.",
+      "purpose": "reaction"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "J06",
+      "narration": "They splashed down that same day. The harmonica and bells are now in the Smithsonian, called the first instruments ever played in space.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gemini_6A",
+    "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica"
+  ]
+}

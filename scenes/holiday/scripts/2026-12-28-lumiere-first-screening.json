@@ -1,0 +1,65 @@
+{
+  "core_message": "On 28 December 1895 the Lumiere brothers charged about 40 people to watch ten films of under a minute each in a Paris cafe, an evening now called the birth of cinema, and they themselves called it an invention without any future.",
+  "mood": "playful",
+  "title": "The Invention Without a Future",
+  "description": "On 28 December 1895, in the Salon Indien of the Grand Cafe in Paris, Auguste and Louis Lumiere held their first public screening for a paying audience. Around 40 paying visitors and invited relatives came. They saw ten films, each between 38 and 49 seconds long, hand-cranked through a single machine. The programme opened with Workers Leaving the Lumiere Factory, filmed at the family factory in Lyon, and included one of the first film comedies, The Sprinkler Sprinkled, in which a boy plays a trick on a gardener with his own hose. The brothers' Cinematographe weighed about 7.3 kg and could film, print and project. That evening is traditionally called the birth of cinema. The brothers themselves said that the cinema is an invention without any future, and declined to sell their camera to filmmakers such as Georges Melies.\n\nSources: Wikipedia, Auguste and Louis Lumiere; Wikipedia, Cinematograph.\n\nAnimated 3D illustration made with Three.js; the cafe, rooms, garden, factory and people are stylised reconstructions, and the films are re-staged, not archival footage.",
+  "tags": [
+    "lumiere brothers",
+    "birth of cinema",
+    "1895",
+    "cinematographe",
+    "film history",
+    "paris",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "\"NO FUTURE\"",
+  "thumbnail_kicker": "The first film screening, 1895",
+  "thumbnail_query": "lumiere brothers cinematographe",
+  "comment_question": "What's the most wrong prediction about a new invention you've heard?",
+  "series": "On This Day",
+  "blender": "lumiere-first-screening",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "L01",
+      "narration": "The twenty-eighth of December 1895. About forty people paid to go into a room in a Paris cafe.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "L02",
+      "narration": "On a screen, workers walked out of a factory gate. The whole film lasted forty-six seconds.",
+      "purpose": "the screening"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "L03",
+      "narration": "One hand-cranked box did everything. It filmed, it printed, and it projected, and it weighed about seven kilos.",
+      "purpose": "the machine"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "L04",
+      "narration": "Ten films that night, none longer than a minute. One was a comedy: a boy plays a trick on a gardener with his own hose.",
+      "purpose": "the films"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "L05",
+      "narration": "The brothers behind it, Auguste and Louis Lumiere, had filmed the opener outside their family's factory in Lyon.",
+      "purpose": "the makers"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "L06",
+      "narration": "That night is now called the birth of cinema. The Lumieres' own verdict? An invention without any future.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re",
+    "https://en.wikipedia.org/wiki/Cinematograph"
+  ]
+}

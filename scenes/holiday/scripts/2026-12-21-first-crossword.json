@@ -1,0 +1,65 @@
+{
+  "core_message": "On 21 December 1913 Arthur Wynne published a diamond-shaped 'Word-Cross' in the New York World, often called the first crossword; the craze of 1924 made the New York Times call it a sinful waste of time, yet the Times started its own crossword in 1942.",
+  "mood": "playful",
+  "title": "The Crossword Started as a Word-Cross",
+  "description": "On 21 December 1913 the Sunday New York World printed a new puzzle in its Fun section. Arthur Wynne, a journalist from Liverpool, called it a Word-Cross. It was shaped like a diamond with a hollow centre, and the letters F-U-N were already filled in. It is often cited as the first crossword. An illustrator later swapped the name to cross-word. In 1924 Simon & Schuster published the first crossword book, which came with a pencil and was an instant hit, and crosswords became the craze of the year. A New York Times editorial called it a sinful waste in the utterly futile finding of words. On 15 February 1942 the Times began printing its own crossword.\n\nSources: Wikipedia, Crossword; Wikipedia, Arthur Wynne.\n\nAnimated 3D illustration made with Three.js; places, objects and people are stylised reconstructions, not archival footage, and the puzzle's words are not reproduced.",
+  "tags": [
+    "crossword",
+    "puzzle history",
+    "arthur wynne",
+    "new york",
+    "1913",
+    "newspapers",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "IT WAS A WORD-CROSS",
+  "thumbnail_kicker": "New York, 1913",
+  "thumbnail_query": "first crossword puzzle 1913",
+  "comment_question": "Pen or pencil for your crossword?",
+  "series": "On This Day",
+  "blender": "first-crossword",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "X01",
+      "narration": "The crossword is more than a hundred years old. And the first one wasn't even called a crossword.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "X02",
+      "narration": "On the twenty-first of December 1913, Arthur Wynne, a journalist from Liverpool, made a puzzle for the New York World.",
+      "purpose": "the maker"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "X03",
+      "narration": "It ran in the Fun section of the Sunday paper.",
+      "purpose": "Sunday paper"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "X04",
+      "narration": "He called it a Word-Cross. It was shaped like a diamond, with the word FUN already filled in.",
+      "purpose": "the diamond"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "X05",
+      "narration": "Later the name flipped to cross-word, and by 1924 it was a craze. A New York Times editorial called it a sinful waste.",
+      "purpose": "the craze"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "X06",
+      "narration": "Then in 1942, the Times started printing a crossword of its own.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crossword",
+    "https://en.wikipedia.org/wiki/Arthur_Wynne"
+  ]
+}

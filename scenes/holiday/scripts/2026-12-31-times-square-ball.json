@@ -1,0 +1,65 @@
+{
+  "core_message": "The Times Square New Year's Eve ball, first dropped on 31 December 1907 after the city banned fireworks over the crowd, was borrowed from the time balls that ports dropped every day so ships' navigators could set their clocks.",
+  "mood": "playful",
+  "title": "The Ball That Was Meant for Sailors",
+  "description": "Times Square's first New Year's Eve party, on 31 December 1904, was a fireworks show on the roof of One Times Square, the newspaper's new headquarters. After a few years, the city banned launching fireworks over the crowd. The paper's chief electrician suggested a time ball instead, inspired by one on the Western Union Telegraph Building. Time balls had a practical job: dropped at a fixed hour, they let navigators on nearby ships set their marine chronometers. The first modern one went up at Portsmouth in 1829, and Greenwich's, from 1833, still drops every day at 1 pm. The first Times Square ball dropped on 31 December 1907 to welcome 1908. Built by a metalworking firm headed by Jacob Starr, it was 5 feet wide, made of iron and wood, lit by 100 incandescent bulbs and weighed 700 pounds, and it began to fall ten seconds before midnight. The drop was suspended for New Year's Eve 1942 and 1943 because of wartime lighting rules; the crowd held a moment of silence instead, followed by church bells played from sound trucks. Today's ball is 12.5 feet wide, weighs over 12,300 pounds and carries 5,280 crystal panels. Its drop begins at 11:59 pm.\n\nSources: Wikipedia, Times Square Ball; Wikipedia, Time ball.\n\nAnimated 3D illustration made with Three.js; the square, tower, harbour, workshop, balls, billboards and people are stylised reconstructions, not archival footage, and no real firm, brand or person is shown.",
+  "tags": [
+    "times square ball drop",
+    "new years eve",
+    "1907",
+    "time ball",
+    "new york history",
+    "happy new year",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "BORROWED FROM SAILORS",
+  "thumbnail_kicker": "The first ball drop, 1907",
+  "thumbnail_query": "times square ball drop history 1907",
+  "comment_question": "Where are you watching the new year come in?",
+  "series": "On This Day",
+  "blender": "times-square-ball",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "T01",
+      "narration": "New Year's Eve, 1907. A crowd in Times Square stares up at a glowing ball on a flagpole. Ten seconds to midnight, it drops.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T02",
+      "narration": "There had been fireworks here before. Then the city banned launching them over the crowd.",
+      "purpose": "the reason"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T03",
+      "narration": "So they borrowed an idea from sailors. Ports dropped a ball at a fixed hour every day, so ships could set their clocks.",
+      "purpose": "the weird fact"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T04",
+      "narration": "The first one: five feet wide, iron and wood, a hundred light bulbs, seven hundred pounds.",
+      "purpose": "the ball"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T05",
+      "narration": "During the Second World War it stayed dark for two years. The crowd held a minute of silence, then church bells rang from sound trucks.",
+      "purpose": "the gap"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T06",
+      "narration": "Today's ball weighs over twelve thousand pounds. And it still starts falling at one minute to midnight.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Times_Square_Ball",
+    "https://en.wikipedia.org/wiki/Time_ball"
+  ]
+}

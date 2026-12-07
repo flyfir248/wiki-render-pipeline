@@ -1,0 +1,66 @@
+{
+  "core_message": "On 27 December 1831 HMS Beagle left Plymouth carrying Charles Darwin, a 22-year-old unpaid guest who nearly wasn't chosen, on a trip meant to last two years that took almost five and led to On the Origin of Species.",
+  "mood": "curious",
+  "title": "The Passenger Who Wasn't on the Payroll",
+  "description": "On 27 December 1831, HMS Beagle sailed out of Plymouth Sound on a survey voyage around South America and the world. On board was Charles Darwin, 22, a recent Cambridge graduate. He had no official job on the ship: he paid his own way as a guest. Captain Robert FitzRoy wanted a gentleman companion who could also study geology, and he later said he had almost turned Darwin down because of the shape of his nose. The ship was small, about 27.5 metres long, with 65 crew and 9 others aboard, and FitzRoy's cabin held 22 chronometers for measuring longitude. Darwin suffered badly from seasickness but kept writing notes. The voyage was supposed to last two years and took almost five; Darwin spent about three years and three months of it on land. The Beagle reached the Galapagos in September 1835 and came home to Falmouth on 2 October 1836. In 1859 Darwin published On the Origin of Species.\n\nSources: Wikipedia, Second voyage of HMS Beagle; Wikipedia, HMS Beagle; Wikipedia, Charles Darwin.\n\nAnimated 3D illustration made with Three.js; the ship, harbour, islands, rooms and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "charles darwin",
+    "hms beagle",
+    "1831",
+    "galapagos",
+    "evolution",
+    "science history",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "ALMOST REJECTED FOR HIS NOSE",
+  "thumbnail_kicker": "Darwin and the Beagle, 1831",
+  "thumbnail_query": "hms beagle darwin voyage",
+  "comment_question": "Would you sign up for a two-year trip that turned into five?",
+  "series": "On This Day",
+  "blender": "beagle-sets-sail",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "B01",
+      "narration": "On the twenty-seventh of December 1831, a small navy ship left Plymouth. One passenger on board wasn't even on the payroll.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "B02",
+      "narration": "He was Charles Darwin, 22. The captain wanted a gentleman companion, and later said he almost turned Darwin down because of his nose.",
+      "purpose": "the companion"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "B03",
+      "narration": "The real mission was mapping. The captain's cabin held twenty-two chronometers to measure longitude around the world.",
+      "purpose": "the mission"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "B04",
+      "narration": "The Beagle was about 27 metres long, with 74 people on board. Darwin was badly seasick, and kept writing notes anyway.",
+      "purpose": "the voyage"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "B05",
+      "narration": "The trip was meant to take two years. It took almost five. In 1835 it reached the Galapagos.",
+      "purpose": "the islands"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "B06",
+      "narration": "Darwin came home in 1836 with notebooks full of questions. In 1859, they became On the Origin of Species.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+    "https://en.wikipedia.org/wiki/HMS_Beagle",
+    "https://en.wikipedia.org/wiki/Charles_Darwin"
+  ]
+}

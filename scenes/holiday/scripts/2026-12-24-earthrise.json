@@ -1,0 +1,65 @@
+{
+  "core_message": "On Christmas Eve 1968, Apollo 8 astronaut Bill Anders photographed the Earth rising over the Moon's horizon, a shot nobody had scheduled that became one of the most famous photographs ever taken.",
+  "mood": "uplifting",
+  "title": "The Photo Nobody Scheduled",
+  "description": "Apollo 8 was the first crewed voyage to orbit the Moon. On 24 December 1968, on the spacecraft's fourth orbit, astronaut William Anders saw the Earth coming up over the lunar horizon and said: \"Oh my God! Look at that picture over there!\" Frank Borman joked, \"Hey, don't take that, it's not scheduled.\" Anders took it anyway, with a modified Hasselblad camera and a 250 mm lens on custom Kodak Ektachrome colour film. The photograph, Earthrise, was on the cover of the Spring 1969 Whole Earth Catalog and on a 1969 US stamp, and nature photographer Galen Rowell called it \"the most influential environmental photograph ever taken.\" Anders later said: \"We set out to explore the moon and instead discovered the Earth.\"\n\nSources: Wikipedia, Earthrise.\n\nAnimated 3D illustration made with Three.js; the spacecraft, cabin, crew, Moon, street and people are stylised reconstructions, not archival footage or the original photograph.",
+  "tags": [
+    "earthrise",
+    "apollo 8",
+    "bill anders",
+    "space history",
+    "moon",
+    "photography",
+    "christmas eve",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "NOT SCHEDULED",
+  "thumbnail_kicker": "Moon orbit, 1968",
+  "thumbnail_query": "earthrise apollo 8",
+  "comment_question": "If you could take one photo from anywhere in space, where would it be?",
+  "series": "On This Day",
+  "blender": "earthrise",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "A01",
+      "narration": "On Christmas Eve 1968, an astronaut grabbed a camera for a photo that wasn't on the schedule.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A02",
+      "narration": "Apollo 8 was the first crewed voyage to orbit the Moon. On its fourth orbit, something came up over the horizon.",
+      "purpose": "the orbit"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A03",
+      "narration": "Bill Anders shouted, 'Oh my God! Look at that picture over there!' Frank Borman joked, 'Don't take that, it's not scheduled.'",
+      "purpose": "look at that"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A04",
+      "narration": "It was the Earth, rising over the Moon. Anders took the shot anyway, on colour film.",
+      "purpose": "the photo"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A05",
+      "narration": "Earthrise went on magazine covers and a postage stamp, and one photographer called it the most influential environmental photograph ever taken.",
+      "purpose": "back home"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "A06",
+      "narration": "As Anders put it: 'We set out to explore the Moon, and instead discovered the Earth.'",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Earthrise"
+  ]
+}

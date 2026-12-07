@@ -1,0 +1,65 @@
+{
+  "core_message": "On 2 January 2004 NASA's Stardust flew through the dust of comet Wild 2 and caught it in aerogel, a blue, smoke-like solid that is about 99.8 percent empty space; two years later the capsule came home at 12.9 km/s, the fastest re-entry of any human-made object, and the dust turned out to hold glycine, an amino acid.",
+  "mood": "curious",
+  "title": "The Comet Caught in Solid Smoke",
+  "description": "On 2 January 2004, NASA's Stardust spacecraft flew past comet Wild 2 at a distance of 237 km, travelling at 6.1 km/s relative to the comet. It held out a tray about the size of a tennis racket, filled with ninety blocks of aerogel. Aerogel is a solid that is about 99.8 percent empty space, with roughly a thousandth of the density of glass, so dust grains that hit it slow down and stop, leaving tracks up to 200 times their own length. On 15 January 2006 the sample capsule re-entered Earth's atmosphere at 12.9 km/s, the fastest re-entry ever achieved by a human-made object, and landed at the Utah Test and Training Range. It carried about a milligram of comet dust. In 2009, scientists reported that glycine, an amino acid, had been detected in the comet material, the first such detection in a comet.\n\nSources: Wikipedia, Stardust (spacecraft).\n\nAnimated 3D illustration made with Three.js; the spacecraft, comet, lab, desert and people are stylised reconstructions, not archival footage, and sizes and distances in space are not to scale.",
+  "tags": [
+    "stardust",
+    "comet wild 2",
+    "aerogel",
+    "nasa",
+    "sample return",
+    "glycine",
+    "space history",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "CAUGHT IN SOLID SMOKE",
+  "thumbnail_kicker": "Comet Wild 2, 2 Jan 2004",
+  "thumbnail_query": "stardust aerogel comet wild 2 sample",
+  "comment_question": "Would you trust a material that's 99.8 percent empty space?",
+  "series": "On This Day",
+  "blender": "stardust-wild2",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "D01",
+      "narration": "January 2nd, 2004. A spacecraft flies straight through the dust of a comet, at six kilometres a second.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "D02",
+      "narration": "To catch that dust, it holds out a tray the size of a tennis racket, filled with blocks of a strange blue material.",
+      "purpose": "the catch"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "D03",
+      "narration": "Aerogel. It's about ninety-nine point eight percent empty space. Grains plough in and stop, leaving tracks up to two hundred times their own length.",
+      "purpose": "the weird fact"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "D04",
+      "narration": "Two years later, the capsule comes home at twelve point nine kilometres a second, the fastest re-entry of any human-made object.",
+      "purpose": "the return"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "D05",
+      "narration": "It lands in the Utah desert, carrying about one milligram of comet dust.",
+      "purpose": "the landing"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "D06",
+      "narration": "And in that dust, scientists found glycine, an amino acid, one of the building blocks of life.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
+  ]
+}
