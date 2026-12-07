@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "led-screen",
+  "query": "led screen",
+  "source": "sketchfab",
+  "uid": "sketchfab:4e9c362ea9534715be61810fed085ef2",
+  "title": "Simple TV Projector screen",
+  "author": "Sousinho",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-4e9c362ea9534715be61810fed085ef2",
+  "checked": "vision",
+  "triangles": 1368,
+  "bytes": 1450660,
+  "size": [
+    1.9973,
+    2.6702,
+    0.2344
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "large rectangular LED display fitted to one side of the building, black frame",
+  "added": "2026-12-07T15:35:45+00:00"
+}
