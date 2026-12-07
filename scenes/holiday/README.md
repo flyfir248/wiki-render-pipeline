@@ -43,5 +43,8 @@ The script takes `09_CACHE/render.lock` first and stops if another job (for exam
 | 19 Dec | jules-rimet-stolen | on the laptop |
 | 20 Dec | ebr-four-bulbs | on the laptop |
 | 21 Dec | first-crossword | on the laptop |
-| 22 Dec | coelacanth-found | rendering |
-| 23 Dec to 4 Jan | see `HOLIDAYS` in `scripts/holiday_shorts.py` | to do |
+| 22 Dec | coelacanth-found | on the laptop |
+| 23 Dec | voyager-nonstop | on the laptop |
+| 24 Dec | earthrise | on the laptop |
+| 25 Dec | christmas-truce | on the laptop |
+| 26 Dec to 4 Jan | see `HOLIDAYS` in `scripts/holiday_shorts.py` | to do |

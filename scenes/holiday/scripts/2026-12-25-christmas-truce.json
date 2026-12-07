@@ -1,0 +1,64 @@
+{
+  "core_message": "At Christmas 1914, about five months into the First World War, roughly 100,000 British and German soldiers stopped fighting along the Western Front, sang carols, swapped gifts and in some places played football in no man's land.",
+  "mood": "uplifting",
+  "title": "The Christmas the Guns Went Quiet",
+  "description": "In December 1914, about five months after the First World War began, soldiers on the Western Front did something their commanders had not planned. In the days before Christmas, troops shouted greetings across the lines. On Christmas Eve, German soldiers put candles on their trenches and on small Christmas trees and sang carols, and the British answered with carols of their own. Over 24 to 26 December, roughly 100,000 British and German troops took part in informal ceasefires. Men met in no man's land, shook hands and swapped food, tobacco, alcohol, buttons and hats. Burial parties recovered the dead, and in at least a few places soldiers played football. Commanders on both sides moved quickly to forbid it: a German order of 29 December 1914 warned that fraternisation would be punished as treason, and there were far fewer truces in 1915.\n\nSources: Wikipedia, Christmas truce.\n\nAnimated 3D illustration made with Three.js; the trenches, soldiers, uniforms and places are stylised reconstructions, not archival footage.",
+  "tags": [
+    "christmas truce",
+    "world war 1",
+    "1914",
+    "western front",
+    "history",
+    "christmas",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "ENEMIES PLAYED FOOTBALL",
+  "thumbnail_kicker": "Western Front, 1914",
+  "thumbnail_query": "christmas truce 1914",
+  "comment_question": "Do you think a truce like this could ever happen again?",
+  "series": "On This Day",
+  "blender": "christmas-truce",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "T01",
+      "narration": "Christmas Eve, 1914. On the front line of a world war, someone lit candles on a Christmas tree.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T02",
+      "narration": "German soldiers put trees and candles on their trenches and sang carols. The British sang back.",
+      "purpose": "the carols"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T03",
+      "narration": "Then men from both sides climbed out and met in no man's land. Around a hundred thousand soldiers took part.",
+      "purpose": "the handshake"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T04",
+      "narration": "They swapped food, tobacco, drink, buttons and hats.",
+      "purpose": "the gifts"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T05",
+      "narration": "And in a few places, they even played football.",
+      "purpose": "the match"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "T06",
+      "narration": "Commanders banned it, and the next Christmas there were far fewer truces. For a few days, the war had simply stopped.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Christmas_truce"
+  ]
+}
