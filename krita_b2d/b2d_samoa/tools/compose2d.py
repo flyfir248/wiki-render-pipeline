@@ -18,8 +18,9 @@ DENSITY = {'wide': dict(FG=2, HERO=1, MID=8, BG=5, ATMO=2), 'medium': dict(FG=1,
 def load_rgba(path):
     im = Image.open(path)
     a = np.asarray(im.convert('RGBA'), np.float32) / 255.0
-    if im.mode != 'RGBA' or a[..., 3].min() > 0.99:   # chroma key
-        rgb = a[..., :3]; r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    rgb = a[..., :3]; r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    screen = ((g - np.maximum(r, b)) > 0.45).mean() > 0.01   # only a real green screen, never painted foliage or moss
+    if (im.mode != 'RGBA' or a[..., 3].min() > 0.99) and screen:   # chroma key
         key = np.clip((g - np.maximum(r, b) - 0.12) * 5, 0, 1)
         alpha = 1 - key
         alpha = cv2.GaussianBlur(alpha, (0, 0), 0.6)
