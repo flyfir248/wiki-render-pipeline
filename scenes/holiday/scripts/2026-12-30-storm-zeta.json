@@ -1,0 +1,64 @@
+{
+  "core_message": "On 30 December 2005, a month after hurricane season had officially ended, Tropical Storm Zeta formed in the Atlantic, defied forecast after forecast that it would weaken, battered ocean rowers, and lived on into January as one of only two Atlantic storms ever to span two calendar years.",
+  "mood": "curious",
+  "title": "The Storm That Wouldn't Die",
+  "description": "On 30 December 2005, about a month after the Atlantic hurricane season had officially ended, a low-pressure system in the central Atlantic became Tropical Depression 31 and soon Tropical Storm Zeta. It was the record 28th storm of the 2005 season, and the first Atlantic storm named after the Greek letter zeta. Zeta threatened no land, but crews in the 2005 Atlantic Rowing Race met heavy seas, winds of up to 50 mph and swells of up to 12 feet. One Welsh crew was blown about 25 miles off course and then had an encounter with a 12-foot shark that battered their boat. Forecasters at the National Hurricane Center kept predicting it would weaken; one wrote that although it seems as if Zeta will never die, the forecast insists on it doing so. Zeta finally dissipated southeast of Bermuda on 7 January 2006. It is one of only two Atlantic tropical cyclones on record to exist in two calendar years, along with Hurricane Alice in 1954 and 1955.\n\nSource: Wikipedia, Tropical Storm Zeta (2005).\n\nAnimated 3D illustration made with Three.js; the forecast office, boats, ships, shark, clouds and people are stylised reconstructions, not archival footage, and no real person is shown.",
+  "tags": [
+    "tropical storm zeta",
+    "2005 hurricane season",
+    "hurricane",
+    "weather history",
+    "ocean rowing",
+    "shark",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "IT WOULDN'T DIE",
+  "thumbnail_kicker": "The storm that crossed into a new year",
+  "thumbnail_query": "tropical storm zeta 2005 satellite",
+  "comment_question": "What's the strangest weather you've ever seen out of season?",
+  "series": "On This Day",
+  "blender": "storm-zeta",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "Z01",
+      "narration": "The thirtieth of December 2005. Hurricane season had officially ended a month earlier. Then forecasters spotted something new in the Atlantic.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "Z02",
+      "narration": "It became Tropical Storm Zeta, the twenty-eighth storm of the year. A record. The regular list of names had run out long before.",
+      "purpose": "the record"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "Z03",
+      "narration": "Out at sea, crews in a transatlantic rowing race met fifty mile-an-hour winds and swells up to twelve feet.",
+      "purpose": "the rowers"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "Z04",
+      "narration": "One Welsh crew was blown twenty-five miles off course. Then a twelve-foot shark started battering their boat.",
+      "purpose": "the weird fact"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "Z05",
+      "narration": "Forecasters kept predicting it would weaken. It didn't. One wrote: it seems as if Zeta will never die.",
+      "purpose": "the forecasters"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "Z06",
+      "narration": "It finally faded near Bermuda on the seventh of January, one of only two Atlantic storms ever to live in two different years.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta_(2005)"
+  ]
+}

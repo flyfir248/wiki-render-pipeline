@@ -1,0 +1,34 @@
+{
+  "core_message": "On 4 January 2004 NASA's Spirit rover bounced down inside airbags in Gusev crater on Mars, built for a 90-sol mission and a planned 600 metres of driving; it drove 7.73 km, kept going backwards after a front wheel died in 2006, got stuck in soft sand at a spot called Troy in 2009, and kept talking to Earth until 22 March 2010, more than six years after landing.",
+  "mood": "curious",
+  "title": "The Mars Rover Built for 90 Days",
+  "description": "On 4 January 2004 at 04:35 UTC, NASA's Spirit rover landed in Gusev crater on Mars. Its mission was planned to last 90 sols (Martian days), and it was expected to drive about 600 metres. Instead, Spirit drove 7.73 km. On 13 March 2006 its right front wheel stopped working, so the team drove it backwards, dragging the dead wheel behind it. On 1 May 2009 it became stuck in soft soil at a site called Troy. On 26 January 2010 NASA ended efforts to free it, and it became a stationary research platform. Its last communication with Earth was on 22 March 2010, on sol 2208, and NASA formally ended the mission on 25 May 2011.\n\nSources: Wikipedia, Spirit (rover).\n\nAnimated 3D illustration made with Three.js; the rover, landscape and sky are stylised reconstructions, not archival footage or real mission imagery.",
+  "tags": [
+    "spirit rover",
+    "mars",
+    "nasa",
+    "mars exploration rover",
+    "gusev crater",
+    "space history",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "BUILT FOR 90 DAYS",
+  "thumbnail_kicker": "Mars, 4 Jan 2004",
+  "thumbnail_query": "spirit rover mars gusev crater",
+  "comment_question": "What's the longest anything you own has outlived its warranty?",
+  "series": "On This Day",
+  "blender": "spirit-lands",
+  "scenes": [
+    {"type": "broll", "blender_shot": "R01", "narration": "January 4th, 2004. A ball of airbags bounces across Mars, and inside it is a robot called Spirit.", "purpose": "hook"},
+    {"type": "broll", "blender_shot": "R02", "narration": "Spirit was built for a mission of just ninety Martian days, and was expected to drive about six hundred metres.", "purpose": "the plan"},
+    {"type": "broll", "blender_shot": "R03", "narration": "It drove seven point seven three kilometres. More than twelve times the plan.", "purpose": "the weird fact"},
+    {"type": "broll", "blender_shot": "R04", "narration": "In 2006 a front wheel died. So the team drove Spirit backwards, dragging the broken wheel behind it.", "purpose": "the twist"},
+    {"type": "broll", "blender_shot": "R05", "narration": "In 2009 it sank into soft sand at a place called Troy, and never got out.", "purpose": "stuck"},
+    {"type": "broll", "blender_shot": "R06", "narration": "Even then it kept working, and sent its last message home in March 2010. Six years, on a ninety-day mission.", "purpose": "payoff"}
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spirit_(rover)"
+  ]
+}

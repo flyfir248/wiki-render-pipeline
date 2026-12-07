@@ -1,0 +1,65 @@
+{
+  "core_message": "On 29 December 1989 Japan's Nikkei 225 closed at a record 38,915.87 at the height of a bubble so big the Imperial Palace grounds were said to be worth more than all of California, and it took 34 years to climb back.",
+  "mood": "curious",
+  "title": "The 34-Year Hangover",
+  "description": "On 29 December 1989, the last trading day of the year, Japan's Nikkei 225 stock index hit an intraday high of 38,957.44 and closed at 38,915.87, after growing about sixfold during the decade. It was the peak of the Japanese asset price bubble (1986 to 1991). Land prices rose so far that the grounds of the Imperial Palace in Tokyo were estimated to be worth more than all the real estate in California, and land in Ginza peaked at about 30 million yen per square metre. Then the bubble burst. The years after 1991 became known as the Lost Decade, and on 28 October 2008 the index touched 6,994.90, about 82% below its peak. The Nikkei did not close above its 1989 record until 22 February 2024, at 39,098.68, about 34 years later.\n\nSources: Wikipedia, Nikkei 225; Wikipedia, Japanese asset price bubble.\n\nAnimated 3D illustration made with Three.js; the trading floor, streets, offices, boards and people are stylised reconstructions, not archival footage, and no real firm or brand is shown. Not financial advice.",
+  "tags": [
+    "nikkei 225",
+    "japan bubble",
+    "1989",
+    "lost decade",
+    "stock market history",
+    "tokyo",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "34 YEARS",
+  "thumbnail_kicker": "To get back to one number",
+  "thumbnail_query": "nikkei 225 1989 peak tokyo stock exchange",
+  "comment_question": "Would you have held on for 34 years?",
+  "series": "On This Day",
+  "blender": "nikkei-peak",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "N01",
+      "narration": "The twenty-ninth of December 1989. Japan's Nikkei index closes at 38,915. A record.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "N02",
+      "narration": "Tokyo was booming. Land in Ginza hit about thirty million yen per square metre.",
+      "purpose": "the bubble"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "N03",
+      "narration": "By one estimate, the grounds of the Imperial Palace were worth more than all the real estate in California.",
+      "purpose": "the weird fact"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "N04",
+      "narration": "Then it burst. By October 2008 the index had fallen to 6,994, about eighty-two percent below the peak.",
+      "purpose": "the fall"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "N05",
+      "narration": "The years after 1991 got a name of their own: the Lost Decade.",
+      "purpose": "the aftermath"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "N06",
+      "narration": "The record finally fell on the twenty-second of February 2024, at 39,098. It had taken thirty-four years.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nikkei_225",
+    "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble"
+  ]
+}

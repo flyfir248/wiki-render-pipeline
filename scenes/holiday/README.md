@@ -49,5 +49,11 @@ The script takes `09_CACHE/render.lock` first and stops if another job (for exam
 | 25 Dec | christmas-truce | on the laptop |
 | 26 Dec | curie-radium | on the laptop |
 | 27 Dec | beagle-sets-sail | on the laptop |
-| 28 Dec | lumiere-first-screening | rendering |
-| 29 Dec to 4 Jan | see `HOLIDAYS` in `scripts/holiday_shorts.py` | to do |
+| 28 Dec | lumiere-first-screening | on the laptop |
+| 29 Dec | nikkei-peak | on the laptop |
+| 30 Dec | storm-zeta | on the laptop |
+| 31 Dec | times-square-ball | packed, not yet on the laptop |
+| 1 Jan | ceres-found | packed, not yet on the laptop |
+| 2 Jan | stardust-wild2 | packed, not yet on the laptop |
+| 3 Jan | bitcoin-genesis | packed, not yet on the laptop |
+| 4 Jan | spirit-lands | rendering |
