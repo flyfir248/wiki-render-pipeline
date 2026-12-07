@@ -56,4 +56,4 @@ The script takes `09_CACHE/render.lock` first and stops if another job (for exam
 | 1 Jan | ceres-found | packed, not yet on the laptop |
 | 2 Jan | stardust-wild2 | packed, not yet on the laptop |
 | 3 Jan | bitcoin-genesis | packed, not yet on the laptop |
-| 4 Jan | spirit-lands | rendering |
+| 4 Jan | spirit-lands | packed, not yet on the laptop |
