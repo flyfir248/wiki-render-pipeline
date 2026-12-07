@@ -1,0 +1,134 @@
+{
+ "name": "s05 Across the line",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.504,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.504,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "space",
+    "stars",
+    "moon",
+    "sun glow",
+    "nebula",
+    "distant galaxy"
+   ]
+  },
+  {
+   "src": "gl0.png",
+   "frames": [
+    "gl0.png",
+    "gl1.png",
+    "gl2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    -10,
+    400
+   ],
+   "objects": [
+    "Pacific globe with the date line"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.8015999999999999,
+     1
+    ],
+    [
+     3.1527999999999996,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "labels.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "atmosphere glow",
+    "Australia",
+    "New Zealand",
+    "Samoa dot",
+    "Hawaii",
+    "clouds",
+    "ocean currents",
+    "equator"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -140
+   ],
+   "objects": [
+    "dark vignette, left",
+    "dark vignette, right"
+   ],
+   "blur": 8
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1500,
+   "height": 400,
+   "color": "#2E4A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,120 @@
+{
+ "name": "s06 Trading partners",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.604,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.604,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "sun",
+    "Upolu mountains",
+    "Apia harbour",
+    "waterfront",
+    "church tower"
+   ]
+  },
+  {
+   "src": "port.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "shipping containers",
+    "port crane",
+    "wharf",
+    "forklift",
+    "trucks",
+    "bollards",
+    "cargo nets",
+    "flags"
+   ]
+  },
+  {
+   "src": "ship.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    1150
+   ],
+   "objects": [
+    "a cargo ship to Australia"
+   ],
+   "path": [
+    [
+     0,
+     140,
+     1150
+    ],
+    [
+     3.604,
+     220,
+     1150
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "sand, left",
+    "palm frond"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 300,
+   "color": "#D8EEF8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

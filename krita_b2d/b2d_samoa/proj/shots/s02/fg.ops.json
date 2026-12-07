@@ -1,0 +1,1 @@
+{"W": 1300, "H": 500, "name": "fg", "objects": ["hibiscus, out of focus"], "ops": [{"op": "ellipse", "c": [1150, 260], "r": [230, 160], "col": "#E84A5A", "alpha": 0.85, "grad": 0.1, "light": [0, -1], "clip": null, "id": 1}]}

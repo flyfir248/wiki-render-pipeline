@@ -1,0 +1,132 @@
+{
+ "name": "s01 Thursday night",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.224,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.0
+   ],
+   [
+    3.224,
+    540,
+    1030,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "moon",
+    "Upolu mountains",
+    "Apia harbour",
+    "waterfront",
+    "church tower"
+   ]
+  },
+  {
+   "src": "village.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "corner shop",
+    "open fale",
+    "palm",
+    "outrigger canoe",
+    "frangipani tree",
+    "stone path",
+    "bus",
+    "pigs",
+    "chickens"
+   ]
+  },
+  {
+   "src": "walker.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    360,
+    1200
+   ],
+   "objects": [
+    "Sina heading home"
+   ],
+   "path": [
+    [
+     0,
+     300,
+     1200
+    ],
+    [
+     3.224,
+     420,
+     1210
+    ]
+   ],
+   "bob": [
+    3,
+    2.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "sand, left",
+    "palm frond"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 300,
+   "color": "#2E3A6A",
+   "opacity": 0.3
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
