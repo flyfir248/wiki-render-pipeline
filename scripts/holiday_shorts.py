@@ -95,6 +95,13 @@ def existing_job(cfg, topic: str):
 
 
 def main() -> None:
+    # Windows writes text files in its old code page unless Python runs in UTF-8 mode, and the pipeline's notes (image
+    # credits, captions) hold characters that code page can't store ('charmap' codec errors). Re-run in UTF-8 mode.
+    if os.name == "nt" and not sys.flags.utf8_mode:
+        import subprocess
+
+        env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
+        sys.exit(subprocess.run([sys.executable, "-X", "utf8", *sys.argv], env=env).returncode)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true", help="make the videos but upload nothing")
     ap.add_argument("--list", action="store_true", help="show each Short's state and exit; makes and uploads nothing")
