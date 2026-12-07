@@ -47,4 +47,7 @@ The script takes `09_CACHE/render.lock` first and stops if another job (for exam
 | 23 Dec | voyager-nonstop | on the laptop |
 | 24 Dec | earthrise | on the laptop |
 | 25 Dec | christmas-truce | on the laptop |
-| 26 Dec to 4 Jan | see `HOLIDAYS` in `scripts/holiday_shorts.py` | to do |
+| 26 Dec | curie-radium | on the laptop |
+| 27 Dec | beagle-sets-sail | on the laptop |
+| 28 Dec | lumiere-first-screening | rendering |
+| 29 Dec to 4 Jan | see `HOLIDAYS` in `scripts/holiday_shorts.py` | to do |
