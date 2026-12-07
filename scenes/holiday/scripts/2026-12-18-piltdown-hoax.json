@@ -1,0 +1,64 @@
+{
+  "core_message": "On 18 December 1912 Piltdown Man was unveiled as the missing link between apes and humans; it was a forgery built from a human skull and an orangutan jaw, and it fooled scientists for 41 years.",
+  "mood": "playful",
+  "title": "The Missing Link That Was Fake",
+  "description": "On 18 December 1912, at a meeting of the Geological Society of London, Charles Dawson presented pieces of a skull, half a lower jaw and teeth from a gravel pit at Piltdown in Sussex. Arthur Smith Woodward of the British Museum announced a reconstruction and named it Eoanthropus dawsoni, Dawson's dawn-man. In November 1953 Kenneth Oakley, Wilfrid Le Gros Clark and Joseph Weiner showed it was a forgery: a medieval human skull, the lower jaw of an orangutan and chimpanzee teeth, stained with an iron solution and chromic acid, with file marks on the teeth. It had fooled scientists for 41 years. A 2016 study concluded that one person most likely made the fakes, and the evidence pointed to Dawson, the only person linked to the second Piltdown site.\n\nSources: Wikipedia, Piltdown Man.\n\nAnimated 3D illustration made with Three.js; places, objects and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "piltdown man",
+    "hoax",
+    "forgery",
+    "science history",
+    "evolution",
+    "fossils",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "FAKE FOR 41 YEARS",
+  "thumbnail_kicker": "Piltdown, 1912",
+  "thumbnail_query": "piltdown man skull",
+  "comment_question": "Who do you think made it?",
+  "series": "On This Day",
+  "blender": "piltdown-hoax",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "H01",
+      "narration": "For forty-one years, one of the most famous fossils in Britain was a fake.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "H02",
+      "narration": "Charles Dawson said the pieces came from a gravel pit at Piltdown, in Sussex. Bits of a skull, half a jaw, and some teeth.",
+      "purpose": "the find"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "H03",
+      "narration": "On the eighteenth of December 1912, they were unveiled in London as the dawn man, a missing link between apes and humans.",
+      "purpose": "the unveiling"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "H04",
+      "narration": "But the skull was human and medieval. The jaw came from an orangutan. The teeth had been filed down, and everything was stained brown to look ancient.",
+      "purpose": "the trick"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "H05",
+      "narration": "In 1953, new chemical tests and a close look under the microscope finally exposed the hoax.",
+      "purpose": "found out"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "H06",
+      "narration": "A 2016 study concluded that one person most likely made the fakes. And the evidence pointed to the man who found them, Charles Dawson.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Piltdown_Man"
+  ]
+}
