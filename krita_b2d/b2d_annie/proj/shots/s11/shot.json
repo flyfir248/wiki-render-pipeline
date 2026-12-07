@@ -1,0 +1,110 @@
+{
+ "name": "s11 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.753,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    2.753,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "low January sun",
+    "clouds",
+    "New Jersey shore",
+    "Lower Manhattan, 1892",
+    "Statue of Liberty, far off",
+    "harbour water"
+   ]
+  },
+  {
+   "src": "../s01/island.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -10,
+    640
+   ],
+   "objects": [
+    "the new wooden station on Ellis Island"
+   ]
+  },
+  {
+   "src": "../s01/boats.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    950
+   ],
+   "objects": [
+    "tugboat",
+    "harbour ferry",
+    "barge",
+    "drifting ice",
+    "smoke",
+    "gulls",
+    "buoy",
+    "ripples"
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "pier pilings, left",
+    "pilings and rope, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#E8E2DA",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.04,
+  "saturation": 0.9
+ },
+ "vignette": 0.25
+}
