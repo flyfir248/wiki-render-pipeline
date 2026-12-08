@@ -1,0 +1,133 @@
+{
+ "name": "s04 The boxes",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.24,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.24,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "steel racks",
+    "sealed seed boxes",
+    "box labels",
+    "frosted shelves",
+    "strip lights",
+    "aisle floor",
+    "far wall"
+   ]
+  },
+  {
+   "src": "rack.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "pallet jack",
+    "step ladder",
+    "floor marking",
+    "data logger",
+    "near rack",
+    "seed boxes, close",
+    "frost crust",
+    "barcode labels"
+   ]
+  },
+  {
+   "src": "keeper.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    540,
+    1060
+   ],
+   "objects": [
+    "vault keeper",
+    "box in arms"
+   ],
+   "path": [
+    [
+     0,
+     540,
+     1060
+    ],
+    [
+     2.24,
+     520,
+     1040
+    ]
+   ],
+   "bob": [
+    2,
+    2.2
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    850,
+    -100
+   ],
+   "objects": [
+    "near upright",
+    "frosted box edge"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F4FF",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 1250,
+   "height": 600,
+   "color": "#CFE4F4",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

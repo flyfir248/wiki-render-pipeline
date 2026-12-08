@@ -1,0 +1,123 @@
+{
+ "project": "proj-seedvault-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "A VAULT FOR",
+  "THE END OF THE WORLD"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On an Arctic island, a door leads into a mountain.",
+   "gap": 0.4
+  },
+  {
+   "say": "Inside, a hundred and thirty metres deep, are seeds from around the world.",
+   "show": "Inside, 130 m deep, are seeds from around the world.",
+   "gap": 0.3
+  },
+  {
+   "say": "Kept at minus eighteen degrees, in case the world's crops are ever wiped out.",
+   "show": "Kept at −18 °C, in case the world's crops are ever wiped out.",
+   "gap": 0.4
+  },
+  {
+   "say": "It can hold four and a half million samples.",
+   "show": "It can hold 4.5 million samples.",
+   "gap": 0.4
+  },
+  {
+   "say": "In twenty fifteen, it was used for the first time.",
+   "show": "In 2015, it was used for the first time.",
+   "gap": 0.3
+  },
+  {
+   "say": "War in Syria had cut scientists off from their seed bank, so they withdrew their backups.",
+   "gap": 0.4
+  },
+  {
+   "say": "And even if the power fails, the permafrost keeps it cold."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s05",
+   "text": "−18 °C",
+   "color": "blue"
+  },
+  {
+   "shot": "s07",
+   "text": "4.5 MILLION"
+  },
+  {
+   "shot": "s08",
+   "text": "2015"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 1,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s06",
+   "line": 2,
+   "share": 0.9,
+   "size": "wide"
+  },
+  {
+   "id": "s07",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 1.3,
+   "size": "wide"
+  },
+  {
+   "id": "s11",
+   "line": 6,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

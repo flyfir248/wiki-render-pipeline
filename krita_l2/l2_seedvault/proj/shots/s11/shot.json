@@ -1,0 +1,153 @@
+{
+ "name": "s11 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.294,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.294,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "polar night sky",
+    "stars",
+    "aurora curtains",
+    "Svalbard peaks",
+    "snow gullies",
+    "Adventfjorden",
+    "sea ice",
+    "Longyearbyen houses",
+    "lit windows",
+    "utility pipes",
+    "street lamps",
+    "cableway pylons",
+    "sastrugi snowfield",
+    "snow glitter"
+   ]
+  },
+  {
+   "src": "slope.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "marker pole",
+    "marker pole",
+    "marker pole",
+    "snowmobile",
+    "Plat\u00e5berget slope",
+    "access road",
+    "tyre tracks",
+    "snow fence",
+    "service shed",
+    "power cabinet",
+    "vent stack"
+   ]
+  },
+  {
+   "src": "vault.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    120,
+    660
+   ],
+   "objects": [
+    "Seed Vault entrance",
+    "light artwork",
+    "steel door",
+    "door lamp",
+    "concrete formwork"
+   ]
+  },
+  {
+   "src": "keeper.png",
+   "layer": "MID",
+   "depth": 0.66,
+   "pos": [
+    600,
+    1240
+   ],
+   "objects": [
+    "vault keeper"
+   ],
+   "path": [
+    [
+     0,
+     600,
+     1240
+    ],
+    [
+     1.294,
+     560,
+     1200
+    ]
+   ],
+   "bob": [
+    2,
+    2.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "snow drifts",
+    "marker pole"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 80,
+   "color": "#FFFFFF",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 320,
+   "color": "#9AB8D8",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

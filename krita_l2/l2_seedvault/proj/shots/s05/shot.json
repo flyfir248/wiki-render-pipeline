@@ -1,0 +1,137 @@
+{
+ "name": "s05 Minus 18",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.636,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.04
+   ],
+   [
+    2.636,
+    540,
+    940,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "steel racks",
+    "sealed seed boxes",
+    "box labels",
+    "frosted shelves",
+    "strip lights",
+    "aisle floor",
+    "far wall"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "wall.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    400
+   ],
+   "objects": [
+    "frosted wall",
+    "wall thermometer",
+    "frosted pipe",
+    "data logger",
+    "cold store sign",
+    "ice crust"
+   ]
+  },
+  {
+   "src": "kp0.png",
+   "frames": [
+    "kp0.png",
+    "kp1.png",
+    "kp2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -60,
+    620
+   ],
+   "objects": [
+    "the keeper"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0544,
+     1
+    ],
+    [
+     1.21256,
+     0
+    ],
+    [
+     1.7397600000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1460
+   ],
+   "objects": [
+    "frost crystals"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F4FF",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 1250,
+   "height": 600,
+   "color": "#CFE4F4",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

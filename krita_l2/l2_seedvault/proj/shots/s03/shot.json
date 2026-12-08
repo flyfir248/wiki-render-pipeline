@@ -1,0 +1,134 @@
+{
+ "name": "s03 The tunnel",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.24,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.24,
+    540,
+    960,
+    1.12
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corrugated steel tube",
+    "concrete tunnel",
+    "ceiling lamps",
+    "cable trays",
+    "pipes",
+    "yellow guide line",
+    "far doors",
+    "frost"
+   ]
+  },
+  {
+   "src": "walls.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "fire extinguisher",
+    "emergency phone",
+    "exit sign",
+    "pallet trolley",
+    "ladder",
+    "vent grille",
+    "cable reel",
+    "distance marker"
+   ]
+  },
+  {
+   "src": "keeper.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1100
+   ],
+   "objects": [
+    "vault keeper"
+   ],
+   "path": [
+    [
+     0,
+     420,
+     1100
+    ],
+    [
+     2.24,
+     440,
+     1020
+    ]
+   ],
+   "bob": [
+    3,
+    2.2
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "near tube rim",
+    "hanging cable"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 540,
+   "angle": 0,
+   "count": 3,
+   "color": "#FFF8E0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
