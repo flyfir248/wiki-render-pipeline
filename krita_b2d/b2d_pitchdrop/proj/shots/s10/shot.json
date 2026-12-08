@@ -1,0 +1,114 @@
+{
+ "name": "s10 Drop ten",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.098,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.098,
+    540,
+    960,
+    1.084
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "lab wall",
+    "chalkboard with a funnel sketch",
+    "tall window",
+    "window light",
+    "wall clock",
+    "dado rail"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "jar.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    20,
+    380
+   ],
+   "objects": [
+    "drop ten, forming"
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "webcam monitor",
+    "webcam",
+    "display cabinet",
+    "logbook",
+    "brass plaque, no words",
+    "cables"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
