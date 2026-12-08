@@ -1,0 +1,116 @@
+{
+ "name": "s06 Already in the 1890s",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.56,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.56,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "1890s dining room",
+    "night window",
+    "gas lamp",
+    "family portrait",
+    "mantel clock"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "table.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -10,
+    1000
+   ],
+   "objects": [
+    "a family at the table, grapes ready"
+   ]
+  },
+  {
+   "src": "room.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "curtains",
+    "chandelier",
+    "sideboard",
+    "candles",
+    "silver dishes",
+    "bread",
+    "wine jug",
+    "lace"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "chair back, left",
+    "chair back, right"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 400,
+   "color": "#6A5A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.0,
+  "saturation": 0.8
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,139 @@
+{
+ "name": "s03 One per chime",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.2,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.2,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "New Year night sky",
+    "stars",
+    "apartment blocks with balconies",
+    "fireworks",
+    "the square"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "clock0.png",
+   "frames": [
+    "clock0.png",
+    "clock1.png",
+    "clock2.png",
+    "clock3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    520
+   ],
+   "objects": [
+    "the clock ringed by grapes"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.3,
+     1
+    ],
+    [
+     2.6,
+     2
+    ],
+    [
+     3.9000000000000004,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "crowd.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "the crowd",
+    "party hats",
+    "confetti",
+    "bags of grapes",
+    "cava bottles",
+    "street lamps",
+    "balloons",
+    "bunting"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "heads of the crowd, close",
+    "street lamps"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 400,
+   "color": "#6A5A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

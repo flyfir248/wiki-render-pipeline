@@ -1,0 +1,115 @@
+{
+ "name": "s07 Puerta del Sol",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.885,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.885,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "New Year night sky",
+    "stars",
+    "apartment blocks with balconies",
+    "fireworks",
+    "the square"
+   ]
+  },
+  {
+   "src": "tower.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -10,
+    400
+   ],
+   "objects": [
+    "the clock everyone watches"
+   ]
+  },
+  {
+   "src": "crowd.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "the crowd",
+    "party hats",
+    "confetti",
+    "bags of grapes",
+    "cava bottles",
+    "street lamps",
+    "balloons",
+    "bunting",
+    "TV cameras"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "heads of the crowd, close",
+    "street lamps"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 400,
+   "color": "#6A5A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
