@@ -4,6 +4,8 @@ Python: the kokoro venv python (numpy, opencv, pillow).
 1. Krita paint programs (no preview PNGs):
    set B2D_MODE=ops & set B2D_OUT=D:\BlenderWorkspace\01_PROJECTS\KritaShorts\b2d_winchester\proj\shots & set XPROJ=D:\BlenderWorkspace\01_PROJECTS\KritaShorts\b2d_winchester\proj
    python tools\xf.py          -> proj\shots\s01..s11\*.ops.json + shot.json (s11 borrows s01)
+1b. Split heavy layers so Krita never stalls (any layer over 380 ops becomes <layer>_b, _c ... stacked in place):
+   python tools\split_heavy.py proj\shots 380
 2. Paint (one job, take render.lock; heat gate):
    set K2D_REPO=...\b2d_winchester\proj & set K2D_OUT=...\b2d_winchester\proj\painted
    python D:\BlenderWorkspace\04_PIPELINES\krita2d\paint_scene.py s01 s02 s03 s04 s05 s06 s07 s08 s09 s10
