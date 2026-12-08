@@ -1,0 +1,117 @@
+{
+ "name": "s08 From Mexico to the Philippines",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.784,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.072
+   ],
+   [
+    2.784,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "New Year night sky",
+    "stars",
+    "moon",
+    "fireworks",
+    "city skyline",
+    "lit windows"
+   ]
+  },
+  {
+   "src": "globe.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    40,
+    480
+   ],
+   "objects": [
+    "a globe",
+    "lit cities",
+    "a globe ringed with grapes"
+   ]
+  },
+  {
+   "src": "confetti.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "confetti",
+    "streamers",
+    "party poppers",
+    "sparklers",
+    "balloons",
+    "paper lanterns",
+    "bells",
+    "stars"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "heads of the crowd, close",
+    "lamp posts, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 400,
+   "color": "#6A5A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,31 @@
+{
+ "project": "proj-twelvegrapes-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": ["12 GRAPES", "IN 12 SECONDS"],
+ "dramatized": ["s02", "s05", "s09"],
+ "lines": [
+  {"say": "At midnight on New Year's Eve, millions of people in Spain try to eat twelve grapes in a hurry.", "show": "At midnight on New Year's Eve, millions of people in Spain try to eat 12 grapes in a hurry.", "gap": 0.3},
+  {"say": "One grape for every chime of the clock. One for each month of the new year, for luck.", "gap": 0.4},
+  {"say": "The custom took off in December 1909, when grape growers in Alicante had a huge harvest, and needed to sell it.", "gap": 0.4},
+  {"say": "Though people were already doing it in the 1890s.", "gap": 0.4},
+  {"say": "The biggest crowd gathers under the clock at the Puerta del Sol in Madrid, and the whole country watches it on TV.", "gap": 0.4},
+  {"say": "Today the tradition has spread from Mexico to the Philippines. Just don't laugh with your mouth full."}
+ ],
+ "emphasis": [
+  {"shot": "s04", "text": "1909", "color": "blue"},
+  {"shot": "s03", "text": "12 CHIMES"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.7, "size": "medium"},
+  {"id": "s03", "line": 1, "size": "wide"},
+  {"id": "s04", "line": 2, "share": 1.0, "size": "wide"},
+  {"id": "s05", "line": 2, "share": 0.7, "size": "medium"},
+  {"id": "s06", "line": 3, "size": "wide"},
+  {"id": "s07", "line": 4, "size": "wide"},
+  {"id": "s08", "line": 5, "share": 1.0, "size": "wide"},
+  {"id": "s09", "line": 5, "share": 0.8, "size": "medium"},
+  {"id": "s10", "line": 5, "share": 0.4, "size": "wide"}
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.114,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.114,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "New Year night sky",
+    "stars",
+    "fireworks",
+    "apartment blocks with balconies",
+    "Casa de Correos facade",
+    "balconies with iron railings",
+    "lit windows",
+    "the clock tower",
+    "time ball",
+    "bell",
+    "street lamp",
+    "street lamp",
+    "crowd barriers",
+    "granite paving"
+   ]
+  },
+  {
+   "src": "../s01/crowd.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "the crowd",
+    "party hats",
+    "confetti",
+    "bags of grapes",
+    "cava glasses",
+    "phones filming",
+    "beanies",
+    "scarves"
+   ]
+  },
+  {
+   "src": "../s01/front.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "friends with grapes ready"
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "heads of the crowd, close",
+    "lamp posts, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 400,
+   "color": "#6A5A8A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.04,
+  "saturation": 1.05
+ },
+ "vignette": 0.25
+}
