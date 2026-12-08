@@ -242,7 +242,7 @@ def final(use_painted=True):
     tt = np.arange(N) / SR; rng = np.random.default_rng(5)
     wind = np.convolve(rng.standard_normal(N).astype(np.float32), np.ones(400) / 400, 'same') * 6 * (0.6 + 0.4 * np.sin(tt * 0.7) ** 2)
     root = S.get('drone_hz', 55); drone = 0.5 * np.sin(2 * np.pi * root * tt) + 0.3 * np.sin(2 * np.pi * root * 1.498 * tt) + 0.2 * np.sin(2 * np.pi * root * 2 * tt + np.sin(tt * 0.5))
-    k = int(0.3 * SR); cs = np.cumsum(np.concatenate([np.zeros(k // 2 + 1, np.float32), np.abs(voice), np.zeros(k, np.float32)])); env = (cs[k:k + N] - cs[:N]) / k   # fast moving average; duck = 1 - np.clip(env * 8, 0, 0.7)
+    k = int(0.3 * SR); cs = np.cumsum(np.concatenate([np.zeros(k // 2 + 1, np.float32), np.abs(voice), np.zeros(k, np.float32)])); env = (cs[k:k + N] - cs[:N]) / k; duck = 1 - np.clip(env * 8, 0, 0.7)   # fast moving average; duck = 1 - np.clip(env * 8, 0, 0.7)
     mix = (voice * 0.92 + (wind * S.get('wind', 0.05) + drone * 0.04) * duck) * np.clip(np.minimum(tt / 0.4, (total - tt) / 0.6), 0, 1)
     mix = np.clip(mix / max(1e-6, np.abs(mix).max()) * 0.89, -1, 1)
     with wave.open(f'{W}/mix.wav', 'wb') as o: o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR); o.writeframes((mix * 32767).astype('<i2').tobytes())
