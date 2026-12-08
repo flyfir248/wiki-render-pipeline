@@ -1,0 +1,114 @@
+{
+ "name": "s09 Around the world",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.881,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.072
+   ],
+   [
+    2.881,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "night sky",
+    "stars",
+    "aurora glow",
+    "northern lights",
+    "moon"
+   ]
+  },
+  {
+   "src": "globe.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    40,
+    520
+   ],
+   "objects": [
+    "a globe of lit windows"
+   ]
+  },
+  {
+   "src": "notes.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    600
+   ],
+   "objects": [
+    "music notes drifting",
+    "snowflakes",
+    "candle lights",
+    "stars",
+    "ribbon of song",
+    "church bells",
+    "carollers",
+    "lanterns"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "snow, left",
+    "snow, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 400,
+   "color": "#8A9AC8",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

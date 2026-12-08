@@ -1,0 +1,115 @@
+{
+ "name": "s08 Walking home",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.305,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.305,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter night sky",
+    "stars",
+    "moon",
+    "snowy Alps",
+    "snowfield"
+   ]
+  },
+  {
+   "src": "houses.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    950
+   ],
+   "objects": [
+    "snowy cottages",
+    "lit windows",
+    "fir tree",
+    "fence",
+    "woodpile",
+    "chimney smoke",
+    "sledge",
+    "footprints",
+    "villagers walking home"
+   ]
+  },
+  {
+   "src": "church.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -10,
+    500
+   ],
+   "objects": [
+    "St Nicholas church, Oberndorf"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "snowbank, left",
+    "fir, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 400,
+   "color": "#8A9AC8",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
