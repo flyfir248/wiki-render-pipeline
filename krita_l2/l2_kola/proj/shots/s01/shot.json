@@ -1,0 +1,134 @@
+{
+ "name": "s01 A metal cap on the ground",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.305,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.0
+   ],
+   [
+    2.305,
+    540,
+    1040,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Arctic sky",
+    "stratus banks",
+    "distant snowy hills",
+    "distant mining town",
+    "chimney steam",
+    "snow tundra",
+    "drift shadows",
+    "dead grass",
+    "power line",
+    "drilling hall",
+    "broken windows",
+    "rust streaks",
+    "workers' block",
+    "broken windows",
+    "rust streaks",
+    "lattice derrick",
+    "dead birch",
+    "dead birch",
+    "dead birch"
+   ]
+  },
+  {
+   "src": "yard.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "rusted pipe sections",
+    "cable drum",
+    "oil drums",
+    "loose cable",
+    "broken concrete",
+    "snow drifts",
+    "timber skids",
+    "scattered bolts"
+   ]
+  },
+  {
+   "src": "cap.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    140,
+    1220
+   ],
+   "objects": [
+    "the welded borehole cap",
+    "hex bolts",
+    "concrete pad"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "dead birch",
+    "dead birch",
+    "snow bank",
+    "dead birch",
+    "frozen grass"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 60,
+   "color": "#FFFFFF",
+   "drift": 200,
+   "life": 5
+  },
+  {
+   "kind": "haze",
+   "y": 1200,
+   "height": 300,
+   "color": "#DDE2E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 2,
+   "y": 400
+  }
+ ],
+ "grade": {
+  "contrast": 1.04,
+  "lift": 0.01
+ },
+ "vignette": 0.25
+}

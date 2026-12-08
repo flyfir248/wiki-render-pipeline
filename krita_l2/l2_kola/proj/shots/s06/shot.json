@@ -1,0 +1,118 @@
+{
+ "name": "s06 1970: drilling starts",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.054,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.054,
+    540,
+    792.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Arctic sky",
+    "stratus banks",
+    "distant snowy hills",
+    "snow tundra",
+    "drift shadows",
+    "dead grass",
+    "frozen lake",
+    "low winter sun"
+   ]
+  },
+  {
+   "src": "tower.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    140,
+    120
+   ],
+   "objects": [
+    "lattice derrick",
+    "SG-3 drilling tower",
+    "tower housing"
+   ]
+  },
+  {
+   "src": "site.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "six-wheel truck",
+    "six-wheel truck",
+    "six-wheel trucks",
+    "workers in padded jackets",
+    "pipe stacks",
+    "portable cabin",
+    "diesel generator",
+    "tyre tracks",
+    "fuel tank",
+    "cable spools"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "dead birch",
+    "snow bank",
+    "dead birch",
+    "frozen grass"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 50,
+   "color": "#FFFFFF",
+   "drift": 260,
+   "life": 5
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 300,
+   "color": "#C9CCD4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

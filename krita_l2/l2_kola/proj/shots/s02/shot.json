@@ -1,0 +1,115 @@
+{
+ "name": "s02 The cap close",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.536,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.05
+   ],
+   [
+    1.536,
+    540,
+    990,
+    1.14
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "frozen concrete pad",
+    "aggregate",
+    "cracks",
+    "snow patches"
+   ]
+  },
+  {
+   "src": "capbig.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    620
+   ],
+   "objects": [
+    "the welded borehole cap",
+    "hex bolts",
+    "concrete pad"
+   ]
+  },
+  {
+   "src": "snow.png",
+   "layer": "MID",
+   "depth": 0.95,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "snow crust",
+    "ice crystals",
+    "rust flakes"
+   ]
+  },
+  {
+   "src": "glove.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    520,
+    900
+   ],
+   "objects": [
+    "mittened hand"
+   ],
+   "path": [
+    [
+     0,
+     520,
+     900
+    ],
+    [
+     1.536,
+     380,
+     960
+    ]
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 50,
+   "color": "#FFFFFF",
+   "drift": 150,
+   "life": 4
+  },
+  {
+   "kind": "haze",
+   "y": 1500,
+   "height": 400,
+   "color": "#DDE2E8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

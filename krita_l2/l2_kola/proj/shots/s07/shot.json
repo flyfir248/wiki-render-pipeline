@@ -1,0 +1,137 @@
+{
+ "name": "s07 Fossil plankton",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.524,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    520,
+    960,
+    1.04
+   ],
+   [
+    4.524,
+    580,
+    940,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "wall chart of rock layers",
+    "frosted window",
+    "tiled wall",
+    "core box shelves",
+    "pendant lamp"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "eng0.png",
+   "frames": [
+    "eng0.png",
+    "eng1.png",
+    "eng2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -80,
+    560
+   ],
+   "objects": [
+    "the engineer studying a core"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.3572,
+     1
+    ],
+    [
+     1.6286399999999999,
+     0
+    ],
+    [
+     2.7144,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "core.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "rock core, 6 km deep",
+    "magnifier",
+    "microfossils, magnified",
+    "sample jars",
+    "notebook",
+    "workbench"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "microscope, out of focus",
+    "lab stool"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 850,
+   "angle": -12,
+   "count": 3,
+   "color": "#F4F0E6",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

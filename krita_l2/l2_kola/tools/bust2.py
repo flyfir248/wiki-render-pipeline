@@ -1,0 +1,250 @@
+"""Level-2 close-up portrait rig (head and shoulders, 3/4 view facing right; flip=True faces left).
+Built in head units: cranium + jaw masses, eye sockets, lidded eyes with iris/pupil/catch-light, nose planes,
+expressive mouth shapes, ear, hair masses with strand highlights, neck, shoulders and clothing with folds.
+One sun upper right; cool violet shadows, warm lights, rim light, variable line weight.
+Expressions: neutral, smile, grin, focus, surprise, talk, cheeks (mouth full).  blink 0..1.  mouth 0..1 open (talk)."""
+import numpy as np
+from illus import mix, shade, light, ell_pts, outline, INK
+LINE_INK = INK
+
+CAST = {
+    'lucia': dict(skin='#E8B08A', hair='#2A1A12', hair_hi='#6A4430', iris='#5A3A1E', female=True, long_hair=True, age=16,
+                  top='#C9302C', top2='#E8504A', top_kind='party', lips='#C8605A', blush='#F0907A'),
+    'ranger': dict(skin='#D89A74', hair='#6A3A22', hair_hi='#9A6040', iris='#3A6A4A', female=True, long_hair=False, bun=True, age=34,
+                   top='#B8A878', top2='#4A5A3A', top_kind='uniform', lips='#B8605A', blush='#E08A70', hat_kind='campaign', hat_col='#8A6E48'),
+    'driller': dict(skin='#E4A280', hair='#4A3A2E', hair_hi='#6E5A48', iris='#4A5A6A', female=False, long_hair=False, age=45,
+                    top='#3A4048', top2='#4E5A42', top_kind='padded', lips='#A85A48', blush='#E08A6A', moustache=True, stubble=True, hat_kind='ushanka'),
+    'grower': dict(skin='#C68A60', hair='#3A2A20', hair_hi='#6A5040', iris='#4A3020', female=False, long_hair=False, age=45,
+                   top='#EFE6D4', top2='#2E2E3C', top_kind='waistcoat', lips='#9A5A48', blush='#D07A5A', moustache=True, hat='#E0C98E', stubble=True),
+}
+
+def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.0, mouth=None, flip=False, cheeks=False,
+             line=True, rng=None, extra=None):
+    """cx, cy = centre of the head; size = head height in px."""
+    rng = rng if rng is not None else np.random.default_rng(7)
+    C = dict(CAST[who]); C.update(extra or {})
+    u = size; f = -1 if flip else 1
+    P = lambda x, y: (cx + f * x * u, cy + y * u)
+    PL = lambda pts: [P(x, y) for x, y in pts]
+    SK = C['skin']; SKS = shade(SK, 0.3); SKD = shade(SK, 0.5); SKL = light(SK, 0.3)
+    lt = (0.6 * f, -0.8)
+    if mouth is None: mouth = 0.55 if expr == 'talk' else 0.0
+    w = 0.012 * u   # base line weight
+
+    # ---------------- hair, back mass ----------------
+    if C['long_hair']:
+        back = PL([(-0.42, -0.42), (-0.55, -0.05), (-0.6, 0.45), (-0.52, 0.95), (-0.25, 1.1), (0.05, 0.95), (0.1, 0.55), (0.32, 0.3), (0.4, -0.3), (0.1, -0.62), (-0.2, -0.6)])
+        L.poly(back, shade(C['hair'], 0.1), grad=0.25, light=lt)
+        L.poly(PL([(0.05, 0.2), (0.32, 0.25), (0.36, 0.62), (0.1, 0.7)]), shade(C['hair'], 0.3), grad=0.2, light=lt)   # hair behind the neck
+        for k in range(14):
+            t = k / 13; x0 = -0.5 + t * 0.45
+            L.stroke(PL([(x0, -0.2), (x0 - 0.08, 0.35), (x0 - 0.02 + 0.05 * np.sin(k), 0.95)]), C['hair_hi'] if k % 3 == 0 else shade(C['hair'], 0.35), 0.008 * u, 0.003 * u, alpha=0.55)
+
+    # ---------------- neck ----------------
+    neck = PL([(-0.24, 0.3), (0.2, 0.34), (0.24, 0.58), (0.4, 0.68), (-0.42, 0.68), (-0.27, 0.58)])
+    L.poly(neck, SK, grad=0.3, light=lt, smooth=False)
+    L.poly(PL([(-0.24, 0.3), (0.2, 0.36), (0.22, 0.46), (-0.25, 0.5)]), SKS, alpha=0.5, smooth=False)   # shadow under the jaw
+    L.stroke(PL([(-0.04, 0.46), (0.08, 0.64)]), SKS, 0.01 * u, alpha=0.4)
+
+    # ---------------- shoulders, torso, clothing ----------------
+    sh = PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.55, 0.68), (-0.2, 0.6), (0.24, 0.6), (0.6, 0.66), (0.86, 0.76), (0.98, 0.95), (1.05, 1.55)])
+    if C['top_kind'] in ('party', 'dress'):
+        L.poly(sh, C['top'], grad=0.35, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.85, 0.95), (-0.45, 0.74), (-0.3, 1.0), (-0.4, 1.55)]), shade(C['top'], 0.3), alpha=0.6)   # far side in shadow
+        for k in range(5): L.stroke(PL([(-0.2 + k * 0.18, 0.95), (-0.25 + k * 0.2, 1.25), (-0.2 + k * 0.22, 1.55)]), shade(C['top'], 0.35), 0.012 * u, 0.006 * u, alpha=0.5)   # drape folds
+        for k in range(70 if C['top_kind'] == 'party' else 0):   # sequins catching the light
+            sx, sy = rng.uniform(-0.8, 0.95), rng.uniform(0.8, 1.5)
+            L.ellipse(*P(sx, sy), 0.008 * u, 0.008 * u, light(C['top'], 0.6) if sx > 0 else C['top2'], alpha=0.8)
+        L.poly(PL([(-0.22, 0.68), (0.0, 0.92), (0.24, 0.68)]), SK, grad=0.2, light=lt)   # neckline
+        if C['top_kind'] == 'party': L.stroke(PL([(-0.2, 0.74), (0.0, 0.9), (0.2, 0.74)]), '#E8C04A', 0.01 * u, alpha=0.9); L.ellipse(*P(0.0, 0.9), 0.02 * u, 0.025 * u, '#F2D870')   # thin gold chain
+        else:
+            L.poly(PL([(-0.24, 0.6), (0.24, 0.6), (0.22, 0.4), (-0.22, 0.38)]), C['top'], grad=0.3, light=lt, smooth=False); L.stroke(PL([(-0.22, 0.4), (0.22, 0.42)]), '#F2ECDC', w * 2.5)   # 1890s high collar with lace edge
+            L.ellipse(*P(0.0, 0.66), 0.04 * u, 0.04 * u, '#C8A040'); L.ellipse(*P(0.01, 0.65), 0.012 * u, 0.012 * u, '#FFF2C0')   # cameo brooch
+            for k in range(6): L.ellipse(*P(0.0, 0.8 + k * 0.12), 0.012 * u, 0.012 * u, shade(C['top'], 0.4))   # bodice buttons
+    elif C['top_kind'] == 'uniform':
+        J = C['top']; L.poly(sh, J, grad=0.35, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.5)
+        for d in (-1, 1): L.poly(PL([(d * 0.02, 0.62), (d * 0.3, 0.58), (d * 0.36, 0.8), (d * 0.12, 0.86)]), light(J, 0.12), grad=0.3, light=lt); L.stroke(PL([(d * 0.02, 0.62), (d * 0.12, 0.86), (d * 0.36, 0.8)]), shade(J, 0.45), w * 0.9)   # collar points
+        L.stroke(PL([(0.0, 0.66), (0.0, 1.55)]), shade(J, 0.4), w * 1.0); [L.ellipse(*P(0.035, 0.9 + k * 0.16), 0.016 * u, 0.016 * u, light(J, 0.3)) for k in range(4)]   # placket
+        for d in (-1, 1):   # pockets with flaps
+            px = d * 0.42; L.poly(PL([(px - 0.16, 1.0), (px + 0.16, 1.0), (px + 0.15, 1.3), (px - 0.15, 1.3)]), shade(J, 0.08), smooth=False); L.poly(PL([(px - 0.17, 0.96), (px + 0.17, 0.96), (px + 0.15, 1.06), (px, 1.09), (px - 0.15, 1.06)]), light(J, 0.08), smooth=False); L.stroke(PL([(px - 0.17, 1.065), (px, 1.095), (px + 0.17, 1.065)]), shade(J, 0.45), w * 0.7)
+        L.poly(PL([(-0.46, 0.84), (-0.38, 0.82), (-0.36, 0.94), (-0.42, 0.98), (-0.48, 0.94)]), '#C8A040', grad=0.4, light=lt)   # badge
+        L.poly(PL([(0.3, 0.84), (0.56, 0.84), (0.56, 0.9), (0.3, 0.9)]), '#2A2A2A', smooth=False)   # name tag
+        L.poly(ell_pts(*P(-0.82, 0.95), 0.08 * u, 0.1 * u, 0, 14), '#3A5A3A', grad=0.3); L.poly(ell_pts(*P(-0.82, 0.95), 0.05 * u, 0.065 * u, 0, 12), '#E8C870')   # shoulder patch
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
+        for k in range(4): L.stroke(PL([(0.5 + k * 0.08, 1.15), (0.55 + k * 0.09, 1.55)]), shade(J, 0.3), w * 0.8, alpha=0.5)   # fabric folds
+    elif C['top_kind'] == 'padded':
+        J = C['top2']; L.poly(sh, J, grad=0.35, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.55)
+        for k in range(6): L.stroke(PL([(-0.92, 0.82 + k * 0.13), (-0.3, 0.86 + k * 0.13), (0.3, 0.86 + k * 0.13), (1.0, 0.84 + k * 0.13)]), shade(J, 0.35), 0.014 * u, 0.008 * u, alpha=0.6)   # quilting seams
+        for k in range(6): L.stroke(PL([(-0.9, 0.88 + k * 0.13), (1.0, 0.9 + k * 0.13)]), light(J, 0.18), 0.03 * u, alpha=0.25)   # puffed channels catching light
+        L.stroke(PL([(0.12, 0.62), (0.16, 1.0), (0.14, 1.55)]), shade(J, 0.5), 0.016 * u); [L.ellipse(*P(0.2, 0.75 + k * 0.17), 0.02 * u, 0.02 * u, '#2A2A26') for k in range(5)]   # placket and buttons
+        L.poly(PL([(-0.42, 0.62), (-0.1, 0.58), (0.0, 0.8), (0.3, 0.58), (0.5, 0.64), (0.25, 0.9), (0.0, 0.95), (-0.3, 0.86)]), '#6A5442', grad=0.25, light=lt)   # sheepskin collar
+        for k in range(30): L.stroke([P(rng.uniform(-0.4, 0.45), rng.uniform(0.6, 0.9)), P(rng.uniform(-0.4, 0.45), rng.uniform(0.6, 0.9))], '#8A7460', 0.004 * u, alpha=0.5)
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
+        L.poly(PL([(0.48, 0.95), (0.7, 0.95), (0.7, 1.12), (0.48, 1.12)]), shade(J, 0.2), smooth=False); L.ellipse(*P(0.59, 1.03), 0.03 * u, 0.03 * u, '#C9302C')   # chest pocket, red star pin
+    else:
+        L.poly(sh, C['top'], grad=0.3, light=lt)   # shirt
+        v1 = PL([(-0.95, 1.55), (-0.88, 0.98), (-0.5, 0.8), (-0.2, 0.95), (-0.12, 1.55)]); v2 = PL([(0.12, 1.55), (0.2, 0.95), (0.55, 0.8), (0.98, 1.0), (1.05, 1.55)])
+        L.poly(v1, shade(C['top2'], 0.15), grad=0.25, light=lt); L.poly(v2, C['top2'], grad=0.3, light=lt)
+        L.stroke(PL([(0.2, 0.95), (0.13, 1.55)]), light(C['top2'], 0.4), 0.01 * u, alpha=0.8)
+        for k in range(4): L.ellipse(*P(0.17, 1.08 + k * 0.13), 0.022 * u, 0.022 * u, '#B8963A'); L.ellipse(*P(0.175, 1.075 + k * 0.13), 0.008 * u, 0.008 * u, '#F2E2A0')
+        for k in range(50): L.ellipse(*P(rng.uniform(-0.85, 1.0), rng.uniform(0.9, 1.5)), 0.004 * u, 0.004 * u, light(C['top2'], 0.25), alpha=0.35)   # wool fleck
+        L.stroke(PL([(0.6, 0.85), (0.95, 1.05), (1.02, 1.5)]), light(C['top2'], 0.55), 0.014 * u, 0.006 * u, alpha=0.7)   # sun rim
+        L.poly(PL([(-0.22, 0.66), (0.0, 0.98), (0.22, 0.66), (0.12, 0.62), (0.0, 0.8), (-0.12, 0.62)]), C['top'], grad=0.2, light=lt)   # open collar
+        L.poly(PL([(-0.12, 0.66), (0.0, 0.86), (0.12, 0.66)]), SKS)
+    for d in (-1, 1): L.stroke(PL([(d * 0.62, 0.9), (d * 0.66, 1.2), (d * 0.64, 1.55)]), shade(C['top'] if C['top_kind'] == 'party' else C['top2'], 0.4), w * 1.4, w * 0.6, alpha=0.6)   # arm against the body
+    if line: outline(L, sh, w * 1.3, alpha=0.55, closed=False)
+
+    # ---------------- head: cranium + jaw ----------------
+    fem = C['female']
+    jaw_y = 0.42 if fem else 0.46
+    head = PL([(-0.36, -0.42), (-0.12, -0.58), (0.16, -0.58), (0.34, -0.44), (0.42, -0.2), (0.44, -0.04), (0.5, 0.08), (0.45, 0.14),
+               (0.44, 0.22), (0.38 if fem else 0.4, 0.34), (0.26, jaw_y), (0.12, jaw_y + 0.02), (-0.08, 0.38), (-0.3, 0.24), (-0.42, 0.0), (-0.42, -0.22)])
+    if cheeks: head = PL([(-0.36, -0.42), (-0.12, -0.58), (0.16, -0.58), (0.34, -0.44), (0.42, -0.2), (0.44, -0.04), (0.5, 0.08), (0.5, 0.16),
+                          (0.54, 0.24), (0.48, 0.36), (0.3, jaw_y + 0.02), (0.12, jaw_y + 0.04), (-0.08, 0.4), (-0.3, 0.26), (-0.42, 0.0), (-0.42, -0.22)])
+    L.poly(head, SK, grad=0.3, light=lt)
+    L.stroke(PL([(-0.36, -0.42), (-0.42, -0.1), (-0.36, 0.16), (-0.22, 0.32), (-0.04, 0.4)]), SKS, 0.09 * u, 0.05 * u, alpha=0.3)   # soft core shadow on the turning side
+    L.poly(PL([(-0.42, -0.1), (-0.3, 0.24), (-0.08, 0.38), (0.12, jaw_y + 0.02), (0.1, 0.3), (-0.05, 0.12), (-0.2, -0.05)]), SKS, alpha=0.1)   # far-side plane in shadow
+    L.poly(PL([(0.05, 0.36), (0.26, jaw_y - 0.02), (0.12, jaw_y + 0.02), (-0.02, 0.4)]), SKS, alpha=0.2)   # under-chin
+    L.poly(PL([(0.12, -0.02), (0.34, -0.04), (0.36, 0.1), (0.2, 0.12)]), SKL, alpha=0.18)   # cheekbone light
+    L.poly(PL([(0.0, -0.5), (0.3, -0.42), (0.34, -0.3), (0.05, -0.32)]), SKL, alpha=0.15)   # forehead light
+    L.ellipse(*P(0.3, 0.14), 0.08 * u, 0.05 * u, C['blush'], alpha=0.35 if fem else 0.18)   # cheek warmth
+    if cheeks: L.ellipse(*P(0.4, 0.2), 0.12 * u, 0.1 * u, C['blush'], alpha=0.35); L.ellipse(*P(0.44, 0.16), 0.04 * u, 0.025 * u, SKL, alpha=0.7)
+
+    # ---------------- ear ----------------
+    ear = PL([(-0.28, -0.04), (-0.18, -0.1), (-0.14, 0.02), (-0.16, 0.16), (-0.24, 0.2), (-0.3, 0.1)])
+    L.poly(ear, shade(SK, 0.12), grad=0.2, light=lt); L.stroke(PL([(-0.24, -0.04), (-0.2, 0.04), (-0.22, 0.14)]), SKD, 0.012 * u, alpha=0.7)
+    if fem: L.ellipse(*P(-0.22, 0.22), 0.018 * u, 0.018 * u, '#F2D870'); L.ellipse(*P(-0.218, 0.215), 0.006 * u, 0.006 * u, '#FFFFFF')   # earring
+
+    # ---------------- eyes ----------------
+    ex = {'surprise': 1.3, 'focus': 0.75, 'smile': 0.75, 'grin': 0.6, 'cheeks': 1.1}.get(expr, 1.0) * (1 - blink)
+    lx, ly = look
+    for (ecx, ecy, s) in ((0.27, -0.12, 1.0), (0.02, -0.12, 0.72)):   # near eye, far eye (foreshortened)
+        rx, ry = 0.085 * u * s, 0.05 * u * (1.15 if fem else 1.0)
+        L.poly(ell_pts(*P(ecx, ecy + 0.005), rx * 1.35, ry * 1.4, 0, 16), SKS, alpha=0.14)   # socket
+        if ex > 0.05:
+            top = [P(ecx - rx / u * 1.0, ecy + 0.005), P(ecx - rx / u * 0.4, ecy - ry / u * 1.0 * ex), P(ecx + rx / u * 0.5, ecy - ry / u * 0.95 * ex), P(ecx + rx / u * 1.0, ecy - 0.002)]
+            bot = [P(ecx + rx / u * 1.0, ecy - 0.002), P(ecx + rx / u * 0.3, ecy + ry / u * 0.75 * min(1, ex + 0.3)), P(ecx - rx / u * 0.5, ecy + ry / u * 0.6 * min(1, ex + 0.3))]
+            eye = top + bot
+            L.poly(eye, '#F4EEE4', grad=0.3, light=(0, -1))
+            ir = 0.05 * u * s if fem else 0.044 * u * s
+            ix, iy = P(ecx + 0.025 * lx * s, ecy + 0.01 * ly)
+            L.ellipse(ix, iy, ir * 0.85, ir, C['iris'], grad=0.4, light=(0, 1)); L.ellipse(ix, iy, ir * 0.45, ir * 0.5, '#140C08')
+            L.ellipse(ix + f * ir * 0.3, iy - ir * 0.35, ir * 0.22, ir * 0.22, '#FFFFFF'); L.ellipse(ix - f * ir * 0.3, iy + ir * 0.3, ir * 0.1, ir * 0.1, '#FFFFFF', alpha=0.6)
+            L.poly(top + [P(ecx + rx / u * 0.6, ecy - ry / u * 0.4 * ex), P(ecx - rx / u * 0.6, ecy - ry / u * 0.4 * ex)], SKS, alpha=0.3)   # lid shadow on the eyeball
+            L.stroke(top, '#1E140E', w * (2.2 if fem else 1.6), w * 1.2)   # upper lid line
+            if fem:
+                for k in range(4): a = P(ecx + rx / u * (0.2 + k * 0.25), ecy - ry / u * (0.95 - k * 0.15) * ex); L.stroke([a, (a[0] + f * 0.025 * u, a[1] - 0.02 * u)], '#1E140E', w * 0.8, w * 0.3)   # lashes
+            L.stroke(bot, SKD, w * 0.7, alpha=0.6)
+            L.stroke([P(ecx - rx / u * 0.9, ecy - ry / u * 1.6 * ex - 0.005), P(ecx + rx / u * 0.8, ecy - ry / u * 1.55 * ex - 0.008)], SKS, w * 0.8, alpha=0.5)   # lid crease
+        else:
+            L.stroke([P(ecx - rx / u, ecy), P(ecx, ecy + 0.018), P(ecx + rx / u, ecy)], '#1E140E', w * 2.0, w * 1.2)   # closed
+            if fem:
+                for k in range(3): a = P(ecx + rx / u * (0.0 + k * 0.35), ecy + 0.015); L.stroke([a, (a[0] + f * 0.02 * u, a[1] + 0.02 * u)], '#1E140E', w * 0.7, w * 0.3)
+        if expr in ('smile', 'grin', 'cheeks'): L.stroke([P(ecx - rx / u * 0.7, ecy + ry / u * 1.4), P(ecx + rx / u * 0.8, ecy + ry / u * 1.3)], SKS, w * 0.9, alpha=0.6)   # cheek push under the eye
+        if not fem: [L.stroke([P(ecx + rx / u * 1.1, ecy - 0.01 + k * 0.02), P(ecx + rx / u * 1.6, ecy - 0.02 + k * 0.035)], SKS, w * 0.6, alpha=0.5) for k in range(3) if s == 1.0]   # crow's feet
+
+    # ---------------- brows ----------------
+    by = {'surprise': -0.06, 'focus': 0.025, 'smile': -0.01, 'grin': -0.01}.get(expr, 0.0)
+    knit = 0.03 if expr == 'focus' else (-0.045 if expr == 'worried' else 0.0)
+    bw = (0.016 if fem else 0.028) * u
+    L.stroke([P(0.17, -0.22 + by + knit), P(0.27, -0.25 + by), P(0.37, -0.22 + by)], shade(C['hair'], 0.1), bw, bw * 0.4)
+    L.stroke([P(-0.06, -0.21 + by), P(0.02, -0.24 + by), P(0.09, -0.22 + by + knit)], shade(C['hair'], 0.1), bw * 0.8, bw * 0.5)
+
+    # ---------------- nose ----------------
+    nose = PL([(0.13, -0.12), (0.19, 0.04), (0.24, 0.1), (0.2, 0.15), (0.13, 0.14)])
+    L.poly(PL([(0.12, -0.1), (0.2, 0.06), (0.24, 0.12), (0.12, 0.15), (0.08, 0.05)]), SKS, alpha=0.25)   # shadow side of the nose
+    L.stroke(PL([(0.16, -0.1), (0.21, 0.04), (0.25, 0.1)]), SKL, w * 1.2, alpha=0.6)   # lit bridge
+    L.ellipse(*P(0.235, 0.105), 0.03 * u, 0.022 * u, SKL, alpha=0.6); L.ellipse(*P(0.18, 0.14), 0.02 * u, 0.01 * u, SKD, alpha=0.8)   # tip highlight, nostril
+    L.stroke(PL([(0.24, 0.12), (0.22, 0.15), (0.17, 0.15)]), SKD, w * 0.9, alpha=0.7)
+
+    # ---------------- mouth ----------------
+    mx, my = 0.24, 0.26
+    if expr in ('smile', 'grin'):
+        o = 0.05 if expr == 'grin' else 0.02
+        shape = PL([(mx - 0.13, my - 0.03), (mx - 0.03, my - 0.0), (mx + 0.1, my - 0.035), (mx + 0.06, my + o + 0.02), (mx - 0.06, my + o + 0.03)])
+        L.poly(shape, '#5A1E1E'); L.poly(PL([(mx - 0.11, my - 0.025), (mx + 0.08, my - 0.03), (mx + 0.06, my + 0.005), (mx - 0.08, my + 0.01)]), '#F6F0E6')   # teeth
+        L.stroke(PL([(mx - 0.14, my - 0.04), (mx - 0.03, my - 0.005), (mx + 0.11, my - 0.045)]), shade(C['lips'], 0.4), w * 1.4, w * 0.8)
+        L.stroke(PL([(mx - 0.07, my + o + 0.045), (mx + 0.05, my + o + 0.035)]), C['lips'], w * 1.6, alpha=0.7)
+        L.stroke(PL([(mx - 0.15, my - 0.06), (mx - 0.14, my - 0.02)]), SKS, w * 0.8, alpha=0.6); L.stroke(PL([(mx + 0.11, my - 0.07), (mx + 0.12, my - 0.03)]), SKS, w * 0.8, alpha=0.6)   # dimples
+    elif expr in ('talk', 'surprise', 'worried') or mouth > 0.05:
+        op = max(mouth, {'surprise': 0.7, 'worried': 0.3}.get(expr, 0.0)); ww = 0.07 if expr == 'surprise' else (0.08 if expr == 'worried' else 0.1)
+        shape = PL([(mx - ww, my), (mx, my - 0.02), (mx + ww * 0.9, my - 0.005), (mx + ww * 0.6, my + 0.1 * op), (mx - ww * 0.4, my + 0.11 * op)])
+        L.poly(shape, '#4A1616'); L.poly(PL([(mx - ww * 0.6, my), (mx + ww * 0.7, my - 0.005), (mx + ww * 0.6, my + 0.015), (mx - ww * 0.5, my + 0.017)]), '#F2ECE2')   # upper teeth
+        L.ellipse(*P(mx, my + 0.08 * op), ww * 0.45 * u, 0.025 * u * op + 1, '#C8505A', alpha=0.9)   # tongue
+        L.stroke(PL([(mx - ww - 0.01, my - 0.005), (mx, my - 0.03), (mx + ww, my - 0.01)]), C['lips'], w * 1.5, w * 0.8)
+        L.stroke(PL([(mx - ww * 0.4, my + 0.11 * op + 0.015), (mx + ww * 0.6, my + 0.1 * op + 0.012)]), C['lips'], w * 1.8, alpha=0.8)
+    elif expr == 'cheeks':
+        L.stroke(PL([(mx - 0.06, my + 0.01), (mx + 0.0, my - 0.005), (mx + 0.06, my + 0.01)]), shade(C['lips'], 0.3), w * 1.8, w * 1.0)
+        L.ellipse(*P(mx, my + 0.035), 0.035 * u, 0.015 * u, C['lips'], alpha=0.7)
+    else:
+        press = 0.01 if expr == 'focus' else 0.0
+        L.stroke(PL([(mx - 0.09, my + 0.005), (mx - 0.01, my - 0.005 + press), (mx + 0.08, my + 0.0)]), shade(C['lips'], 0.4), w * 1.4, w * 0.7)
+        L.poly(PL([(mx - 0.08, my - 0.005), (mx - 0.02, my - 0.03), (mx + 0.02, my - 0.022), (mx + 0.08, my - 0.005)]), C['lips'], alpha=0.85)
+        L.ellipse(*P(mx - 0.005, my + 0.03), 0.05 * u, 0.016 * u, C['lips'], alpha=0.75); L.ellipse(*P(mx + 0.01, my + 0.028), 0.018 * u, 0.006 * u, light(C['lips'], 0.5), alpha=0.7)
+    if not fem: L.stroke(PL([(0.2, 0.12), (0.12, 0.26), (0.13, 0.32)]), SKS, w * 1.0, alpha=0.6)   # nasolabial
+    if C.get('stubble'):
+        for k in range(160): sx, sy = rng.uniform(-0.02, 0.36), rng.uniform(0.2, jaw_y - 0.03); L.ellipse(*P(sx, sy), 0.0035 * u, 0.0035 * u, C['hair'], alpha=0.45)
+    if C.get('moustache'):
+        L.poly(PL([(mx - 0.13, my - 0.04), (mx - 0.06, my - 0.09), (mx + 0.04, my - 0.095), (mx + 0.12, my - 0.06), (mx + 0.14, my - 0.02), (mx + 0.06, my - 0.045), (mx - 0.04, my - 0.04), (mx - 0.12, my - 0.0)]), C['hair'], grad=0.2, light=lt)
+        for k in range(10): L.stroke(PL([(mx - 0.1 + k * 0.024, my - 0.085), (mx - 0.11 + k * 0.026, my - 0.035)]), C['hair_hi'], w * 0.5, alpha=0.5)
+    if line: outline(L, head, w * 1.6, alpha=0.7)
+
+    # ---------------- hair, front ----------------
+    if C['long_hair']:
+        crown = PL([(-0.44, -0.2), (-0.42, -0.48), (-0.18, -0.64), (0.14, -0.64), (0.36, -0.5), (0.44, -0.3), (0.3, -0.36), (0.16, -0.32), (0.05, -0.38), (-0.08, -0.3), (-0.2, -0.12), (-0.34, 0.05)])
+        L.poly(crown, C['hair'], grad=0.3, light=lt)
+        for k in range(22):   # strand flow from the parting
+            t = k / 21; x1 = -0.4 + t * 0.82
+            L.stroke(PL([(0.0, -0.62), (x1 * 0.7, -0.56 + abs(x1) * 0.1), (x1, -0.38 + abs(x1) * 0.15)]), C['hair_hi'] if k % 4 == 0 else shade(C['hair'], 0.3), w * 0.9, w * 0.3, alpha=0.6)
+        L.stroke(PL([(-0.05, -0.6), (0.2, -0.55), (0.34, -0.45)]), light(C['hair_hi'], 0.3), w * 2.2, w * 0.6, alpha=0.6)   # sheen band
+        L.poly(PL([(-0.42, -0.1), (-0.5, 0.4), (-0.46, 0.85), (-0.36, 0.6), (-0.3, 0.1)]), C['hair'], grad=0.2, light=lt)   # lock over the far shoulder
+        for d in (-1, 1): L.poly(PL([(-0.12, -0.52), (-0.12 + d * 0.09, -0.6), (-0.12 + d * 0.1, -0.46)]), '#E8C04A', grad=0.3, light=lt)   # gold party bow
+        L.ellipse(*P(-0.12, -0.53), 0.025 * u, 0.025 * u, shade('#E8C04A', 0.2)); L.ellipse(*P(-0.08, -0.58), 0.01 * u, 0.01 * u, '#FFF6D0')
+    else:
+        L.poly(PL([(-0.44, -0.2), (-0.38, -0.44), (0.0, -0.56), (0.3, -0.46), (0.1, -0.36), (-0.12, -0.3), (-0.2, -0.05), (-0.36, 0.08), (-0.44, 0.0)]), C['hair'], grad=0.2, light=lt)
+        if C.get('bun'):
+            L.poly(ell_pts(*P(-0.36, -0.42), 0.17 * u, 0.15 * u, 0.3, 16), C['hair'], grad=0.3, light=lt); [L.stroke(PL([(-0.46 + k * 0.05, -0.5), (-0.3 + k * 0.03, -0.32)]), C['hair_hi'], w * 0.6, alpha=0.5) for k in range(4)]   # bun
+            L.poly(PL([(0.0, -0.56), (0.3, -0.46), (0.36, -0.34), (0.2, -0.4), (0.05, -0.42)]), C['hair'], grad=0.2, light=lt)   # swept front
+        else: L.stroke(PL([(-0.12, -0.32), (-0.13, 0.04)]), C['hair'], w * 2.2, w * 1.2)   # sideburn
+        for k in range(12): L.stroke(PL([(-0.38 + k * 0.03, -0.3), (-0.42 + k * 0.03, -0.1)]), C['hair_hi'], w * 0.5, alpha=0.45)
+    if C.get('hat_kind') == 'ushanka':
+        F, F2 = '#5A4636', '#7A6450'
+        crown = PL([(-0.46, -0.3), (-0.44, -0.62), (-0.1, -0.78), (0.3, -0.72), (0.5, -0.5), (0.5, -0.32)])
+        L.poly(crown, F, grad=0.3, light=lt)
+        for k in range(60): a = P(rng.uniform(-0.44, 0.48), rng.uniform(-0.75, -0.35)); L.stroke([a, (a[0] + f * rng.uniform(-0.02, 0.02) * u, a[1] - 0.03 * u)], rng.choice([F2, shade(F, 0.3), '#8A7460']), 0.008 * u, 0.002 * u, alpha=0.7)   # fur
+        L.poly(PL([(-0.5, -0.36), (-0.1, -0.44), (0.3, -0.42), (0.56, -0.34), (0.56, -0.24), (0.3, -0.3), (-0.1, -0.32), (-0.5, -0.22)]), F2, grad=0.3, light=lt)   # turned-up front flap
+        for k in range(30): a = P(rng.uniform(-0.48, 0.54), rng.uniform(-0.42, -0.26)); L.stroke([a, (a[0], a[1] - 0.025 * u)], '#9A8470', 0.007 * u, 0.002 * u, alpha=0.6)
+        L.poly(PL([(-0.52, -0.36), (-0.34, -0.36), (-0.33, -0.16), (-0.44, -0.1), (-0.53, -0.18)]), F2, grad=0.25, light=lt); L.stroke(PL([(-0.44, -0.12), (-0.4, -0.3)]), '#3A2A20', w * 0.8)   # ear flap tied up, with its tie
+        L.ellipse(*P(0.18, -0.36), 0.04 * u, 0.04 * u, '#C9302C'); L.ellipse(*P(0.19, -0.37), 0.012 * u, 0.012 * u, '#F2A090')   # red star badge
+        L.stroke(PL([(-0.5, -0.36), (0.56, -0.34)]), LINE_INK, w * 1.4, alpha=0.5)
+    if C.get('hat_kind') == 'campaign':
+        H = C.get('hat_col', '#8A6E48')
+        brim = ell_pts(*P(0.02, -0.36), 0.78 * u, 0.12 * u, -0.05 * f, 30)
+        L.poly(PL([(-0.36, -0.32), (0.36, -0.32), (0.42, -0.14), (0.2, -0.18), (-0.3, -0.08)]), '#2A1E3A', alpha=0.16)
+        L.poly(brim, H, grad=0.35, light=lt); L.stroke(brim + [brim[0]], shade(H, 0.4), w * 1.2, alpha=0.6)
+        crown = PL([(-0.36, -0.39), (-0.3, -0.62), (-0.12, -0.84), (0.0, -0.9), (0.12, -0.84), (0.34, -0.62), (0.4, -0.4)])
+        L.poly(crown, light(H, 0.06), grad=0.35, light=lt)
+        for x0 in (-0.12, 0.0, 0.12): L.stroke(PL([(x0, -0.86), (x0 * 1.6, -0.55)]), shade(H, 0.35), w * 1.2, alpha=0.7)   # Montana pinch dents
+        L.stroke(PL([(-0.36, -0.44), (0.4, -0.45)]), '#3A2A1E', w * 3.5); L.ellipse(*P(0.3, -0.45), 0.03 * u, 0.025 * u, '#C8A040')   # leather band and acorns
+        if line: outline(L, crown, w * 1.2, closed=False, alpha=0.6)
+    if C.get('sweat'):
+        for (sx, sy) in ((0.36, -0.28), (0.42, -0.02), (-0.02, -0.3)): L.poly(PL([(sx, sy - 0.04), (sx + 0.018, sy), (sx, sy + 0.015), (sx - 0.018, sy)]), '#E8F4FF', alpha=0.85); L.ellipse(*P(sx + 0.004, sy - 0.004), 0.005 * u, 0.005 * u, '#FFFFFF')
+    if C.get('glow'): L.poly(PL([(0.05, -0.5), (0.4, -0.42), (0.44, 0.1), (0.3, 0.36), (0.1, 0.4), (0.02, 0.1)]), C['glow'], alpha=0.2)   # coloured key light on the face
+    if C.get('hat'):
+        H = C['hat']
+        brim = ell_pts(*P(0.0, -0.34), 0.85 * u, 0.15 * u, -0.06 * f, 30)
+        L.poly(PL([(-0.36, -0.32), (0.36, -0.32), (0.42, -0.16), (0.2, -0.2), (-0.3, -0.1)]), '#2A1E3A', alpha=0.16)   # brim shadow on the face
+        L.poly(brim, H, grad=0.35, light=lt)
+        for k in range(16): a = k * 0.39; L.stroke([P(np.cos(a) * 0.36, -0.34 + np.sin(a) * 0.06), P(np.cos(a) * 0.82, -0.34 + np.sin(a) * 0.14)], shade(H, 0.2), w * 0.6, alpha=0.5)
+        crown = PL([(-0.38, -0.37), (-0.34, -0.76), (0.02, -0.85), (0.38, -0.76), (0.42, -0.39)])
+        L.poly(crown, light(H, 0.08), grad=0.35, light=lt)
+        for k in range(11): L.stroke(PL([(-0.33 + k * 0.07, -0.76), (-0.35 + k * 0.075, -0.4)]), shade(H, 0.18), w * 0.6, alpha=0.5)
+        for k in range(5): L.stroke(PL([(-0.36, -0.48 - k * 0.06), (0.4, -0.48 - k * 0.06)]), shade(H, 0.12), w * 0.5, alpha=0.4)
+        L.stroke(PL([(-0.37, -0.44), (0.41, -0.45)]), '#2A1E1A', w * 4.5)
+        L.stroke([p for p in brim if p[1] > cy - 0.34 * u], light(H, 0.3), w * 1.4, alpha=0.6)
+        if line: outline(L, brim, w * 1.2, alpha=0.6); outline(L, crown, w * 1.2, closed=False, alpha=0.6)
+    # rim light down the sun side of the face
+    L.stroke(PL([(0.36, -0.42), (0.43, -0.2), (0.45, -0.04)]), light(SK, 0.55), w * 1.4, w * 0.4, alpha=0.6)
+    return dict(mouth=P(mx, my), eye=P(0.27, -0.12))

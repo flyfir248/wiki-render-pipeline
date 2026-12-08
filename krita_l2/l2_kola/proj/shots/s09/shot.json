@@ -1,0 +1,131 @@
+{
+ "name": "s09 Abandoned",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.848,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.09
+   ],
+   [
+    2.848,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Arctic sky",
+    "stratus banks",
+    "dusk sky",
+    "distant snowy hills",
+    "snow tundra",
+    "drift shadows",
+    "dead grass",
+    "drilling hall",
+    "broken windows",
+    "rust streaks",
+    "lattice derrick",
+    "dead birch",
+    "dead birch",
+    "dead birch"
+   ]
+  },
+  {
+   "src": "junk.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "rusted pipe sections",
+    "cable drum",
+    "oil drums",
+    "loose cable",
+    "broken concrete",
+    "snow drifts",
+    "timber skids",
+    "scattered bolts",
+    "six-wheel truck",
+    "abandoned truck",
+    "broken windows"
+   ]
+  },
+  {
+   "src": "cap.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    140,
+    1380
+   ],
+   "objects": [
+    "the welded borehole cap",
+    "hex bolts",
+    "concrete pad"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1300
+   ],
+   "objects": [
+    "dead birch",
+    "dead birch",
+    "snow bank",
+    "dead birch",
+    "frozen grass"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 70,
+   "color": "#FFFFFF",
+   "drift": 300,
+   "life": 5
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1200,
+   "height": 300,
+   "color": "#A8A4B4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

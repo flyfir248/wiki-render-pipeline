@@ -1,0 +1,137 @@
+{
+ "name": "s03 Down the shaft",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.351,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.351,
+    540,
+    2600,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "xsec.png",
+   "layer": "BG",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "rock strata",
+    "granite",
+    "gneiss",
+    "deep hot rock",
+    "drilling tower"
+   ]
+  },
+  {
+   "src": "marks.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "quartz veins",
+    "fault lines",
+    "crystal pockets",
+    "water seams",
+    "pressure cracks",
+    "ore streaks",
+    "fossil flecks",
+    "core samples"
+   ]
+  },
+  {
+   "src": "person.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    460,
+    260
+   ],
+   "objects": [
+    "engineer for scale"
+   ]
+  },
+  {
+   "src": "probe.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    390,
+    660
+   ],
+   "objects": [
+    "drill string and bit"
+   ],
+   "path": [
+    [
+     0,
+     390,
+     960
+    ],
+    [
+     3.351,
+     390,
+     2600
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "cut-away rock edge, left",
+    "cut-away rock edge, right"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F2E2C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1700,
+   "height": 400,
+   "color": "#C9C0B0",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
