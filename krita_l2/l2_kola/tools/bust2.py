@@ -14,6 +14,8 @@ CAST = {
                    top='#B8A878', top2='#4A5A3A', top_kind='uniform', lips='#B8605A', blush='#E08A70', hat_kind='campaign', hat_col='#8A6E48'),
     'driller': dict(skin='#E4A280', hair='#4A3A2E', hair_hi='#6E5A48', iris='#4A5A6A', female=False, long_hair=False, age=45,
                     top='#3A4048', top2='#4E5A42', top_kind='padded', lips='#A85A48', blush='#E08A6A', moustache=True, stubble=True, hat_kind='ushanka'),
+    'keeper': dict(skin='#E8B494', hair='#7A5A3A', hair_hi='#A8845A', iris='#4A6A8A', female=False, long_hair=False, age=40,
+                   top='#C9302C', top2='#2E3440', top_kind='parka', lips='#A8604E', blush='#F08A74', stubble=True, beard=True, hat_kind='hood'),
     'grower': dict(skin='#C68A60', hair='#3A2A20', hair_hi='#6A5040', iris='#4A3020', female=False, long_hair=False, age=45,
                    top='#EFE6D4', top2='#2E2E3C', top_kind='waistcoat', lips='#9A5A48', blush='#D07A5A', moustache=True, hat='#E0C98E', stubble=True),
 }
@@ -40,6 +42,10 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
             t = k / 13; x0 = -0.5 + t * 0.45
             L.stroke(PL([(x0, -0.2), (x0 - 0.08, 0.35), (x0 - 0.02 + 0.05 * np.sin(k), 0.95)]), C['hair_hi'] if k % 3 == 0 else shade(C['hair'], 0.35), 0.008 * u, 0.003 * u, alpha=0.55)
 
+    if C.get('hat_kind') == 'hood':   # hood shell behind the head
+        HD = C['top']; hood = PL([(-0.62, 0.5), (-0.72, 0.0), (-0.62, -0.5), (-0.3, -0.8), (0.1, -0.86), (0.48, -0.7), (0.66, -0.3), (0.66, 0.2), (0.56, 0.6)])
+        L.poly(hood, shade(HD, 0.15), grad=0.35, light=lt); L.poly(PL([(-0.5, 0.45), (-0.58, 0.0), (-0.48, -0.46), (-0.2, -0.7), (0.1, -0.74), (0.4, -0.6), (0.54, -0.26), (0.54, 0.2), (0.44, 0.52)]), shade(HD, 0.55), grad=0.2)   # dark hood interior
+        for k in range(5): L.stroke(PL([(-0.62 + k * 0.05, -0.4 + k * 0.02), (-0.68 + k * 0.03, 0.0), (-0.6 + k * 0.03, 0.4)]), shade(HD, 0.35), 0.01 * u, alpha=0.45)   # hood folds
     # ---------------- neck ----------------
     neck = PL([(-0.24, 0.3), (0.2, 0.34), (0.24, 0.58), (0.4, 0.68), (-0.42, 0.68), (-0.27, 0.58)])
     L.poly(neck, SK, grad=0.3, light=lt, smooth=False)
@@ -73,6 +79,18 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         L.poly(ell_pts(*P(-0.82, 0.95), 0.08 * u, 0.1 * u, 0, 14), '#3A5A3A', grad=0.3); L.poly(ell_pts(*P(-0.82, 0.95), 0.05 * u, 0.065 * u, 0, 12), '#E8C870')   # shoulder patch
         L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
         for k in range(4): L.stroke(PL([(0.5 + k * 0.08, 1.15), (0.55 + k * 0.09, 1.55)]), shade(J, 0.3), w * 0.8, alpha=0.5)   # fabric folds
+    elif C['top_kind'] == 'parka':
+        J = C['top']; L.poly(sh, J, grad=0.4, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.35), alpha=0.55)   # far side
+        for k in range(5): L.stroke(PL([(-0.92, 0.9 + k * 0.15), (-0.2, 0.95 + k * 0.15), (0.4, 0.94 + k * 0.15), (1.0, 0.9 + k * 0.15)]), shade(J, 0.4), 0.012 * u, 0.006 * u, alpha=0.55)   # baffle seams
+        for k in range(5): L.stroke(PL([(-0.85, 0.97 + k * 0.15), (0.98, 0.97 + k * 0.15)]), light(J, 0.25), 0.04 * u, alpha=0.2)   # puffed baffles catch light
+        L.stroke(PL([(0.06, 0.64), (0.1, 1.0), (0.08, 1.55)]), '#2A2A2E', 0.03 * u); L.stroke(PL([(0.06, 0.64), (0.1, 1.0), (0.08, 1.55)]), '#C8C8C8', 0.008 * u, alpha=0.8)   # zip with metal teeth
+        L.poly(PL([(0.02, 0.64), (0.08, 0.64), (0.1, 0.74), (0.04, 0.76)]), '#C8C8CC', grad=0.4, light=lt)   # zip pull
+        L.stroke(PL([(-0.92, 1.32), (-0.3, 1.36)]), '#E8E8D8', 0.04 * u, alpha=0.9); L.stroke(PL([(0.3, 1.36), (1.02, 1.32)]), '#F4F4E4', 0.04 * u, alpha=0.95)   # reflective band
+        L.poly(PL([(0.42, 0.9), (0.72, 0.9), (0.72, 1.06), (0.42, 1.06)]), '#2E3A5A', smooth=False); L.poly(PL([(0.45, 0.93), (0.55, 0.93), (0.55, 1.03), (0.45, 1.03)]), '#BA0C2F', smooth=False); L.stroke(PL([(0.48, 0.93), (0.48, 1.03)]), '#FFFFFF', 0.022 * u); L.stroke(PL([(0.45, 0.98), (0.55, 0.98)]), '#FFFFFF', 0.022 * u); L.stroke(PL([(0.48, 0.93), (0.48, 1.03)]), '#00205B', 0.01 * u); L.stroke(PL([(0.45, 0.98), (0.55, 0.98)]), '#00205B', 0.01 * u)   # Norwegian flag patch
+        for k in range(3): L.stroke(PL([(0.58, 0.95 + k * 0.035), (0.69, 0.95 + k * 0.035)]), '#DDE2EE', 0.006 * u, alpha=0.8)   # embroidered name
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.55), 0.016 * u, 0.006 * u, alpha=0.75)   # rim light
+        L.poly(PL([(-0.3, 0.6), (0.3, 0.6), (0.34, 0.72), (0.0, 0.8), (-0.34, 0.72)]), C['top2'], grad=0.3, light=lt)   # fleece collar
     elif C['top_kind'] == 'padded':
         J = C['top2']; L.poly(sh, J, grad=0.35, light=lt)
         L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.55)
@@ -186,6 +204,11 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
     if not fem: L.stroke(PL([(0.2, 0.12), (0.12, 0.26), (0.13, 0.32)]), SKS, w * 1.0, alpha=0.6)   # nasolabial
     if C.get('stubble'):
         for k in range(160): sx, sy = rng.uniform(-0.02, 0.36), rng.uniform(0.2, jaw_y - 0.03); L.ellipse(*P(sx, sy), 0.0035 * u, 0.0035 * u, C['hair'], alpha=0.45)
+    if C.get('beard'):   # short trimmed beard along the jaw, mouth kept clear
+        for k in range(220):
+            sx = rng.uniform(-0.1, 0.4); sy = rng.uniform(my + 0.05, jaw_y + 0.02) if sx < 0.3 else rng.uniform(0.05, jaw_y)
+            L.stroke([P(sx, sy), P(sx + rng.uniform(-0.01, 0.01), sy + 0.025)], rng.choice([C['hair'], C['hair_hi'], shade(C['hair'], 0.3)]), 0.008 * u, 0.003 * u, alpha=0.7)
+        L.poly(PL([(mx - 0.12, my - 0.03), (mx - 0.04, my - 0.07), (mx + 0.06, my - 0.07), (mx + 0.13, my - 0.03), (mx + 0.05, my - 0.04), (mx - 0.05, my - 0.035)]), C['hair'], alpha=0.85)   # moustache line
     if C.get('moustache'):
         L.poly(PL([(mx - 0.13, my - 0.04), (mx - 0.06, my - 0.09), (mx + 0.04, my - 0.095), (mx + 0.12, my - 0.06), (mx + 0.14, my - 0.02), (mx + 0.06, my - 0.045), (mx - 0.04, my - 0.04), (mx - 0.12, my - 0.0)]), C['hair'], grad=0.2, light=lt)
         for k in range(10): L.stroke(PL([(mx - 0.1 + k * 0.024, my - 0.085), (mx - 0.11 + k * 0.026, my - 0.035)]), C['hair_hi'], w * 0.5, alpha=0.5)
@@ -219,6 +242,19 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         L.poly(PL([(-0.52, -0.36), (-0.34, -0.36), (-0.33, -0.16), (-0.44, -0.1), (-0.53, -0.18)]), F2, grad=0.25, light=lt); L.stroke(PL([(-0.44, -0.12), (-0.4, -0.3)]), '#3A2A20', w * 0.8)   # ear flap tied up, with its tie
         L.ellipse(*P(0.18, -0.36), 0.04 * u, 0.04 * u, '#C9302C'); L.ellipse(*P(0.19, -0.37), 0.012 * u, 0.012 * u, '#F2A090')   # red star badge
         L.stroke(PL([(-0.5, -0.36), (0.56, -0.34)]), LINE_INK, w * 1.4, alpha=0.5)
+    if C.get('hat_kind') == 'hood':
+        HD = C['top']
+        L.poly(PL([(-0.46, -0.24), (-0.4, -0.52), (-0.1, -0.66), (0.24, -0.62), (0.46, -0.44), (0.5, -0.26), (0.3, -0.4), (0.0, -0.46), (-0.3, -0.38)]), HD, grad=0.35, light=lt)   # hood front over the hair
+        A = np.linspace(np.pi * 0.66, np.pi * 2.34, 60); R = lambda a, r: P(0.03 + np.cos(a) * r * 0.88, -0.08 + np.sin(a) * r * 0.97)
+        outer = [R(a, 0.74 + 0.03 * np.sin(a * 9) + 0.02 * np.sin(a * 23)) for a in A]; inner = [R(a, 0.6) for a in A[::-1]]
+        L.poly(outer + inner, '#B8A484', grad=0.3, light=lt)   # ruff base mass
+        for k in range(80):   # soft clumps, lit toward the sun
+            a = rng.uniform(np.pi * 0.68, np.pi * 2.32); r = rng.uniform(0.62, 0.72); x, y = R(a, r); lit = np.cos(a) * 0.6 - np.sin(a) * 0.8
+            L.poly(ell_pts(x, y, rng.uniform(0.04, 0.07) * u, rng.uniform(0.03, 0.05) * u, a, 10), '#F2E8D4' if lit > 0.3 else ('#D8C8AA' if lit > -0.3 else '#9A8668'), alpha=0.75)
+        for k in range(220):   # fine tufts along the outer edge, curling with the ring
+            a = rng.uniform(np.pi * 0.68, np.pi * 2.32); r = rng.uniform(0.68, 0.76); x0, y0 = R(a, r); x1, y1 = R(a + rng.uniform(-0.08, 0.08), r + rng.uniform(0.03, 0.06))
+            L.stroke([(x0, y0), (x1, y1)], rng.choice(['#F4ECDA', '#E2D4B8', '#C2AE8C', '#8A7658']), 0.012 * u, 0.003 * u, alpha=0.6)
+        L.stroke(inner, '#6A5A44', 0.012 * u, alpha=0.45)   # shadow where the ruff meets the face
     if C.get('hat_kind') == 'campaign':
         H = C.get('hat_col', '#8A6E48')
         brim = ell_pts(*P(0.02, -0.36), 0.78 * u, 0.12 * u, -0.05 * f, 30)

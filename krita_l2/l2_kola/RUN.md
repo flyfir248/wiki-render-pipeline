@@ -1,5 +1,6 @@
 # Kola Superdeep Borehole Short (18 Dec), Level-2 hybrid package: laptop steps
 Folder: D:\BlenderWorkspace\01_PROJECTS\KritaShorts\l2_kola   (tools\ = code, proj\ = spec, narration, shots)
+Skin colours for the painter: set K2D_SKIN_FILE=proj\skin_colors.json and K2D_L2=1 (Level-2 painter settings) before painting.
 Standard: Level-2 illustration (krita-illustration-standard). Environment plates are already painted (proj\shots\*\*.png).
 Krita paints ONLY the character layers that have *.ops.json (3551 ops in total, already split at 380 ops per part).
 Python: the kokoro venv python (numpy, opencv, pillow).
