@@ -1,0 +1,33 @@
+{
+ "project": "proj-winchester-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": ["THE HOUSE THAT", "WAS NEVER FINISHED"],
+ "dramatized": ["s02", "s07", "s10"],
+ "lines": [
+  {"say": "In 1886, Sarah Winchester, heir to a rifle fortune, bought an eight-room farmhouse in California.", "gap": 0.3},
+  {"say": "Then she kept building.", "gap": 0.4},
+  {"say": "By the time she died in 1922, it had about a hundred and sixty rooms, ten thousand windows, and forty-seven fireplaces.", "show": "By the time she died in 1922, it had about 160 rooms, 10,000 windows, and 47 fireplaces.", "gap": 0.4},
+  {"say": "There are doors that open onto thin air, and stairs that climb straight into the ceiling.", "gap": 0.4},
+  {"say": "Legend says she built it to confuse ghosts.", "gap": 0.4},
+  {"say": "Historians say much of the strangeness came from the 1906 earthquake, which toppled a seven-storey tower, and from rooms added onto rooms.", "show": "Historians say much of the strangeness came from the 1906 earthquake, which toppled a 7-storey tower, and from rooms added onto rooms.", "gap": 0.4},
+  {"say": "Even the tiny-stepped staircases had a reason. Sarah was very short, and her health was failing."}
+ ],
+ "emphasis": [
+  {"shot": "s04", "text": "160 ROOMS"},
+  {"shot": "s08", "text": "1906", "color": "blue"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.8, "size": "medium"},
+  {"id": "s03", "line": 1, "size": "wide"},
+  {"id": "s04", "line": 2, "size": "wide"},
+  {"id": "s05", "line": 3, "share": 1.0, "size": "wide"},
+  {"id": "s06", "line": 3, "share": 1.0, "size": "wide"},
+  {"id": "s07", "line": 4, "size": "medium"},
+  {"id": "s08", "line": 5, "share": 1.0, "size": "wide"},
+  {"id": "s09", "line": 5, "share": 0.8, "size": "wide"},
+  {"id": "s10", "line": 6, "share": 1.0, "size": "medium"},
+  {"id": "s11", "line": 6, "share": 0.4, "size": "wide"}
+ ]
+}

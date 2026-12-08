@@ -1,0 +1,135 @@
+{
+ "name": "s07 The ghost legend",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.789,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.789,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "damask wallpaper",
+    "stained-glass window",
+    "wood panelling",
+    "gas chandelier",
+    "portrait on the wall"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "the character"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1156000000000001,
+     1
+    ],
+    [
+     1.2829400000000002,
+     0
+    ],
+    [
+     1.81285,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "candle",
+    "brass holder",
+    "house plans at night",
+    "small box",
+    "desk",
+    "shadows"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 500,
+   "color": "#4A4A6A",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,112 @@
+{
+ "name": "s05 A door to nowhere",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.622,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.622,
+    540,
+    960,
+    1.084
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "California sky",
+    "sun",
+    "clouds",
+    "Santa Cruz hills",
+    "Santa Clara valley"
+   ]
+  },
+  {
+   "src": "wall.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    -10,
+    380
+   ],
+   "objects": [
+    "a door opening onto thin air"
+   ]
+  },
+  {
+   "src": "orchard.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "apricot orchard",
+    "picket fence",
+    "gravel drive",
+    "carriage",
+    "horse",
+    "water tower",
+    "palms",
+    "flower beds"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "hedge, left",
+    "roses, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
