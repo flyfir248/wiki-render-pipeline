@@ -1,0 +1,231 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.403,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1040,
+    1.1
+   ],
+   [
+    1.403,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "autumn sky",
+    "cumulus clouds",
+    "afternoon sun",
+    "Fishlake plateau",
+    "spruce ridge",
+    "distant golden aspens",
+    "autumn meadow",
+    "fallen leaves",
+    "grass tufts",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen"
+   ]
+  },
+  {
+   "src": "../s01/grove.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "fallen leaves",
+    "young suckers",
+    "grass tufts",
+    "boulders",
+    "trail",
+    "aspen trunks"
+   ]
+  },
+  {
+   "src": "../s01/walker.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    380,
+    1190
+   ],
+   "objects": [
+    "forest ranger"
+   ],
+   "path": [
+    [
+     0,
+     380,
+     1190
+    ],
+    [
+     1.767,
+     470,
+     1200
+    ]
+   ],
+   "bob": [
+    4,
+    2.2
+   ]
+  },
+  {
+   "src": "../s01/walker_b.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    380,
+    1190
+   ],
+   "objects": [],
+   "path": [
+    [
+     0,
+     380,
+     1190
+    ],
+    [
+     1.767,
+     470,
+     1200
+    ]
+   ],
+   "bob": [
+    4,
+    2.2
+   ]
+  },
+  {
+   "src": "../s01/walker_c.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    380,
+    1190
+   ],
+   "objects": [],
+   "path": [
+    [
+     0,
+     380,
+     1190
+    ],
+    [
+     1.767,
+     470,
+     1200
+    ]
+   ],
+   "bob": [
+    4,
+    2.2
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -330
+   ],
+   "objects": [
+    "quaking aspen",
+    "quaking aspen",
+    "near aspen trunk, left",
+    "near aspen trunk, right",
+    "leaf litter"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 45,
+   "color": "#F6D86A",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "shafts",
+   "x": 850,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,124 @@
+{
+ "name": "s07 Heavier than a whale",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.939,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.939,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "autumn sky",
+    "cumulus clouds",
+    "afternoon sun",
+    "Fishlake plateau",
+    "spruce ridge",
+    "distant golden aspens",
+    "autumn meadow",
+    "fallen leaves",
+    "grass tufts"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "scale.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    450
+   ],
+   "objects": [
+    "giant balance",
+    "beam",
+    "left pan",
+    "right pan",
+    "chains",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "aspen grove on the pan",
+    "meadow flowers",
+    "fence posts"
+   ]
+  },
+  {
+   "src": "whale.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    670,
+    795
+   ],
+   "objects": [
+    "blue whale"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "grass, left",
+    "grass, right"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 45,
+   "color": "#F6D86A",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "shafts",
+   "x": 850,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
