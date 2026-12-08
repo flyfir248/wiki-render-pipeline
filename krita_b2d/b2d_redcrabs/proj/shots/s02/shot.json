@@ -1,0 +1,107 @@
+{
+ "name": "s02 Christmas Island",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.001,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.001,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "sun",
+    "clouds",
+    "distant headland",
+    "Indian Ocean"
+   ]
+  },
+  {
+   "src": "island.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "Christmas Island, cliffs and forest"
+   ]
+  },
+  {
+   "src": "sea.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "surf on the cliffs",
+    "frigatebirds",
+    "boobies",
+    "swell lines",
+    "jetty",
+    "phosphate loader",
+    "boat",
+    "foam"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "limestone, left",
+    "limestone, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#E8F2F4",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

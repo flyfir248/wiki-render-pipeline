@@ -1,0 +1,1 @@
+{"W": 1300, "H": 500, "name": "fg", "objects": ["foreground shape, out of focus"], "ops": [{"op": "ellipse", "c": [1150, 260], "r": [230, 160], "col": "#2E4A3A", "alpha": 0.9, "grad": 0.1, "light": [0, -1], "clip": null, "id": 1}]}

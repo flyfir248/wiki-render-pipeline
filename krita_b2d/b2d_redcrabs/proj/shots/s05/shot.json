@@ -1,0 +1,114 @@
+{
+ "name": "s05 By the moon",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.255,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.255,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "last-quarter moon",
+    "stars",
+    "distant headland",
+    "Indian Ocean"
+   ]
+  },
+  {
+   "src": "cliff.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "cliff top",
+    "crabs on the move",
+    "pandanus",
+    "rocks",
+    "spray",
+    "moonlit path",
+    "grass",
+    "burrows"
+   ]
+  },
+  {
+   "src": "crab.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    220,
+    1250
+   ],
+   "objects": [
+    "a red crab, close"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "limestone, left",
+    "limestone, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#3A4A7A",
+   "opacity": 0.3
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F0FF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

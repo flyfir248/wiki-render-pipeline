@@ -1,0 +1,131 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.24,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.24,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "rainforest shade",
+    "light through canopy",
+    "tall tree trunks",
+    "broad leaves",
+    "forest floor"
+   ]
+  },
+  {
+   "src": "../s01/floor.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "fallen leaves",
+    "burrows",
+    "roots",
+    "red crabs everywhere",
+    "seed pods",
+    "ferns",
+    "stones",
+    "moss"
+   ]
+  },
+  {
+   "src": "../s01/crab.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    190,
+    1150
+   ],
+   "objects": [
+    "a red crab, close"
+   ],
+   "path": [
+    [
+     0,
+     150,
+     1150
+    ],
+    [
+     3.334,
+     260,
+     1160
+    ]
+   ],
+   "bob": [
+    4,
+    3.0
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "leaves, left",
+    "fern, right"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F2F8DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 800,
+   "angle": -12,
+   "count": 4,
+   "color": "#F2F8DC",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
