@@ -64,9 +64,11 @@ def fg_trunks(name='fg', xs=(150, 1170)):
     g.tag('near aspen trunk, left'); g.tag('near aspen trunk, right'); g.tag('leaf litter'); return g
 
 def ranger_walker(L, x, base, h):
-    figure2.VEST, figure2.SASH, figure2.HAT, figure2.SHIRT, figure2.CORD = '#4A5A3A', '#5A4028', '#8A6E48', '#B8A878', '#5A5A40'
+    keep = (figure2.VEST, figure2.SASH, figure2.HAT, figure2.SHIRT, figure2.CORD, figure2.BASKET, figure2.HOLD, figure2.HATWEAVE, figure2.OUTDOOR)
+    figure2.VEST, figure2.SASH, figure2.HAT, figure2.SHIRT, figure2.CORD = '#3E5A6A', '#2E3A2A', '#6A5A3E', '#C8B890', '#5A5A40'
+    figure2.BASKET, figure2.HOLD, figure2.HATWEAVE, figure2.OUTDOOR = 'pack', 'pole', False, True   # hiker: daypack, trekking pole, felt hat
     grower2(L, x, base, h, np.random.default_rng(9), line=True)
-    figure2.VEST, figure2.SASH, figure2.HAT, figure2.SHIRT, figure2.CORD = '#2E2E3C', '#B02A26', '#E0C98E', '#EFE6D4', '#6A5038'
+    (figure2.VEST, figure2.SASH, figure2.HAT, figure2.SHIRT, figure2.CORD, figure2.BASKET, figure2.HOLD, figure2.HATWEAVE, figure2.OUTDOOR) = keep
 
 def ranger_frames(s, exprs, look, pos, hand_up=False, flip=False):
     fr = []
@@ -81,7 +83,7 @@ if want('s01'):
     s = Shot('s01', D['s01'], 'wide', [[0, 540, 1000, 1.0], [D['s01'], 540, 1040, 1.1]], 'A golden forest')
     s.layer('bg', valley_bg(), 'BG', 0.3, BGP)
     s.layer('grove', grove_mid('grove'), 'MID', 0.65, (-110, 700))
-    h = new_layer(300, 400, 'walker', krita=True); ranger_walker(h, 150, 380, 300); h.tag('forest ranger')
+    h = new_layer(300, 400, 'walker', krita=True); ranger_walker(h, 150, 380, 300); h.tag('hiker in the grove')
     s.layer('walker', h, 'HERO', 0.8, (380, 1190), path=[[0, 380, 1190], [D['s01'], 470, 1200]], bob=[4, 2.2])
     s.layer('fg', fg_trunks(), 'FG', 1.3, (-120, -330), blur=4)
     s.atmo = ATMO_GOLD; s.save()

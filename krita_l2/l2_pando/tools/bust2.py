@@ -16,6 +16,14 @@ CAST = {
                     top='#3A4048', top2='#4E5A42', top_kind='padded', lips='#A85A48', blush='#E08A6A', moustache=True, stubble=True, hat_kind='ushanka'),
     'keeper': dict(skin='#E8B494', hair='#7A5A3A', hair_hi='#A8845A', iris='#4A6A8A', female=False, long_hair=False, age=40,
                    top='#C9302C', top2='#2E3440', top_kind='parka', lips='#A8604E', blush='#F08A74', stubble=True, beard=True, hat_kind='hood'),
+    'builder': dict(skin='#D8A07A', hair='#4A3424', hair_hi='#7A5A40', iris='#5A6A4A', female=False, long_hair=False, age=35,
+                    top='#8A6A48', top2='#5A4632', top_kind='hide', lips='#A8604E', blush='#E08A6A', beard=True, braid=True),
+    'guide': dict(skin='#F0C4A4', hair='#B8784A', hair_hi='#D89A68', iris='#4A7A5A', female=True, long_hair=True, age=30,
+                  top='#2E5A3A', top2='#C8B060', top_kind='fleece', lips='#C46A60', blush='#F0907A', hat_kind='beanie', hat_col='#C9502C'),
+    'researcher': dict(skin='#B87A52', hair='#2A1A12', hair_hi='#5A3A26', iris='#4A2E1E', female=True, long_hair=False, bun=True, age=32,
+                       top='#7AAAC4', top2='#3A5A6A', top_kind='uniform', lips='#A85048', blush='#D8806A', hat_kind='campaign', hat_col='#D8C8A0'),
+    'ciranger': dict(skin='#A86E48', hair='#1A1410', hair_hi='#3A2E26', iris='#2A1A10', female=False, long_hair=False, age=38,
+                     top='#6A7A4A', top2='#3A4A2A', top_kind='uniform', lips='#9A5A48', blush='#C87A5A', stubble=True, hat_kind='campaign', hat_col='#4E5A3A'),
     'grower': dict(skin='#C68A60', hair='#3A2A20', hair_hi='#6A5040', iris='#4A3020', female=False, long_hair=False, age=45,
                    top='#EFE6D4', top2='#2E2E3C', top_kind='waistcoat', lips='#9A5A48', blush='#D07A5A', moustache=True, hat='#E0C98E', stubble=True),
 }
@@ -91,6 +99,29 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         for k in range(3): L.stroke(PL([(0.58, 0.95 + k * 0.035), (0.69, 0.95 + k * 0.035)]), '#DDE2EE', 0.006 * u, alpha=0.8)   # embroidered name
         L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.55), 0.016 * u, 0.006 * u, alpha=0.75)   # rim light
         L.poly(PL([(-0.3, 0.6), (0.3, 0.6), (0.34, 0.72), (0.0, 0.8), (-0.34, 0.72)]), C['top2'], grad=0.3, light=lt)   # fleece collar
+    elif C['top_kind'] == 'hide':   # Neolithic: wool tunic under a fur-edged hide cloak, bone pin, stone-bead necklace
+        T = C['top2']; L.poly(sh, T, grad=0.35, light=lt)
+        for k in range(120): wx, wy = rng.uniform(-0.3, 0.3), rng.uniform(0.8, 1.5); L.stroke([P(wx, wy), P(wx + 0.03, wy + 0.01)], rng.choice([light(T, 0.2), shade(T, 0.25)]), 0.008 * u, alpha=0.45)   # coarse weave
+        H = C['top']; cl = PL([(-0.98, 1.55), (-0.95, 0.95), (-0.75, 0.74), (-0.3, 0.66), (-0.05, 0.9), (-0.25, 1.55)]); L.poly(cl, H, grad=0.4, light=lt)
+        cr = PL([(1.05, 1.55), (1.0, 0.95), (0.8, 0.74), (0.35, 0.66), (0.2, 0.92), (0.35, 1.55)]); L.poly(cr, light(H, 0.1), grad=0.4, light=lt)
+        for edge in (((-0.95, 0.95), (-0.75, 0.74), (-0.3, 0.66), (-0.05, 0.9)), ((1.0, 0.95), (0.8, 0.74), (0.35, 0.66), (0.2, 0.92))):   # fur trim along the cloak edge
+            L.stroke(PL(list(edge)), '#9A8468', 0.08 * u, alpha=0.9)   # fur band
+            for k in range(70):
+                t = k / 69 * (len(edge) - 1); i = min(int(t), len(edge) - 2); f = t - i; ex = edge[i][0] + (edge[i + 1][0] - edge[i][0]) * f; ey = edge[i][1] + (edge[i + 1][1] - edge[i][1]) * f
+                L.stroke([P(ex + rng.uniform(-0.02, 0.02), ey + 0.03), P(ex + rng.uniform(-0.04, 0.04), ey - 0.035)], rng.choice(['#C8B494', '#8A7458', '#E2D4B8', '#B09A7A']), 0.035 * u, 0.012 * u, alpha=0.8)
+        for k in range(5): L.stroke(PL([(0.5 + k * 0.1, 0.95), (0.55 + k * 0.1, 1.5)]), shade(H, 0.35), 0.012 * u, alpha=0.5)   # hide folds
+        L.stroke(PL([(0.1, 0.86), (0.36, 0.8)]), '#EDE4D0', 0.025 * u, 0.01 * u); L.ellipse(*P(0.1, 0.86), 0.02 * u, 0.02 * u, '#EDE4D0')   # bone pin
+        for k in range(9): a = 0.2 + k * 0.33; L.ellipse(*P(-0.28 + k * 0.07, 0.72 + 0.1 * np.sin(k * 0.39)), 0.022 * u, 0.02 * u, ['#5A5048', '#8A3A2A', '#D8D0C0'][k % 3], grad=0.3, light=lt)   # bead necklace
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(H, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
+    elif C['top_kind'] == 'fleece':   # modern guide: zipped fleece with yoke and logo, lanyard
+        J = C['top']; L.poly(sh, J, grad=0.35, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.5)
+        L.poly(PL([(-0.9, 0.95), (-0.5, 0.72), (0.6, 0.7), (0.98, 0.95), (1.0, 1.05), (-0.92, 1.05)]), shade(J, 0.15), alpha=0.7); L.stroke(PL([(-0.92, 1.05), (1.0, 1.05)]), light(J, 0.3), 0.01 * u, alpha=0.6)   # yoke
+        for k in range(200): L.ellipse(*P(rng.uniform(-0.9, 1.0), rng.uniform(0.75, 1.55)), 0.005 * u, 0.005 * u, light(J, 0.25), alpha=0.3)   # pile texture
+        L.poly(PL([(-0.2, 0.62), (0.22, 0.62), (0.28, 0.78), (0.0, 0.84), (-0.26, 0.78)]), shade(J, 0.1), grad=0.3, light=lt); L.stroke(PL([(0.0, 0.66), (0.02, 1.55)]), '#2A2A2A', 0.02 * u)   # zip collar
+        L.ellipse(*P(0.55, 0.95), 0.06 * u, 0.06 * u, C['top2'], grad=0.3, light=lt); L.stroke(PL([(0.51, 0.95), (0.59, 0.95)]), J, 0.01 * u)   # logo
+        L.stroke(PL([(-0.2, 0.7), (-0.15, 1.2), (0.0, 1.35)]), '#3A6AB0', 0.02 * u); L.rect(*P(-0.06, 1.3), *P(0.12, 1.5), '#F2F2EA', rough=0)   # lanyard + badge
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
     elif C['top_kind'] == 'padded':
         J = C['top2']; L.poly(sh, J, grad=0.35, light=lt)
         L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.55)
@@ -255,6 +286,21 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
             a = rng.uniform(np.pi * 0.68, np.pi * 2.32); r = rng.uniform(0.68, 0.76); x0, y0 = R(a, r); x1, y1 = R(a + rng.uniform(-0.08, 0.08), r + rng.uniform(0.03, 0.06))
             L.stroke([(x0, y0), (x1, y1)], rng.choice(['#F4ECDA', '#E2D4B8', '#C2AE8C', '#8A7658']), 0.012 * u, 0.003 * u, alpha=0.6)
         L.stroke(inner, '#6A5A44', 0.012 * u, alpha=0.45)   # shadow where the ruff meets the face
+    if C.get('braid'):   # long hair tied back, braid over the shoulder
+        L.poly(PL([(-0.46, -0.1), (-0.42, -0.5), (-0.1, -0.62), (0.28, -0.54), (0.4, -0.36), (0.1, -0.42), (-0.15, -0.36), (-0.28, -0.1)]), C['hair'], grad=0.3, light=lt)   # full hair swept back
+        for k in range(14): L.stroke(PL([(0.3 - k * 0.05, -0.5 + k * 0.01), (-0.3 - k * 0.012, -0.3 + k * 0.02)]), C['hair_hi'], 0.008 * u, alpha=0.5)
+        bp = [(-0.44, -0.05 + k * 0.09) for k in range(8)]
+        L.stroke(PL(bp), shade(C['hair'], 0.2), 0.09 * u, 0.05 * u)   # braid body
+        for k in range(len(bp) - 1): x0, y0 = bp[k]; L.stroke(PL([(x0 - 0.04, y0), (x0 + 0.03, y0 + 0.07)]), C['hair_hi'], 0.025 * u, alpha=0.7); L.stroke(PL([(x0 + 0.04, y0 + 0.03), (x0 - 0.03, y0 + 0.09)]), shade(C['hair'], 0.4), 0.02 * u, alpha=0.6)   # plaits
+        L.stroke(PL([(-0.46, 0.62), (-0.42, 0.64)]), '#8A3A2A', 0.04 * u)   # leather tie
+    if C.get('hat_kind') == 'beanie':
+        Hc = C.get('hat_col', '#C9502C'); cap = PL([(-0.46, -0.24), (-0.44, -0.58), (-0.15, -0.8), (0.2, -0.78), (0.44, -0.56), (0.48, -0.26)])
+        L.poly(cap, Hc, grad=0.35, light=lt)
+        for k in range(14): L.stroke(PL([(-0.42 + k * 0.065, -0.3), (-0.4 + k * 0.06, -0.72 + abs(k - 7) * 0.012)]), shade(Hc, 0.3), 0.012 * u, alpha=0.5)   # rib knit
+        L.poly(PL([(-0.5, -0.36), (0.5, -0.36), (0.52, -0.22), (-0.5, -0.2)]), shade(Hc, 0.1), grad=0.3, light=lt); [L.stroke(PL([(-0.48 + k * 0.05, -0.35), (-0.48 + k * 0.05, -0.22)]), shade(Hc, 0.35), 0.01 * u, alpha=0.6) for k in range(20)]   # turned-up cuff
+        pc = P(0.02, -0.86); L.poly(ell_pts(pc[0], pc[1], 0.13 * u, 0.12 * u, 0, 16), light(Hc, 0.15), grad=0.35, light=lt)   # pompom
+        for k in range(40): a = rng.uniform(0, 6.28); r = 0.12 * u; L.stroke([(pc[0] + np.cos(a) * r * 0.6, pc[1] + np.sin(a) * r * 0.6), (pc[0] + np.cos(a) * r * 1.1, pc[1] + np.sin(a) * r * 1.1)], rng.choice([light(Hc, 0.35), shade(Hc, 0.2)]), 0.012 * u, 0.004 * u, alpha=0.7)
+        if line: outline(L, cap, w * 1.2, closed=False, alpha=0.6)
     if C.get('hat_kind') == 'campaign':
         H = C.get('hat_col', '#8A6E48')
         brim = ell_pts(*P(0.02, -0.36), 0.78 * u, 0.12 * u, -0.05 * f, 30)

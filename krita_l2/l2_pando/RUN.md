@@ -2,7 +2,7 @@
 Folder: D:\BlenderWorkspace\01_PROJECTS\KritaShorts\l2_pando   (tools\ = code, proj\ = spec, narration, shots)
 Skin colours for the painter: set K2D_SKIN_FILE=proj\skin_colors.json and K2D_L2=1 (Level-2 painter settings) before painting.
 Standard: Level-2 illustration (krita-illustration-standard). Environment plates are already painted (proj\shots\*\*.png).
-Krita paints ONLY the character layers that have *.ops.json (2248 ops in total, already split at 380 ops per part).
+Krita paints ONLY the character layers that have *.ops.json (1538 ops in total, already split at 380 ops per part).
 Python: the kokoro venv python (numpy, opencv, pillow).
 1. Do NOT regenerate shots (no tools\p2f.py run): the plates are final cloud paintings.
 2. Paint the characters (one job, take render.lock; heat gate):

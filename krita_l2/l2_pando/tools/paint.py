@@ -136,6 +136,8 @@ class Layer:
     def glow(self, cx, cy, r, col, strength=0.5):
         gy, gx = np.mgrid[0:self.H, 0:self.W].astype(np.float32)
         g = np.exp(-(((gx - cx) ** 2 + (gy - cy) ** 2) / (2 * r * r))) * strength
+        edge = np.minimum(np.minimum(gx, self.W - 1 - gx), np.minimum(gy, self.H - 1 - gy))
+        g = g * np.clip(edge / max(8.0, 0.6 * r), 0, 1) ** 2   # fade to zero at the layer border: no square glow boxes
         c = hexc(col)
         self.rgb = self.rgb * (1 - g[..., None]) + c * g[..., None]
         self.a = np.maximum(self.a, g)

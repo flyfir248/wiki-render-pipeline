@@ -118,60 +118,8 @@
     1190
    ],
    "objects": [
-    "forest ranger"
+    "hiker in the grove"
    ],
-   "path": [
-    [
-     0,
-     380,
-     1190
-    ],
-    [
-     1.767,
-     470,
-     1200
-    ]
-   ],
-   "bob": [
-    4,
-    2.2
-   ]
-  },
-  {
-   "src": "walker_b.png",
-   "layer": "HERO",
-   "depth": 0.8,
-   "pos": [
-    380,
-    1190
-   ],
-   "objects": [],
-   "path": [
-    [
-     0,
-     380,
-     1190
-    ],
-    [
-     1.767,
-     470,
-     1200
-    ]
-   ],
-   "bob": [
-    4,
-    2.2
-   ]
-  },
-  {
-   "src": "walker_c.png",
-   "layer": "HERO",
-   "depth": 0.8,
-   "pos": [
-    380,
-    1190
-   ],
-   "objects": [],
    "path": [
     [
      0,
