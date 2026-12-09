@@ -1,0 +1,122 @@
+{
+ "name": "s08 Babies march home",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.1,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.1,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "morning sky",
+    "horizon glow",
+    "cumulus",
+    "ocean",
+    "limestone terraces",
+    "pinnacle karst",
+    "surf at the cliff foot"
+   ]
+  },
+  {
+   "src": "beach.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "sand beach",
+    "baby crabs",
+    "red carpet of juveniles",
+    "surf line",
+    "limestone boulder",
+    "limestone boulder",
+    "footprints",
+    "driftwood",
+    "shells"
+   ]
+  },
+  {
+   "src": "babies.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    240,
+    1400
+   ],
+   "objects": [
+    "juvenile crabs, close"
+   ],
+   "path": [
+    [
+     0,
+     240,
+     1440
+    ],
+    [
+     3.1,
+     240,
+     1380
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "sand, close",
+    "babies, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#DCEEF8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

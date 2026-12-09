@@ -1,0 +1,140 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.24,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.24,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "rainforest canopy",
+    "hazy far trunks",
+    "buttress roots",
+    "moss",
+    "light shafts",
+    "lianas",
+    "leaf litter",
+    "distant crabs"
+   ]
+  },
+  {
+   "src": "floor.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "leaf litter",
+    "pandanus",
+    "pandanus",
+    "ferns",
+    "ferns",
+    "limestone boulder",
+    "fallen log",
+    "bracket fungi",
+    "crab burrows",
+    "crab burrows",
+    "marching crabs"
+   ]
+  },
+  {
+   "src": "crab.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    240,
+    1300
+   ],
+   "objects": [
+    "red crab"
+   ],
+   "path": [
+    [
+     0,
+     240,
+     1320
+    ],
+    [
+     1.24,
+     270,
+     1300
+    ]
+   ],
+   "bob": [
+    3,
+    3.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "leaf litter",
+    "ferns",
+    "ferns",
+    "ferns, close",
+    "leaf litter, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1700
+   ],
+   "color": "#F4F8D0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "x": 700,
+   "angle": -14,
+   "count": 4,
+   "color": "#F4F8D0",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,148 @@
+{
+ "name": "s05 Under the moon",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.255,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.078
+   ],
+   [
+    2.255,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starry sky",
+    "last-quarter moon",
+    "Indian Ocean",
+    "moon path",
+    "limestone terraces",
+    "pinnacle karst",
+    "surf at the cliff foot"
+   ]
+  },
+  {
+   "src": "terrace.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1050
+   ],
+   "objects": [
+    "limestone terraces",
+    "pinnacle karst",
+    "surf at the cliff foot",
+    "crabs on the terraces",
+    "wet rock sheen",
+    "rock pools",
+    "sea spray"
+   ]
+  },
+  {
+   "src": "pandanus.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    960
+   ],
+   "objects": [
+    "pandanus",
+    "pandanus",
+    "pandanus",
+    "pandanus",
+    "pandanus silhouettes",
+    "roosting boobies"
+   ]
+  },
+  {
+   "src": "crab.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    240,
+    1300
+   ],
+   "objects": [
+    "red crab"
+   ],
+   "path": [
+    [
+     0,
+     240,
+     1320
+    ],
+    [
+     2.255,
+     260,
+     1300
+    ]
+   ],
+   "bob": [
+    3,
+    3.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "rock, left",
+    "rock, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#C8D8F8",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 400,
+   "color": "#3A4A7A",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

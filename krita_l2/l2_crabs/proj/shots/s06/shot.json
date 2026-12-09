@@ -1,0 +1,119 @@
+{
+ "name": "s06 Crab bridge",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.246,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.246,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "rainforest canopy",
+    "hazy far trunks",
+    "buttress roots",
+    "moss",
+    "light shafts",
+    "lianas",
+    "wet asphalt road",
+    "centre line",
+    "puddles",
+    "crabs on the road"
+   ]
+  },
+  {
+   "src": "bridge.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "crab bridge",
+    "bridge mesh",
+    "crabs crossing the bridge",
+    "road closed signs",
+    "road closed signs",
+    "crab underpass grid",
+    "crab barrier fence",
+    "crab barrier fence",
+    "parked ranger ute"
+   ]
+  },
+  {
+   "src": "ranger.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    120,
+    1200
+   ],
+   "objects": [
+    "ranger"
+   ],
+   "bob": [
+    1,
+    0.6
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "crabs, close",
+    "road grit"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 90,
+   "color": "#C8D8E8",
+   "drift": -40,
+   "life": 1.2
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 500,
+   "color": "#C8D8C8",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
