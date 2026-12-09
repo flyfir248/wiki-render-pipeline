@@ -1,0 +1,120 @@
+{
+ "name": "s06 Down the passage",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.884,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.884,
+    420.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "stratus bands",
+    "solstice sun",
+    "rooks",
+    "Boyne valley drumlins",
+    "hedgerows",
+    "field patchwork",
+    "tree lines",
+    "River Boyne",
+    "river mist"
+   ]
+  },
+  {
+   "src": "section.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    560
+   ],
+   "objects": [
+    "cairn stones",
+    "turf skin",
+    "19 m passage",
+    "orthostats",
+    "cruciform chamber",
+    "corbelled roof",
+    "basin stone",
+    "roof box, cut-away"
+   ]
+  },
+  {
+   "src": "glow.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    660,
+    1100
+   ],
+   "objects": [
+    "lit chamber floor"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "frosted meadow",
+    "frost grass, close",
+    "cairn stones, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    600,
+    1080,
+    1700
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#E8D0D8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

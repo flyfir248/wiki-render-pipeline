@@ -1,0 +1,165 @@
+{
+ "name": "s08 The lottery",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.542,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.542,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "fading stars",
+    "dawn sky",
+    "stratus bands",
+    "rooks",
+    "Boyne valley drumlins",
+    "hedgerows",
+    "field patchwork",
+    "tree lines",
+    "River Boyne",
+    "river mist",
+    "frosted meadow"
+   ]
+  },
+  {
+   "src": "tomb.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    560
+   ],
+   "objects": [
+    "grass dome",
+    "white quartz revetment",
+    "granite cobbles",
+    "kerbstones",
+    "passage entrance",
+    "roof box",
+    "entrance stone spirals"
+   ]
+  },
+  {
+   "src": "visitors_mid.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "lottery board",
+    "drum of names",
+    "entry slips",
+    "path lamps"
+   ]
+  },
+  {
+   "src": "crowd.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": [
+    "visitors waiting"
+   ]
+  },
+  {
+   "src": "crowd_b.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": []
+  },
+  {
+   "src": "crowd_c.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": []
+  },
+  {
+   "src": "crowd_d.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1600
+   ],
+   "objects": [
+    "frosted meadow",
+    "rope barrier, close",
+    "frosted grass"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 300,
+   "color": "#C8C0D8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

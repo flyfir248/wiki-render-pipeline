@@ -1,0 +1,142 @@
+{
+ "name": "s02 The builder",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.226,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.226,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "stratus bands",
+    "rooks",
+    "Boyne valley drumlins",
+    "hedgerows",
+    "field patchwork",
+    "tree lines",
+    "River Boyne",
+    "river mist",
+    "frosted meadow",
+    "round huts",
+    "hearth smoke"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "work.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "log rollers",
+    "timber sledge",
+    "kerbstone",
+    "hauling ropes",
+    "antler pick",
+    "flint hammerstones"
+   ]
+  },
+  {
+   "src": "bd0.png",
+   "frames": [
+    "bd0.png",
+    "bd1.png",
+    "bd2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    560
+   ],
+   "objects": [
+    "the builder"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.8904000000000001,
+     1
+    ],
+    [
+     1.02396,
+     0
+    ],
+    [
+     1.46916,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    560,
+    1520
+   ],
+   "objects": [
+    "carved kerbstone, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 300,
+   "color": "#E8D0D8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

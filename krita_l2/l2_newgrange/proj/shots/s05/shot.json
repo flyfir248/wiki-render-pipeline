@@ -1,0 +1,142 @@
+{
+ "name": "s05 Sunrise",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.94,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    980,
+    1.08
+   ],
+   [
+    3.94,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "stratus bands",
+    "solstice sun",
+    "rooks",
+    "Boyne valley drumlins",
+    "hedgerows",
+    "field patchwork",
+    "tree lines",
+    "River Boyne",
+    "river mist",
+    "frosted meadow"
+   ]
+  },
+  {
+   "src": "tomb.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "grass dome",
+    "white quartz revetment",
+    "granite cobbles",
+    "kerbstones",
+    "passage entrance",
+    "roof box",
+    "entrance stone spirals"
+   ]
+  },
+  {
+   "src": "grounds.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": [
+    "Great Circle standing stones",
+    "gravel path",
+    "rope barrier",
+    "heritage sign",
+    "path lamps",
+    "hawthorn hedge",
+    "sheep",
+    "stone stile"
+   ]
+  },
+  {
+   "src": "beam.png",
+   "layer": "MID",
+   "depth": 0.62,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "sunbeam into the roof box",
+    "ground mist",
+    "frost patches",
+    "fence stiles",
+    "field wall",
+    "sheep",
+    "sheep",
+    "long shadows"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1480
+   ],
+   "objects": [
+    "frosted meadow",
+    "frosted grass, close",
+    "standing stone, near"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": -30,
+   "count": 4,
+   "color": "#FFD890",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 300,
+   "color": "#FFE0C8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

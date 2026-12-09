@@ -1,0 +1,118 @@
+{
+ "project": "proj-newgrange-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "BUILT FOR",
+  "ONE SUNRISE"
+ ],
+ "dramatized": [
+  "s02",
+  "s03"
+ ],
+ "lines": [
+  {
+   "say": "In Ireland, there's a tomb that's older than the pyramids.",
+   "gap": 0.3
+  },
+  {
+   "say": "Newgrange was built around five thousand two hundred years ago.",
+   "show": "Newgrange was built around 5,200 years ago.",
+   "gap": 0.4
+  },
+  {
+   "say": "Above its entrance is a small stone window, called the roof box.",
+   "gap": 0.3
+  },
+  {
+   "say": "Around the winter solstice, the rising sun shines straight through it,",
+   "gap": 0.1
+  },
+  {
+   "say": "nineteen metres down the passage, lighting the inner chamber for about seventeen minutes.",
+   "show": "19 m down the passage, lighting the inner chamber for about 17 minutes.",
+   "gap": 0.4
+  },
+  {
+   "say": "Today, thousands enter a lottery just to stand inside.",
+   "gap": 0.3
+  },
+  {
+   "say": "To watch a sunrise planned five thousand years ago.",
+   "show": "To watch a sunrise planned 5,000 years ago."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "5,200 YEARS"
+  },
+  {
+   "shot": "s06",
+   "text": "19 M"
+  },
+  {
+   "shot": "s07",
+   "text": "17 MINUTES",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 1,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "share": 0.8,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "share": 1.1,
+   "size": "wide"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "share": 0.9,
+   "size": "medium"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}
