@@ -181,7 +181,7 @@ if want('s06'):
     for x, y in ((1000, 200), (1110, 230), (1150, 160)): m.stroke([(x - 18, y + 6), (x, y), (x + 18, y + 6)], '#1A1A1A', 4); m.tag('crows')
     m.stroke([(720, 560), (740, 420), (700, 300), (760, 200)], '#C8A070', 50, 10, alpha=0.3); m.tag('dust devil')
     s.layer('field', m, 'MID', 0.7, (-110, 1000))
-    f = new_layer(300, 400, 'farmer', krita=True); figure2.HAT, figure2.VEST, figure2.BASKET, figure2.HOLD = '#B8A070', '#5A4A3A', None, 'wheat'; grower2(f, 150, 390, 360, np.random.default_rng(12)); figure2.HAT, figure2.VEST, figure2.BASKET, figure2.HOLD = '#E0C98E', '#2E2E3C', 'grapes', 'grapes'; f.tag('farmer')
+    f = new_layer(300, 400, 'farmer', krita=True); figure2.HAT, figure2.VEST, figure2.SASH, figure2.SHIRT, figure2.BASKET, figure2.HOLD, figure2.OUTDOOR, figure2.HATWEAVE = '#7A6A4A', '#5A4A3A', '#3A3028', '#B8C8D8', None, 'wheat', True, False; grower2(f, 150, 390, 360, np.random.default_rng(12)); figure2.HAT, figure2.VEST, figure2.SASH, figure2.SHIRT, figure2.BASKET, figure2.HOLD, figure2.OUTDOOR, figure2.HATWEAVE = '#E0C98E', '#2E2E3C', '#B02A26', '#EFE6D4', 'grapes', 'grapes', False, True; f.tag('farmer')
     s.layer('farmer', f, 'HERO', 0.8, (620, 1180), bob=[1, 0.5])
     g = new_layer(1300, 500, 'fg'); dead_wheat(g, 0, 1300, 500, 320, rng, n=60); [g.poly(ell_pts(rng.uniform(0, 1300), 480, rng.uniform(40, 90), rng.uniform(20, 40), 0, 10, 0.3, rng), '#9A7048', grad=0.3, light=LT) for _ in range(8)]; g.tag('dead stalks'); g.tag('dry clods'); s.layer('fg', g, 'FG', 1.3, (-120, 1500), blur=4)
     s.atmo = ATMO_DRY; s.save()
@@ -218,8 +218,8 @@ if want('s08'):
     s.atmo = [dict(kind='dust', count=60, box=[0, 0, 1080, 1920], color='#FFF4DC', opacity=0.4), dict(kind='shafts', x=760, angle=-8, count=4, color='#FFF8E0', opacity=0.35)]; s.save()
 
 def scientist(L, x, base, h, seed, vest, hat, shirt):
-    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.BASKET, figure2.HOLD = vest, hat, shirt, '#3A3A44', 'seedlings', 'seedling'
-    grower2(L, x, base, h, np.random.default_rng(seed)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', 'grapes', 'grapes'
+    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.BASKET, figure2.HOLD = vest, hat, shirt, '#3A3A44', None, 'seedling'; figure2.OUTDOOR, figure2.HATWEAVE = True, False
+    grower2(L, x, base, h, np.random.default_rng(seed)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', 'grapes', 'grapes'; figure2.OUTDOOR, figure2.HATWEAVE = False, True
 
 if want('s09'):
     s = Shot('s09', D['s09'], 'wide', cam('track', D['s09'], 0.3), 'Replanting')
