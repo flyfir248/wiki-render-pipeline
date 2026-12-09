@@ -1,0 +1,116 @@
+{
+ "project": "proj-hillier-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THIS LAKE IS",
+  "NATURALLY PINK"
+ ],
+ "dramatized": [
+  "s09"
+ ],
+ "lines": [
+  {
+   "say": "Off the coast of Western Australia, there's a lake that's bubblegum pink.",
+   "gap": 0.3
+  },
+  {
+   "say": "Lake Hillier sits on Middle Island, just a thin strip of forest away from the blue ocean.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's about six hundred metres long.",
+   "show": "It's about 600 m long.",
+   "gap": 0.4
+  },
+  {
+   "say": "The colour comes from tiny life in the very salty water, like the alga Dunaliella salina.",
+   "gap": 0.3
+  },
+  {
+   "say": "It makes red-orange pigments, from the same family that colours carrots.",
+   "gap": 0.4
+  },
+  {
+   "say": "Scoop some into a glass, and it still looks pink.",
+   "gap": 0.4
+  },
+  {
+   "say": "The explorer Matthew Flinders recorded it in eighteen oh two.",
+   "show": "The explorer Matthew Flinders recorded it in 1802."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "600 M"
+  },
+  {
+   "shot": "s06",
+   "text": "ALGAE",
+   "color": "blue"
+  },
+  {
+   "shot": "s09",
+   "text": "1802"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 1,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "share": 0.8,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "wide"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "share": 0.9,
+   "size": "medium"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "share": 1.1,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "share": 1.3,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}

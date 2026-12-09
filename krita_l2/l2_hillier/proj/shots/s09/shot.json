@@ -1,0 +1,129 @@
+{
+ "name": "s09 1802",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.868,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.078
+   ],
+   [
+    2.868,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "summer sky",
+    "cumulus",
+    "Southern Ocean",
+    "sun glitter",
+    "swell lines",
+    "Recherche islets",
+    "HMS Investigator",
+    "coastal forest",
+    "Lake Hillier",
+    "salt crust rim",
+    "lake sheen"
+   ]
+  },
+  {
+   "src": "summit.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "granite summit",
+    "granite boulders",
+    "granite boulders",
+    "paperbark trees",
+    "surveying chest",
+    "theodolite",
+    "logbook",
+    "saltbush"
+   ]
+  },
+  {
+   "src": "flinders.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    300,
+    1000
+   ],
+   "objects": [
+    "Matthew Flinders"
+   ],
+   "bob": [
+    1,
+    0.5
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "gull, left",
+    "gull, right"
+   ],
+   "blur": 3,
+   "path": [
+    [
+     0,
+     -120,
+     -100
+    ],
+    [
+     2.868,
+     -60,
+     -140
+    ]
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#DCEEF8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

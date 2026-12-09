@@ -1,0 +1,115 @@
+{
+ "name": "s07 Carotenoids",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.474,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.474,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "kitchen window",
+    "blue sky outside",
+    "plaster wall",
+    "wooden worktop"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    860
+   ],
+   "objects": [
+    "chopping board",
+    "carrots",
+    "glass of lake water",
+    "pigment vial",
+    "kitchen knife",
+    "carrot slices"
+   ]
+  },
+  {
+   "src": "pigment.png",
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    140,
+    420
+   ],
+   "objects": [
+    "beta-carotene molecule"
+   ],
+   "bob": [
+    6,
+    0.8
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -200,
+    1500
+   ],
+   "objects": [
+    "carrot, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1300,
+   "height": 500,
+   "color": "#F8E8F0",
+   "opacity": 0.15
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

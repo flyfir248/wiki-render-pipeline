@@ -1,0 +1,131 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.103,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.103,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "summer sky",
+    "cumulus",
+    "Southern Ocean",
+    "sun glitter",
+    "swell lines",
+    "Recherche islets",
+    "white sand beach",
+    "surf line",
+    "coastal forest",
+    "granite boulders",
+    "Flinders Peak",
+    "Lake Hillier",
+    "salt crust rim",
+    "lake sheen",
+    "cloud shadows"
+   ]
+  },
+  {
+   "src": "surf.png",
+   "layer": "MID",
+   "depth": 0.45,
+   "pos": [
+    -110,
+    1050
+   ],
+   "objects": [
+    "incoming swells",
+    "granite boulders",
+    "surf on rocks",
+    "terns",
+    "sea lion",
+    "fishing boat",
+    "boat wake",
+    "dolphin pod"
+   ]
+  },
+  {
+   "src": "lake.png",
+   "layer": "HERO",
+   "depth": 0.3,
+   "pos": [
+    180,
+    810
+   ],
+   "objects": [
+    "Lake Hillier",
+    "salt crust rim",
+    "lake sheen"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "gull, left",
+    "gull, right"
+   ],
+   "blur": 3,
+   "path": [
+    [
+     0,
+     -120,
+     -100
+    ],
+    [
+     1.103,
+     -60,
+     -140
+    ]
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#DCEEF8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
