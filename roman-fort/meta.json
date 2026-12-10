@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "roman-fort",
+  "query": "roman fort",
+  "source": "sketchfab",
+  "uid": "sketchfab:c3db348ad92547d08b519830a1d29393",
+  "title": "Hardknott Roman Fort guard tower",
+  "author": "CT Aerial Surveys",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-c3db348ad92547d08b519830a1d29393",
+  "checked": "vision",
+  "triangles": 109604,
+  "bytes": 4043664,
+  "size": [
+    8.6543,
+    1.9845,
+    8.3531
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "A sandstone bluff with earthworks, typical Roman fort layout",
+  "added": "2026-12-10T10:39:01+00:00"
+}
