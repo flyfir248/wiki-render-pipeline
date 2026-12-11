@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "lunar-module",
+  "query": "lunar module",
+  "source": "sketchfab",
+  "uid": "sketchfab:d5eea68f5d464515a6fb2d2aee7ac979",
+  "title": "Apollo 11 Lunar Module",
+  "author": "CMFDesign",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-d5eea68f5d464515a6fb2d2aee7ac979",
+  "checked": "vision",
+  "triangles": 40906,
+  "bytes": 1207048,
+  "size": [
+    153.9015,
+    134.074,
+    153.9655
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "black and white lunar module with docking collar, small lunar lander",
+  "added": "2026-12-11T06:05:48+00:00"
+}
