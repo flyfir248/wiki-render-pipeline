@@ -1,0 +1,139 @@
+{
+ "name": "s07 Stille Nacht",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.472,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.472,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "baroque nave",
+    "gilt altar",
+    "altar candles",
+    "arched windows",
+    "stone flags"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "guitar_table.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1260
+   ],
+   "objects": [
+    "table",
+    "guitar",
+    "sheet of music, no notes readable",
+    "candle",
+    "hymn book",
+    "snow at the window",
+    "music notes drifting"
+   ]
+  },
+  {
+   "src": "mo0.png",
+   "frames": [
+    "mo0.png",
+    "mo1.png",
+    "mo2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    500
+   ],
+   "objects": [
+    "Joseph Mohr"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9888,
+     1
+    ],
+    [
+     1.1371200000000001,
+     0
+    ],
+    [
+     1.63152,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "altar candle, close, left",
+    "altar candle, close, right",
+    "candle bokeh"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 640,
+   "angle": -8,
+   "count": 3,
+   "color": "#FFE6A0",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

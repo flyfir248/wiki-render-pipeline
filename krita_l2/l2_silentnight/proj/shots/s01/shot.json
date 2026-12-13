@@ -1,0 +1,151 @@
+{
+ "name": "s01 Christmas Eve, 1818",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.651,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.0
+   ],
+   [
+    4.651,
+    540,
+    1030,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter night sky",
+    "stars",
+    "moon",
+    "Alps foothills",
+    "snow-capped ridges",
+    "the Salzach river",
+    "ice floes",
+    "snowfield",
+    "drifts",
+    "snowy fir",
+    "snowy fir",
+    "snowy fir",
+    "snowy fir",
+    "distant cottages"
+   ]
+  },
+  {
+   "src": "church.png",
+   "layer": "HERO",
+   "depth": 0.55,
+   "pos": [
+    -20,
+    300
+   ],
+   "objects": [
+    "St Nicholas church, Oberndorf",
+    "onion-dome tower",
+    "candlelit church windows"
+   ]
+  },
+  {
+   "src": "village.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "footprints in the snow",
+    "snowfield",
+    "drifts",
+    "snowy cottages",
+    "lit windows",
+    "chimney smoke",
+    "carved balconies",
+    "snowy fir",
+    "snowy fir",
+    "wooden fence",
+    "woodpile",
+    "wooden sledge",
+    "lantern post"
+   ]
+  },
+  {
+   "src": "villagers.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "villagers in winter coats",
+    "lanterns"
+   ],
+   "path": [
+    [
+     0,
+     -110,
+     1080
+    ],
+    [
+     4.651,
+     -90,
+     1060
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "snowy fir",
+    "snowy fir, close",
+    "snowbank, left"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 140,
+   "color": "#EEF2FF",
+   "drift": 60,
+   "life": 7
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 420,
+   "color": "#6A7AB0",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

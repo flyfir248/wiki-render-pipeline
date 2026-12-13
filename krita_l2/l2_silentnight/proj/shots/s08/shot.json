@@ -1,0 +1,147 @@
+{
+ "name": "s08 Walking home",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.305,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.305,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter night sky",
+    "stars",
+    "moon",
+    "Alps foothills",
+    "snow-capped ridges",
+    "the Salzach river",
+    "ice floes",
+    "snowfield",
+    "drifts",
+    "snowy fir",
+    "snowy fir",
+    "snowy fir",
+    "snowy fir",
+    "distant cottages"
+   ]
+  },
+  {
+   "src": "church.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    300,
+    260
+   ],
+   "objects": [
+    "St Nicholas church, Oberndorf",
+    "onion-dome tower",
+    "candlelit church windows"
+   ]
+  },
+  {
+   "src": "lane.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1050
+   ],
+   "objects": [
+    "footprints in the snow",
+    "snowfield",
+    "drifts",
+    "snowy fir",
+    "wooden fence",
+    "snowy cottages",
+    "lit windows",
+    "lane",
+    "street lantern"
+   ]
+  },
+  {
+   "src": "villagers.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "villagers in winter coats",
+    "lanterns"
+   ],
+   "path": [
+    [
+     0,
+     -110,
+     1170
+    ],
+    [
+     2.305,
+     -110,
+     1110
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "snowy fir",
+    "snowy fir, close",
+    "snowbank, right"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 140,
+   "color": "#EEF2FF",
+   "drift": 60,
+   "life": 7
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 420,
+   "color": "#6A7AB0",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
