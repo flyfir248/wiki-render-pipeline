@@ -82,5 +82,5 @@ def crowd2(L, rng, x0, x1, y_back, rows, h0, h1, rim=1, key='#FFE2A0', haze='#2A
     for r in range(rows):
         t = r / max(1, rows - 1); y = y_back + t * (rows - 1) * h0 * 0.45 + t * t * 120; h = h0 + (h1 - h0) * t
         n = int((x1 - x0) / (h * 0.62)); xs = np.linspace(x0, x1, n) + rng.uniform(-h * 0.15, h * 0.15, n)
-        for xx in xs: person_back(L, xx, y + rng.uniform(-h * 0.06, h * 0.06), h * rng.uniform(0.9, 1.08), rng, rim=rim, key=key, line=t > 0.4, hat=rng.choice(hats) if hats else None, raise_arm=None if props else False)
+        for xx in xs: person_back(L, xx, y + rng.uniform(-h * 0.06, h * 0.06), h * rng.uniform(0.9, 1.08), rng, rim=rim, key=key, line=t > 0.4, hat=(rng.choice(hats) or 'none') if hats else (None if props else 'none'), raise_arm=None if props else False)
         if r < rows - 1: L.rect(x0 - 200, y - h * 1.6, x1 + 200, y + 10, haze, alpha=0.18 * (1 - t), rough=0)   # depth haze between rows
