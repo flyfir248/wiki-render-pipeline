@@ -1,0 +1,134 @@
+{
+ "name": "s06 The sea rises, 11,000 years ago",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.373,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.04
+   ],
+   [
+    6.373,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "South Atlantic sky",
+    "cumulus",
+    "Serra do Mar on the mainland",
+    "Ice Age coastal plain",
+    "distant woods",
+    "snow on the far ridges"
+   ]
+  },
+  {
+   "src": "lb0.png",
+   "frames": [
+    "lb0.png",
+    "lb1.png",
+    "lb2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    820
+   ],
+   "objects": [
+    "sea level rising around Queimada Grande"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.1030900000000003,
+     1
+    ],
+    [
+     4.206180000000001,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "bluff.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "mainland hillside",
+    "araucaria pines",
+    "grazing deer",
+    "seabird flock",
+    "tall grass",
+    "boulder",
+    "wildflowers",
+    "game trail"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "granite outcrop, close",
+    "grass, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 300,
+   "color": "#E8EEF4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
