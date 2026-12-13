@@ -22,8 +22,14 @@ CAST = {
                   top='#2E5A3A', top2='#C8B060', top_kind='fleece', lips='#C46A60', blush='#F0907A', hat_kind='beanie', hat_col='#C9502C'),
     'researcher': dict(skin='#B87A52', hair='#2A1A12', hair_hi='#5A3A26', iris='#4A2E1E', female=True, long_hair=False, bun=True, age=32,
                        top='#7AAAC4', top2='#3A5A6A', top_kind='uniform', lips='#A85048', blush='#D8806A', hat_kind='campaign', hat_col='#D8C8A0'),
+    'ciranger': dict(skin='#A86E48', hair='#1A1410', hair_hi='#3A2E26', iris='#2A1A10', female=False, long_hair=False, age=38,
+                     top='#6A7A4A', top2='#3A4A2A', top_kind='uniform', lips='#9A5A48', blush='#C87A5A', stubble=True, hat_kind='campaign', hat_col='#4E5A3A'),
     'grower': dict(skin='#C68A60', hair='#3A2A20', hair_hi='#6A5040', iris='#4A3020', female=False, long_hair=False, age=45,
                    top='#EFE6D4', top2='#2E2E3C', top_kind='waistcoat', lips='#9A5A48', blush='#D07A5A', moustache=True, hat='#E0C98E', stubble=True),
+    'mohr': dict(skin='#EEC0A0', hair='#6A4428', hair_hi='#9A6A44', iris='#4A6A8A', female=False, long_hair=False, age=26,
+                 top='#1E1E26', top2='#F2F0EA', top_kind='cassock', lips='#B86A5A', blush='#F09A80', full_hair=True),
+    'gruber': dict(skin='#E8B494', hair='#3A2A1E', hair_hi='#6A5038', iris='#5A4A32', female=False, long_hair=False, age=31,
+                   top='#2E3A4E', top2='#7A2E2A', top_kind='coat1818', lips='#A8604E', blush='#E08A70', stubble=False, sideburns=True, full_hair=True),
 }
 
 def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.0, mouth=None, flip=False, cheeks=False,
@@ -120,6 +126,31 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         L.ellipse(*P(0.55, 0.95), 0.06 * u, 0.06 * u, C['top2'], grad=0.3, light=lt); L.stroke(PL([(0.51, 0.95), (0.59, 0.95)]), J, 0.01 * u)   # logo
         L.stroke(PL([(-0.2, 0.7), (-0.15, 1.2), (0.0, 1.35)]), '#3A6AB0', 0.02 * u); L.rect(*P(-0.06, 1.3), *P(0.12, 1.5), '#F2F2EA', rough=0)   # lanyard + badge
         L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), light(J, 0.5), 0.014 * u, 0.006 * u, alpha=0.7)
+    elif C['top_kind'] == 'cassock':   # 1818 priest: black cassock, row of small buttons, white collar band, pectoral cross
+        J = C['top']; L.poly(sh, J, grad=0.4, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.4), alpha=0.6)
+        for k in range(7): L.stroke(PL([(-0.7 + k * 0.25, 0.85 + 0.02 * k), (-0.72 + k * 0.26, 1.55)]), light(J, 0.12), 0.012 * u, 0.004 * u, alpha=0.22)   # long folds catching candlelight
+        for k in range(10): L.ellipse(*P(0.03, 0.82 + k * 0.075), 0.014 * u, 0.014 * u, shade(J, 0.5)); L.ellipse(*P(0.035, 0.815 + k * 0.075), 0.005 * u, 0.005 * u, light(J, 0.5))   # cassock buttons
+        L.stroke(PL([(0.0, 0.72), (0.02, 1.55)]), shade(J, 0.6), 0.008 * u, alpha=0.8)
+        for k in range(120): L.ellipse(*P(rng.uniform(-0.9, 1.0), rng.uniform(0.75, 1.55)), 0.004 * u, 0.004 * u, light(J, 0.2), alpha=0.25)   # wool weave
+        L.poly(PL([(-0.3, 0.62), (0.32, 0.62), (0.3, 0.74), (-0.28, 0.74)]), C['top2'], grad=0.3, light=lt, smooth=False)   # white collar band
+        L.poly(PL([(-0.06, 0.74), (0.06, 0.74), (0.08, 0.92), (-0.08, 0.92)]), C['top2'], grad=0.2, light=lt, smooth=False); L.stroke(PL([(0.0, 0.75), (0.0, 0.91)]), shade(C['top2'], 0.3), 0.005 * u)   # bands (Beffchen)
+        L.stroke(PL([(-0.32, 0.62), (-0.05, 0.85), (0.0, 1.1)]), '#8A6A2A', 0.006 * u, alpha=0.8); L.stroke(PL([(0.34, 0.62), (0.05, 0.85), (0.0, 1.1)]), '#8A6A2A', 0.006 * u, alpha=0.8)   # cord
+        L.stroke(PL([(0.0, 1.08), (0.0, 1.28)]), '#C8A24A', 0.022 * u); L.stroke(PL([(-0.07, 1.14), (0.07, 1.14)]), '#C8A24A', 0.022 * u); L.stroke(PL([(0.01, 1.09), (0.01, 1.2)]), '#F2E2A0', 0.006 * u, alpha=0.8)   # brass cross
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), '#E8A860', 0.014 * u, 0.006 * u, alpha=0.6)   # warm candle rim
+    elif C['top_kind'] == 'coat1818':   # Biedermeier organist: dark tailcoat with rolled lapels, waistcoat, high shirt collar, black stock
+        J = C['top']; L.poly(sh, J, grad=0.4, light=lt)
+        L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.35), alpha=0.55)
+        L.poly(PL([(-0.3, 0.7), (0.32, 0.7), (0.26, 1.55), (-0.24, 1.55)]), C['top2'], grad=0.35, light=lt)   # waistcoat
+        for k in range(5): L.ellipse(*P(0.02, 0.95 + k * 0.12), 0.018 * u, 0.018 * u, '#C8A24A'); L.ellipse(*P(0.025, 0.945 + k * 0.12), 0.006 * u, 0.006 * u, '#F2E2A0')
+        for k in range(60): L.ellipse(*P(rng.uniform(-0.25, 0.25), rng.uniform(0.75, 1.5)), 0.004 * u, 0.004 * u, light(C['top2'], 0.3), alpha=0.35)   # brocade fleck
+        for d in (-1, 1):   # rolled lapels with notch
+            lap = PL([(d * 0.3, 0.68), (d * 0.62, 0.74), (d * 0.5, 0.95), (d * 0.58, 1.0), (d * 0.3, 1.45), (d * 0.24, 1.1)])
+            L.poly(lap, light(J, 0.1) if d > 0 else shade(J, 0.15), grad=0.35, light=lt); L.stroke([P(d * 0.62, 0.74), P(d * 0.5, 0.95), P(d * 0.58, 1.0)], light(J, 0.35), 0.008 * u, alpha=0.7)
+        L.poly(PL([(-0.32, 0.56), (-0.12, 0.62), (-0.22, 0.42)]), '#F4F0E6', grad=0.2, light=lt, smooth=False); L.poly(PL([(0.32, 0.56), (0.12, 0.62), (0.22, 0.42)]), '#F4F0E6', grad=0.2, light=lt, smooth=False)   # high collar points
+        L.poly(PL([(-0.28, 0.6), (0.28, 0.6), (0.24, 0.72), (-0.24, 0.72)]), '#141418', grad=0.3, light=lt); L.poly(PL([(-0.1, 0.72), (0.1, 0.72), (0.06, 0.86), (-0.06, 0.86)]), '#1E1E24')   # black stock + knot
+        L.poly(PL([(-0.1, 0.86), (0.1, 0.86), (0.14, 1.0), (0.0, 0.94), (-0.14, 1.0)]), '#F4F0E6', grad=0.2)   # shirt frill
+        L.stroke(PL([(0.6, 0.66), (0.92, 0.85), (1.02, 1.4)]), '#E8A860', 0.014 * u, 0.006 * u, alpha=0.6)   # warm candle rim
     elif C['top_kind'] == 'padded':
         J = C['top2']; L.poly(sh, J, grad=0.35, light=lt)
         L.poly(PL([(-0.95, 1.55), (-0.92, 1.0), (-0.82, 0.8), (-0.5, 0.7), (-0.35, 1.0), (-0.45, 1.55)]), shade(J, 0.3), alpha=0.55)
@@ -140,7 +171,7 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         L.stroke(PL([(0.6, 0.85), (0.95, 1.05), (1.02, 1.5)]), light(C['top2'], 0.55), 0.014 * u, 0.006 * u, alpha=0.7)   # sun rim
         L.poly(PL([(-0.22, 0.66), (0.0, 0.98), (0.22, 0.66), (0.12, 0.62), (0.0, 0.8), (-0.12, 0.62)]), C['top'], grad=0.2, light=lt)   # open collar
         L.poly(PL([(-0.12, 0.66), (0.0, 0.86), (0.12, 0.66)]), SKS)
-    for d in (-1, 1): L.stroke(PL([(d * 0.62, 0.9), (d * 0.66, 1.2), (d * 0.64, 1.55)]), shade(C['top'] if C['top_kind'] == 'party' else C['top2'], 0.4), w * 1.4, w * 0.6, alpha=0.6)   # arm against the body
+    for d in (-1, 1): L.stroke(PL([(d * 0.62, 0.9), (d * 0.66, 1.2), (d * 0.64, 1.55)]), shade(C['top'] if C['top_kind'] in ('party', 'cassock', 'coat1818') else C['top2'], 0.4), w * 1.4, w * 0.6, alpha=0.6)   # arm against the body
     if line: outline(L, sh, w * 1.3, alpha=0.55, closed=False)
 
     # ---------------- head: cranium + jaw ----------------
@@ -259,7 +290,15 @@ def portrait(L, cx, cy, size, who='lucia', expr='neutral', look=(1, 0), blink=0.
         if C.get('bun'):
             L.poly(ell_pts(*P(-0.36, -0.42), 0.17 * u, 0.15 * u, 0.3, 16), C['hair'], grad=0.3, light=lt); [L.stroke(PL([(-0.46 + k * 0.05, -0.5), (-0.3 + k * 0.03, -0.32)]), C['hair_hi'], w * 0.6, alpha=0.5) for k in range(4)]   # bun
             L.poly(PL([(0.0, -0.56), (0.3, -0.46), (0.36, -0.34), (0.2, -0.4), (0.05, -0.42)]), C['hair'], grad=0.2, light=lt)   # swept front
+        elif C.get('sideburns'): L.poly(PL([(-0.16, -0.32), (-0.08, -0.32), (-0.08, 0.1), (-0.13, 0.2), (-0.17, 0.1)]), C['hair'], grad=0.25, light=lt); [L.stroke(PL([(-0.15 + k * 0.015, -0.3), (-0.14 + k * 0.012, 0.12)]), C['hair_hi'], w * 0.4, alpha=0.5) for k in range(5)]   # Biedermeier sideburn
         else: L.stroke(PL([(-0.12, -0.32), (-0.13, 0.04)]), C['hair'], w * 2.2, w * 1.2)   # sideburn
+        if C.get('full_hair'):   # full crown with a side parting and a swept forelock (1810s cut)
+            cap = PL([(-0.46, -0.18), (-0.47, -0.46), (-0.32, -0.66), (-0.04, -0.76), (0.24, -0.72), (0.42, -0.58), (0.48, -0.42), (0.36, -0.44), (0.3, -0.36), (0.18, -0.42), (0.04, -0.38), (-0.1, -0.32), (-0.2, -0.12), (-0.38, 0.04)])
+            L.poly(cap, C['hair'], grad=0.3, light=lt)
+            L.poly(PL([(0.02, -0.68), (0.3, -0.62), (0.46, -0.46), (0.4, -0.34), (0.28, -0.44), (0.12, -0.5)]), shade(C['hair'], 0.12), grad=0.3, light=lt)   # forelock mass
+            for k in range(18): t = k / 17; L.stroke(PL([(-0.12, -0.72), (-0.12 + (t - 0.3) * 0.5, -0.66), (-0.4 + t * 0.85, -0.42 + abs(t - 0.4) * 0.1)]), C['hair_hi'] if k % 4 == 0 else shade(C['hair'], 0.3), w * 0.8, w * 0.3, alpha=0.55)   # strands from the parting
+            L.stroke(PL([(-0.14, -0.74), (-0.1, -0.6)]), shade(C['hair'], 0.5), w * 0.7, alpha=0.7)   # parting line
+            L.stroke(PL([(0.0, -0.7), (0.22, -0.66), (0.36, -0.56)]), light(C['hair_hi'], 0.3), w * 2.0, w * 0.6, alpha=0.55)   # sheen band
         for k in range(12): L.stroke(PL([(-0.38 + k * 0.03, -0.3), (-0.42 + k * 0.03, -0.1)]), C['hair_hi'], w * 0.5, alpha=0.45)
     if C.get('hat_kind') == 'ushanka':
         F, F2 = '#5A4636', '#7A6450'

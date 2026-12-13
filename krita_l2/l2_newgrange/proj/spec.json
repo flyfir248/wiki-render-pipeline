@@ -45,7 +45,8 @@
  "emphasis": [
   {
    "shot": "s02",
-   "text": "5,200 YEARS"
+   "text": "5,200 YEARS",
+   "y": 0.25
   },
   {
    "shot": "s06",
@@ -54,7 +55,8 @@
   {
    "shot": "s07",
    "text": "17 MINUTES",
-   "color": "blue"
+   "color": "blue",
+   "y": 0.25
   }
  ],
  "shots": [
