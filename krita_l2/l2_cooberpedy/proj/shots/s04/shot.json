@@ -1,0 +1,161 @@
+{
+ "name": "s04 1915: the boy",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.948,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    520,
+    960,
+    1.0
+   ],
+   [
+    1.948,
+    580,
+    960,
+    1.03
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "big outback sky",
+    "fair-weather cumulus",
+    "low golden sun",
+    "Breakaways ridge, mesa line",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "lone mulga tree",
+    "scattered clouds"
+   ]
+  },
+  {
+   "src": "camp.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    880
+   ],
+   "objects": [
+    "canvas tent",
+    "canvas tent",
+    "campfire and billy",
+    "camel",
+    "wooden crates",
+    "windlass",
+    "sieve",
+    "water barrel",
+    "swag"
+   ]
+  },
+  {
+   "src": "opa0.png",
+   "frames": [
+    "opa0.png",
+    "opa1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    840
+   ],
+   "objects": [
+    "boy walking across the plain"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.38,
+     1
+    ],
+    [
+     0.76,
+     0
+    ],
+    [
+     1.14,
+     1
+    ],
+    [
+     1.52,
+     0
+    ],
+    [
+     1.9,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     20,
+     830
+    ],
+    [
+     1.948,
+     360,
+     830
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "weathered sandstone boulder",
+    "gibber stones, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFD8A0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#F8C890",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.01
+ },
+ "vignette": 0.25
+}

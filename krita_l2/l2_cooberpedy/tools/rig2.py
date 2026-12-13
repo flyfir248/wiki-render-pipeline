@@ -1,0 +1,199 @@
+"""Level-2 posable full-body figure: bust2.portrait head + shoulders on a jointed body drawn with figure2.tube limbs.
+
+    figure(L, x, base, h, who, pose='stand', facing=1, expr='neutral', look=None, hold=None, rng=None, blink=0.0, mouth=None)
+
+x, base = point between the feet on the ground (seated: the seat front edge). h = standing height in px (about 7.4 heads).
+Angles in POSES are degrees from straight down, positive = toward the facing direction.
+Outfits come from OUTFIT[who]; heads and shirts come from bust2.CAST[who] so close-ups and full figures match.
+view 'back' draws the back of the head and hat instead of the face (for walking away / stepping into a door).
+"""
+import numpy as np
+from illus import shade, light, ell_pts, outline, INK
+from figure2 import tube, hand
+from bust2 import portrait, CAST
+
+LT = (0.6, -0.8)
+OUTFIT = {
+    'opalminer': dict(shirt='#6E8EAE', sleeve='rolled', legs='shorts', pants='#B8A27A', boot='#6A4A30', sock='#D8D0C0', belt='#4A3220'),
+    'opalboy': dict(shirt='#EDE2C8', sleeve='long', legs='trousers', pants='#6A5038', boot='#3A2A1E', sock=None, belt=None, braces='#5A3A24'),
+}
+POSES = {
+    #            torso lean, near/far thigh, near/far shin, near/far upper arm, near/far forearm, hip drop (heads)
+    'stand':   dict(lean=0, nt=4, ft=-4, ns=0, fs=-2, nu=-8, fu=8, nf=4, ff=14, drop=0),
+    'stand_34': dict(lean=-2, nt=6, ft=-6, ns=2, fs=-4, nu=-4, fu=10, nf=70, ff=16, drop=0),            # near hand up holding a mug
+    'walk_a':  dict(lean=5, nt=26, ft=-20, ns=-6, fs=-40, nu=-24, fu=22, nf=-10, ff=40, drop=0.08),
+    'walk_b':  dict(lean=5, nt=-18, ft=24, ns=-38, fs=-4, nu=22, fu=-22, nf=40, ff=-8, drop=0.08),
+    'step':    dict(lean=8, nt=30, ft=-12, ns=10, fs=-30, nu=-10, fu=14, nf=30, ff=20, drop=0.15),
+    'shade':   dict(lean=-3, nt=6, ft=-5, ns=2, fs=-3, nu=135, fu=6, nf=250, ff=14, drop=0),               # near hand flat over the eyes
+    'point':   dict(lean=-2, nt=5, ft=-5, ns=0, fs=-3, nu=95, fu=8, nf=92, ff=14, drop=0),
+    'kneel':   dict(lean=22, nt=85, ft=-10, ns=0, fs=-95, nu=40, fu=-5, nf=75, ff=20, drop=1.75),         # near knee up, far knee on the ground, near hand brushing the dirt
+    'kneel_lift': dict(lean=12, nt=85, ft=-10, ns=0, fs=-95, nu=70, fu=10, nf=150, ff=30, drop=1.75),    # holding something up to the eye
+    'sit':     dict(lean=-12, nt=88, ft=84, ns=4, fs=-2, nu=30, fu=24, nf=95, ff=88, drop=1.9, seat=True),  # seated, both hands up holding a paper
+    'golf_address': dict(lean=30, nt=12, ft=-12, ns=4, fs=-6, nu=-6, fu=8, nf=4, ff=-4, drop=0.3, club=(0.45, 1.0)),
+    'golf_top':     dict(lean=22, nt=10, ft=-16, ns=6, fs=-8, nu=-140, fu=-115, nf=-175, ff=-160, drop=0.25, club=(-1.0, 0.25)),
+    'golf_follow':  dict(lean=-8, nt=-6, ft=20, ns=-10, fs=-60, nu=140, fu=118, nf=172, ff=160, drop=0.05, club=(-1.0, 0.5)),
+    'carry':   dict(lean=4, nt=20, ft=-16, ns=-4, fs=-30, nu=18, fu=-18, nf=30, ff=20, drop=0.06),         # walking, near hand forward holding a lantern
+}
+
+
+def _rot(v, deg, f):
+    a = np.radians(deg) * f
+    return np.array([v[0] * np.cos(a) - v[1] * np.sin(a) * 0 + np.sin(a) * v[1] * 0, 0]) if False else np.array([np.sin(a), np.cos(a)])
+
+
+def _dir(deg, f):   # unit vector: 0 = straight down, positive swings toward facing
+    a = np.radians(deg); return np.array([np.sin(a) * f, np.cos(a)])
+
+
+def joints(x, base, u, P, f):
+    hip = np.array([x, base - u * (3.9 - P.get('drop', 0))])
+    J = {'hip': hip}
+    up = -_dir(P['lean'], f) * np.array([1, 1]); up = np.array([np.sin(np.radians(P['lean'])) * f, -np.cos(np.radians(P['lean']))])
+    J['neck'] = hip + up * u * 2.75; J['head'] = J['neck'] + up * u * 0.95
+    side = np.array([-up[1], up[0]]) * f   # toward the facing direction, perpendicular to the spine
+    for s, o in (('n', 0.22), ('f', -0.22)):
+        hp = hip + side * o * u * 0.6; J[s + 'hip'] = hp
+        k = hp + _dir(P[s + 't'], f) * u * 1.95; J[s + 'knee'] = k
+        J[s + 'ank'] = k + _dir(P[s + 's'], f) * u * 1.9
+        sh = J['neck'] - up * u * 0.12 + side * (0.62 if s == 'n' else -0.5) * u; J[s + 'sh'] = sh
+        e = sh + _dir(P[s + 'u'], f) * u * 1.4; J[s + 'el'] = e
+        J[s + 'wr'] = e + _dir(P[s + 'f'], f) * u * 1.25
+    return J, up, side
+
+
+def _boot(L, a, f, u, col, outfit):
+    toe = 0.55 * f
+    pts = [(a[0] - 0.25 * u * f, a[1] - 0.32 * u), (a[0] + 0.2 * u * f, a[1] - 0.32 * u), (a[0] + 0.28 * u * f, a[1] - 0.05 * u), (a[0] + toe * u, a[1] + 0.02 * u),
+           (a[0] + (toe + 0.05) * u, a[1] + 0.16 * u), (a[0] - 0.28 * u * f, a[1] + 0.16 * u)]
+    L.poly(pts, col, grad=0.35, light=LT); outline(L, pts, max(1, u * 0.025), alpha=0.6)
+    L.stroke([(a[0] - 0.3 * u * f, a[1] + 0.15 * u), (a[0] + (toe + 0.05) * u, a[1] + 0.15 * u)], '#1E1814', u * 0.06)   # sole
+    L.stroke([(a[0] - 0.05 * u * f, a[1] - 0.25 * u), (a[0] + 0.25 * u * f, a[1] - 0.02 * u)], light(col, 0.3), u * 0.03, alpha=0.6)   # elastic side / scuff
+    L.poly(ell_pts(a[0] + 0.15 * u * f, a[1] - 0.05 * u, 0.2 * u, 0.06 * u, 0, 10), '#C89A6A', alpha=0.35)   # red dust
+
+
+def _leg(L, J, s, f, u, O):
+    hp, k, a = J[s + 'hip'], J[s + 'knee'], J[s + 'ank']
+    far = s == 'f'; pc = shade(O['pants'], 0.18) if far else O['pants']
+    if O['legs'] == 'shorts':
+        mid = hp + (k - hp) * 0.78
+        tube(L, hp, mid, 0.95 * u, 0.78 * u, pc, bulge=0.05)
+        sk = shade(CAST_SK(O), 0.15) if far else CAST_SK(O)
+        tube(L, mid, k, 0.52 * u, 0.42 * u, sk, bulge=0.05); tube(L, k, a, 0.42 * u, 0.26 * u, sk, bulge=0.2)
+        L.poly(ell_pts(*(hp + (k - hp) * 0.74), 0.44 * u, 0.1 * u, np.arctan2(*(k - hp)[::-1]) + np.pi / 2, 12), shade(pc, 0.25), alpha=0.6)   # turned-up hem
+        if O.get('sock'): tube(L, a + (k - a) * 0.22, a, 0.3 * u, 0.28 * u, O['sock'], bulge=0, line=False)
+    else:
+        tube(L, hp, k, 0.86 * u, 0.6 * u, pc, bulge=0.05); tube(L, k, a, 0.6 * u, 0.5 * u, pc, bulge=0.02)
+        L.stroke([tuple(k + (hp - k) * 0.15), tuple(k), tuple(k + (a - k) * 0.12)], shade(pc, 0.4), u * 0.03, alpha=0.6)   # knee crease
+    _boot(L, a, f, u, shade(O['boot'], 0.15) if far else O['boot'], O)
+
+
+def CAST_SK(O): return O.get('_skin', '#C88A62')
+
+
+def _arm(L, J, s, f, u, O, grip=False):
+    sh, e, w = J[s + 'sh'], J[s + 'el'], J[s + 'wr']
+    far = s == 'f'; sc = shade(O['shirt'], 0.2) if far else O['shirt']; sk = shade(CAST_SK(O), 0.15) if far else CAST_SK(O)
+    tube(L, sh, e, 0.62 * u, 0.5 * u, sc, bulge=0.08)
+    if O['sleeve'] == 'rolled':
+        r = e + (w - e) * 0.2
+        tube(L, e, w, 0.46 * u, 0.32 * u, sk, bulge=0.22)
+        L.poly(ell_pts(*(e + (r - e) * 0.3), 0.3 * u, 0.16 * u, np.arctan2(*(w - e)[::-1]) + np.pi / 2, 12), light(sc, 0.15), grad=0.3, light=LT)   # rolled cuff
+        for k in range(10): p = e + (w - e) * (0.3 + 0.06 * k); L.stroke([tuple(p), tuple(p + np.array([0.05, -0.04]) * u)], shade(sk, 0.4), u * 0.012, alpha=0.4)   # forearm hair
+    else:
+        tube(L, e, w, 0.5 * u, 0.4 * u, sc, bulge=0.04)
+        L.stroke([tuple(e + (sh - e) * 0.2), tuple(e), tuple(e + (w - e) * 0.2)], shade(sc, 0.35), u * 0.03, alpha=0.5)   # elbow crease
+    d = w - e; ang = np.arctan2(d[1], d[0])
+    hand(L, w[0], w[1], u * 0.95, ang, grip=grip, col=sk)
+
+
+def _back_head(L, c, u, who, f, ex=None):
+    C = dict(CAST[who]); C.update(ex or {}); H = C.get('hat_col', '#B8A27C')
+    L.poly(ell_pts(c[0], c[1] + 0.05 * u, 0.4 * u, 0.48 * u, 0, 20), C['hair'], grad=0.3, light=LT)
+    for k in range(10): L.stroke([(c[0] - 0.3 * u + k * 0.065 * u, c[1] - 0.1 * u), (c[0] - 0.3 * u + k * 0.06 * u, c[1] + 0.4 * u)], C.get('hair_hi', C['hair']), u * 0.015, alpha=0.5)
+    L.poly(ell_pts(c[0] + 0.36 * u * f, c[1] + 0.08 * u, 0.08 * u, 0.14 * u, 0, 10), C['skin'], grad=0.3, light=LT)   # ear
+    L.rect(c[0] - 0.22 * u, c[1] + 0.42 * u, c[0] + 0.22 * u, c[1] + 0.75 * u, shade(C['skin'], 0.1), rough=0)   # nape
+    brim = [(c[0] + np.cos(a) * 0.95 * u, c[1] - 0.3 * u + np.sin(a) * 0.17 * u) for a in np.linspace(0, 2 * np.pi, 30)]
+    L.poly(brim, H, grad=0.35, light=LT); outline(L, brim, u * 0.02, alpha=0.5)
+    cr = [(c[0] - 0.4 * u, c[1] - 0.33 * u), (c[0] - 0.36 * u, c[1] - 0.66 * u), (c[0], c[1] - 0.8 * u), (c[0] + 0.36 * u, c[1] - 0.66 * u), (c[0] + 0.42 * u, c[1] - 0.34 * u)]
+    L.poly(cr, light(H, 0.05), grad=0.35, light=LT); L.stroke([(c[0] - 0.4 * u, c[1] - 0.4 * u), (c[0] + 0.42 * u, c[1] - 0.4 * u)], C.get('band', '#5A3A24'), u * 0.05)
+
+
+def _torso(L, J, up, side, u, O, f, back=False):
+    n, hp = J['neck'], J['hip']
+    pts = [n + side * 0.3 * u + up * 0.22 * u, n + side * 0.72 * u + up * 0.02 * u, n + side * 0.74 * u - up * 0.4 * u, hp + side * 0.6 * u, hp - side * 0.55 * u, n - side * 0.66 * u - up * 0.4 * u, n - side * 0.62 * u + up * 0.02 * u, n - side * 0.3 * u + up * 0.22 * u]
+    pts = [tuple(p) for p in pts]
+    L.poly(pts, O['shirt'], grad=0.35, light=LT); outline(L, pts, max(1, u * 0.03), alpha=0.55)
+    L.poly([pts[4], pts[5], tuple(np.array(pts[5]) + side * 0.35 * u), tuple(np.array(pts[4]) + side * 0.3 * u)], shade(O['shirt'], 0.3), alpha=0.5)   # far side in shadow
+    for k in range(4): a = n + side * (-0.4 + k * 0.3) * u + up * -0.6 * u; L.stroke([tuple(a), tuple(a + (hp - n) * 0.6 + side * 0.05 * u)], shade(O['shirt'], 0.25), u * 0.025, alpha=0.4)   # folds
+    if back: L.stroke([tuple(n + up * -0.4 * u), tuple(hp + up * 0.3 * u)], shade(O['shirt'], 0.3), u * 0.04, alpha=0.5)   # back seam
+    if O.get('braces'):
+        for o in (-0.3, 0.32): L.stroke([tuple(n + side * o * u + up * -0.3 * u), tuple(hp + side * o * 0.9 * u)], O['braces'], u * 0.12)
+    # waistband + seat of the shorts/trousers
+    wb = [tuple(hp + side * 0.62 * u + up * 0.35 * u), tuple(hp + side * 0.62 * u - up * 0.4 * u), tuple(hp - side * 0.58 * u - up * 0.4 * u), tuple(hp - side * 0.58 * u + up * 0.35 * u)]
+    L.poly(wb, O['pants'], grad=0.3, light=LT); outline(L, wb, max(1, u * 0.03), alpha=0.5)
+    if O.get('belt'): L.stroke([wb[0], wb[3]], O['belt'], u * 0.14); L.rect(*(hp + side * 0.12 * u + up * 0.3 * u), *(hp + side * 0.3 * u + up * 0.42 * u), '#B8A060', rough=0) if False else None
+    for k in range(50): p = hp + side * np.random.uniform(-0.6, 0.6) * u + up * np.random.uniform(-0.3, 2.4) * u; L.ellipse(p[0], p[1], u * 0.012, u * 0.012, '#C8946A', alpha=0.3)   # red dust
+
+
+def _collar(L, J, up, side, u, O, who, back):
+    n = J['neck']; c = O['shirt']
+    if back: L.poly([tuple(n + side * 0.32 * u + up * 0.26 * u), tuple(n - side * 0.32 * u + up * 0.26 * u), tuple(n - side * 0.34 * u + up * 0.1 * u), tuple(n + side * 0.34 * u + up * 0.1 * u)], light(c, 0.1), grad=0.3, light=LT); return
+    if O['sleeve'] == 'rolled':   # open work-shirt collar
+        for d in (-1, 1): L.poly([tuple(n + side * d * 0.05 * u + up * 0.1 * u), tuple(n + side * d * 0.32 * u + up * 0.3 * u), tuple(n + side * d * 0.46 * u + up * 0.12 * u), tuple(n + side * d * 0.14 * u - up * 0.2 * u)], light(c, 0.15), grad=0.3, light=LT)
+        L.poly([tuple(n + side * 0.06 * u + up * 0.12 * u), tuple(n - side * 0.06 * u + up * 0.12 * u), tuple(n - up * 0.28 * u)], CAST[who]['skin'], alpha=0.9)
+        for k in range(3): p = n - up * (0.4 + k * 0.45) * u; L.ellipse(p[0], p[1], u * 0.035, u * 0.035, '#E8E2D4')
+        for d in (-1, 1): p = n + side * d * 0.36 * u - up * 0.55 * u; L.rect(p[0] - 0.18 * u, p[1] - 0.06 * u, p[0] + 0.18 * u, p[1] + 0.28 * u, shade(c, 0.08), rough=0); L.stroke([(p[0] - 0.19 * u, p[1]), (p[0] + 0.19 * u, p[1])], shade(c, 0.45), u * 0.025)   # chest pockets
+    else:
+        L.poly([tuple(n + side * 0.3 * u + up * 0.26 * u), tuple(n - side * 0.3 * u + up * 0.26 * u), tuple(n - side * 0.3 * u + up * 0.14 * u), tuple(n + side * 0.3 * u + up * 0.14 * u)], shade(c, 0.12), grad=0.2, light=LT)   # grandad neckband
+        for k in range(3): p = n - up * (0.05 + k * 0.22) * u; L.ellipse(p[0], p[1], u * 0.03, u * 0.03, '#B8A888')
+
+
+def figure(L, x, base, h, who, pose='stand', facing=1, expr='neutral', look=None, hold=None, rng=None, blink=0.0, mouth=None, view='34', tint=None):
+    rng = rng if rng is not None else np.random.default_rng(3)
+    u = h / 7.4; f = facing; P = POSES[pose]; O = dict(OUTFIT[who]); O['_skin'] = CAST[who]['skin']
+    ex = {'no_bust': True}
+    if tint:   # night / moonlight: pull every local colour toward the tint so the figure sits in the scene
+        col, amt = tint; from illus import mix
+        for k in ('shirt', 'pants', 'boot', 'sock', 'belt', 'braces', '_skin'):
+            if O.get(k): O[k] = mix(O[k], col, amt)
+        C = CAST[who]
+        for k in ('skin', 'hair', 'hair_hi', 'hat_col', 'top', 'lips', 'blush'):
+            if C.get(k): ex[k] = mix(C[k], col, amt * (0.8 if k == 'skin' else 1))
+    J, up, side = joints(x, base, u, P, f)
+    back = view == 'back'
+    near, farr = ('f', 'n') if back else ('n', 'f')
+    np.random.seed(int(rng.integers(1 << 30)))
+    # far limbs
+    _arm(L, J, farr, f, u, O, grip=P.get('club', False)); _leg(L, J, farr, f, u, O)
+    _torso(L, J, up, side, u, O, f, back)
+    _leg(L, J, near, f, u, O)
+    if back: _back_head(L, J['head'], u, who, f, ex)
+    else: portrait(L, J['head'][0], J['head'][1], u, who, expr, look=look or (1, 0.05), blink=blink, mouth=mouth, flip=(f < 0), rng=rng, extra=ex)
+    _collar(L, J, up, side, u, O, who, back)
+    # held props
+    if P.get('club'):
+        w = (J['nwr'] + J['fwr']) / 2; d = np.array([P['club'][0] * f, P['club'][1]]); d = d / np.linalg.norm(d)
+        tip = w + d * u * 3.6
+        L.stroke([tuple(w), tuple(tip)], '#3A3A40', u * 0.07, u * 0.05); L.stroke([tuple(w), tuple(w + d * u * 0.7)], '#1E1E22', u * 0.12)
+        L.poly(ell_pts(tip[0] + 0.15 * u * f, tip[1], 0.24 * u, 0.1 * u, 0, 10), '#B8BCC4', grad=0.4, light=LT)   # club head
+    _arm(L, J, near, f, u, O, grip=hold is not None or P.get('club', False))
+    if hold == 'mug':
+        w = J['nwr'] + np.array([0.35 * u * f, -0.1 * u]); L.rect(w[0] - 0.22 * u, w[1] - 0.3 * u, w[0] + 0.22 * u, w[1] + 0.25 * u, '#C9502C', grad=0.4, light=LT, rough=0)
+        L.stroke([(w[0] - 0.1 * u, w[1] - 0.4 * u), (w[0] - 0.05 * u, w[1] - 0.8 * u)], '#FFFFFF', u * 0.05, alpha=0.3)   # steam
+    elif hold == 'lantern':
+        w = J['nwr'] + np.array([0.2 * u * f, 0.3 * u]); L.stroke([tuple(J['nwr']), tuple(w)], '#2A2A2A', u * 0.03)
+        L.rect(w[0] - 0.22 * u, w[1], w[0] + 0.22 * u, w[1] + 0.55 * u, '#FFD27A', rough=0); L.rect(w[0] - 0.26 * u, w[1] - 0.05 * u, w[0] + 0.26 * u, w[1] + 0.06 * u, '#3A3A3A', rough=0)
+        L.rect(w[0] - 0.26 * u, w[1] + 0.52 * u, w[0] + 0.26 * u, w[1] + 0.62 * u, '#3A3A3A', rough=0); L.glow(w[0], w[1] + 0.3 * u, u * 2.6, '#FFC870', 0.55)
+    elif hold == 'paper':
+        a, b = J['nwr'], J['fwr']; c = (a + b) / 2
+        pts = [(c[0] - 1.1 * u, c[1] - 1.2 * u), (c[0] + 1.1 * u, c[1] - 1.3 * u), (c[0] + 1.15 * u, c[1] + 0.4 * u), (c[0] - 1.05 * u, c[1] + 0.5 * u)]
+        L.poly(pts, '#EEE8D8', grad=0.3, light=LT); outline(L, pts, u * 0.02, alpha=0.5)
+        L.rect(c[0] - 0.9 * u, c[1] - 1.05 * u, c[0] + 0.9 * u, c[1] - 0.8 * u, '#3A3A3A', rough=0)   # masthead
+        for k in range(9): L.stroke([(c[0] - 0.9 * u, c[1] - 0.6 * u + k * 0.11 * u), (c[0] + (0.2 if k % 3 == 2 else 0.9) * u, c[1] - 0.6 * u + k * 0.11 * u)], '#8A8478', u * 0.03, alpha=0.7)
+        L.rect(c[0] + 0.3 * u, c[1] - 0.6 * u, c[0] + 0.9 * u, c[1] - 0.1 * u, '#A89A80', rough=0)   # photo
+        for s in ('n', 'f'): hand(L, J[s + 'wr'][0], J[s + 'wr'][1], u * 0.95, -np.pi / 2, grip=True, col=O['_skin'])
+    elif hold == 'opal':
+        w = J['nwr'] + _dir(P['nf'], f) * u * 0.6; L.poly(ell_pts(w[0], w[1], 0.22 * u, 0.16 * u, 0.4, 12), '#3AA8C8', grad=0.5, light=LT)
+        for c in ('#4AE0A0', '#E84A6A', '#5A7AF0'): L.ellipse(w[0] + rng.uniform(-0.1, 0.1) * u, w[1] + rng.uniform(-0.06, 0.06) * u, 0.06 * u, 0.04 * u, c, alpha=0.8)
+        L.glow(w[0], w[1], u * 1.4, '#7AE8E0', 0.5)
+    return J

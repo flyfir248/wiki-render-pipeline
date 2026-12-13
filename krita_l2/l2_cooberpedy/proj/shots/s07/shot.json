@@ -1,0 +1,123 @@
+{
+ "name": "s07 His face lit by the stone",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.482,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    900,
+    1.04
+   ],
+   [
+    1.482,
+    540,
+    900,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "big outback sky",
+    "fair-weather cumulus",
+    "low golden sun",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "dusk sky",
+    "blurred desert"
+   ],
+   "blur": 6
+  },
+  {
+   "src": "soft.png",
+   "layer": "MID",
+   "depth": 1.2,
+   "pos": [
+    -60,
+    1350
+   ],
+   "objects": [
+    "grass tufts",
+    "pick",
+    "pick handle",
+    "canvas water bag"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "face0.png",
+   "frames": [
+    "face0.png",
+    "face1.png",
+    "face2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.9,
+   "pos": [
+    0,
+    360
+   ],
+   "objects": [
+    "extreme close-up portrait of his face"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.6669,
+     1
+    ],
+    [
+     0.741,
+     0
+    ],
+    [
+     0.91884,
+     2
+    ]
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    200,
+    900,
+    900,
+    1500
+   ],
+   "color": "#B8F0FF",
+   "opacity": 0.45
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 300,
+   "color": "#F8C890",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

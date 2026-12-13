@@ -1,0 +1,97 @@
+{
+ "name": "s06 The opal fire",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.334,
+ "shot_size": "close",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.334,
+    540,
+    960,
+    1.12
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.9,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "big outback sky",
+    "fair-weather cumulus",
+    "low golden sun",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "golden light"
+   ],
+   "blur": 9
+  },
+  {
+   "src": "chips.png",
+   "layer": "MID",
+   "depth": 1.1,
+   "pos": [
+    -40,
+    1300
+   ],
+   "objects": [
+    "red pebbles",
+    "opal chips",
+    "dirt clumps"
+   ]
+  },
+  {
+   "src": "opal.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    90,
+    420
+   ],
+   "objects": [
+    "dusty hand with opal"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    200,
+    500,
+    900,
+    1400
+   ],
+   "color": "#B8F0FF",
+   "opacity": 0.5
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#F8C890",
+   "opacity": 0.15
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,140 @@
+{
+ "name": "s10 Into the cool",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.339,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    980,
+    1.0
+   ],
+   [
+    2.339,
+    540,
+    900,
+    1.35
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "white-hot sun",
+    "sandstone hillside",
+    "amber-lit hallway",
+    "open dugout door",
+    "open wooden door",
+    "red gibber plain",
+    "wind-polished gibber stones"
+   ]
+  },
+  {
+   "src": "porch.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -40,
+    1150
+   ],
+   "objects": [
+    "boot rack with boots",
+    "potted cactus",
+    "hose reel",
+    "welcome mat",
+    "hurricane lantern",
+    "broom"
+   ]
+  },
+  {
+   "src": "opa0.png",
+   "frames": [
+    "opa0.png",
+    "opa1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    300,
+    760
+   ],
+   "objects": [
+    "miner stepping into the doorway"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1695,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     290,
+     780
+    ],
+    [
+     2.339,
+     320,
+     700
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1340
+   ],
+   "objects": [
+    "sun-bleached gate post",
+    "gibber stones"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 300,
+   "color": "#FFF0D0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    300,
+    600,
+    800,
+    1400
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

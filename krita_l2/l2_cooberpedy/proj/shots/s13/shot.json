@@ -1,0 +1,174 @@
+{
+ "name": "s13 Night golf",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.536,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    500,
+    960,
+    1.0
+   ],
+   [
+    4.536,
+    580,
+    960,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starry outback sky",
+    "Milky Way",
+    "moon",
+    "Breakaways ridge, mesa line",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "mullock heaps to the horizon",
+    "open mine shafts",
+    "moonlit mullock heaps",
+    "dirt fairway",
+    "oiled-sand green",
+    "red flag",
+    "distant clubhouse light"
+   ]
+  },
+  {
+   "src": "course.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -40,
+    1000
+   ],
+   "objects": [
+    "golf buggy",
+    "tee box marker",
+    "hurricane lantern",
+    "golf bag",
+    "wooden bench",
+    "distance post"
+   ]
+  },
+  {
+   "src": "opa0.png",
+   "frames": [
+    "opa0.png",
+    "opa1.png",
+    "opa2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    60,
+    600
+   ],
+   "objects": [
+    "swinging a golf club at night"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.0412,
+     1
+    ],
+    [
+     2.6308799999999994,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "ball.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    420,
+    1570
+   ],
+   "objects": [
+    "glowing golf ball"
+   ],
+   "path": [
+    [
+     0,
+     420,
+     1570
+    ],
+    [
+     2.6308799999999994,
+     420,
+     1570
+    ],
+    [
+     3.6288,
+     760,
+     1000
+    ],
+    [
+     4.536,
+     900,
+     900
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1340
+   ],
+   "objects": [
+    "weathered sandstone boulder",
+    "saltbush silhouette"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    1100,
+    1080,
+    1900
+   ],
+   "color": "#B8C8F0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 300,
+   "color": "#3A4A7A",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.3
+}

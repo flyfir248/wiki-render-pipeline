@@ -1,0 +1,115 @@
+{
+ "name": "s12 A church underground",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.275,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    900,
+    1.0
+   ],
+   [
+    2.275,
+    540,
+    900,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "coloured glass skylight",
+    "iconostasis",
+    "red carpet aisle",
+    "carved barrel vault",
+    "relief carvings",
+    "wooden pews"
+   ]
+  },
+  {
+   "src": "church.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -40,
+    880
+   ],
+   "objects": [
+    "painted icons",
+    "painted icons",
+    "wooden lectern",
+    "carved cross",
+    "flower vases",
+    "prayer book stand",
+    "rope barrier"
+   ]
+  },
+  {
+   "src": "candles.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    260,
+    900
+   ],
+   "objects": [
+    "candle stand"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    400
+   ],
+   "objects": [
+    "carved pillars"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    200,
+    300,
+    900,
+    1400
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.45
+  },
+  {
+   "kind": "shafts",
+   "x": 540,
+   "angle": 0,
+   "count": 3,
+   "spread": 200,
+   "color": "#FFE8B8",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.3
+}
