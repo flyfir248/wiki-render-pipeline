@@ -71,7 +71,8 @@
   {
    "shot": "s07",
    "text": "59 SECONDS",
-   "color": "blue"
+   "color": "blue",
+   "y": 0.22
   }
  ],
  "shots": [
