@@ -207,8 +207,8 @@ if want('s06'):
     s.layer('bridge', m, 'MID', 0.7, (-110, 700))
     h = new_layer(300, 420, 'walker', krita=True)
     import figure2; from figure2 import grower2
-    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#3A4A2A', '#4E5A3A', '#6A7A4A', '#2A2A30', '#4A4A3A', None, 'seedling'
-    grower2(h, 150, 400, 360, np.random.default_rng(93)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', '#6A5038', 'grapes', 'grapes'
+    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#3A4A2A', '#4E5A3A', '#6A7A4A', '#2A2A30', '#4A4A3A', None, 'none'; figure2.OUTDOOR, figure2.HATWEAVE = True, False
+    grower2(h, 150, 400, 360, np.random.default_rng(93)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', '#6A5038', 'grapes', 'grapes'; figure2.OUTDOOR, figure2.HATWEAVE = False, True
     h.tag('ranger'); s.layer('ranger', h, 'HERO', 0.8, (120, 1200), bob=[1, 0.6])
     g = new_layer(1300, 500, 'fg'); crab_swarm(g, 0, 1300, 300, 500, 30, 40, 70, rng); g.tag('crabs, close'); g.tag('road grit'); s.layer('fg', g, 'FG', 1.3, (-120, 1560), blur=5)
     s.atmo = ATMO_RAIN; s.save()

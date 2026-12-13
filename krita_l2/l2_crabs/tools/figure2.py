@@ -141,7 +141,7 @@ def grower2(L, x, base, h, rng, line=True):
         for d in (-1, 1): L.poly(ell_pts(cx + d * u * 0.2, cy - u * 0.55, u * 0.22, u * 0.09, d * 0.5, 10), '#7AB848', grad=0.3, light=(0.6, -0.8))
     elif HOLD == 'wheat':   # a fistful of dead wheat
         for k in range(5): a = -1.2 + k * 0.15; L.stroke([(wr[0] + u * 0.3, wr[1]), (wr[0] + u * 0.3 + np.cos(a) * u * 1.4, wr[1] + np.sin(a) * u * 1.4)], '#A88A5A', u * 0.04, u * 0.02); L.poly(ell_pts(wr[0] + u * 0.3 + np.cos(a) * u * 1.5, wr[1] + np.sin(a) * u * 1.5, u * 0.2, u * 0.07, a, 8), '#9A7A4A')
-    if HOLD != 'pole': L.stroke([(wr[0] + u * 0.28, wr[1] + u * 0.05), (wr[0] + u * 0.55, wr[1] - u * 0.05)], SK, u * 0.09, u * 0.07)   # pinch over the stem
+    if HOLD not in ('pole', 'none'): L.stroke([(wr[0] + u * 0.28, wr[1] + u * 0.05), (wr[0] + u * 0.55, wr[1] - u * 0.05)], SK, u * 0.09, u * 0.07)   # pinch over the stem
     # ---------- neck, head (3/4), hat ----------
     hx, hy = P(0.25, 6.95)
     L.poly([(hx - u * 0.28, hy + u * 0.35), (hx + u * 0.25, hy + u * 0.4), (hx + u * 0.32, hy + u * 0.95), (hx - u * 0.3, hy + u * 0.95)], SK_S)
