@@ -1,0 +1,136 @@
+{
+ "name": "s11 Lower East Side",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.753,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.753,
+    540,
+    1000,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "city sky",
+    "brick tenements",
+    "iron fire escapes",
+    "shop awnings and painted signs",
+    "washing lines across the street",
+    "cobbled street"
+   ]
+  },
+  {
+   "src": "street.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1100
+   ],
+   "objects": [
+    "pushcart of apples and pears",
+    "pushcart of bread and pretzels",
+    "street crowd",
+    "ash can",
+    "gas lamp",
+    "puddle",
+    "horse-drawn wagon",
+    "crate of cabbages",
+    "pigeon"
+   ]
+  },
+  {
+   "src": "family.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    940
+   ],
+   "objects": [
+    "Annie and her children"
+   ]
+  },
+  {
+   "src": "family_b.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    940
+   ],
+   "objects": []
+  },
+  {
+   "src": "family_c.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    940
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1100
+   ],
+   "objects": [
+    "brick stoop, close",
+    "barrel of pickles, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#D8D0C0",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

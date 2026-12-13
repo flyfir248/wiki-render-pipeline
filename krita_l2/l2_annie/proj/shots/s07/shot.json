@@ -1,0 +1,140 @@
+{
+ "name": "s07 A $10 gold coin",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.816,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.816,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pine-boarded walls",
+    "exposed roof trusses",
+    "high arched windows",
+    "big wall clock",
+    "hanging flags",
+    "worn floorboards",
+    "iron railings dividing the lines"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1160
+   ],
+   "objects": [
+    "open ship manifest ledger",
+    "inkwell and pen",
+    "brass bell",
+    "inspector's desk",
+    "iron stove",
+    "filing cabinet",
+    "stamp and ink pad"
+   ]
+  },
+  {
+   "src": "ann0.png",
+   "frames": [
+    "ann0.png",
+    "ann1.png",
+    "ann2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    480
+   ],
+   "objects": [
+    "Annie"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.9264000000000001,
+     1
+    ],
+    [
+     2.21536,
+     0
+    ],
+    [
+     3.17856,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "desk edge, close",
+    "landing card"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4E0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "x": 760,
+   "angle": -10,
+   "count": 3,
+   "color": "#FFF8E8",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

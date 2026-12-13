@@ -1,0 +1,140 @@
+{
+ "name": "s06 Anthony and Philip",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.92,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.92,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "storm clouds",
+    "Atlantic swell with whitecaps",
+    "lifeboats",
+    "funnel",
+    "masts and rigging",
+    "coal smoke",
+    "steamship Nevada",
+    "gulls following the ship"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "deck.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1230
+   ],
+   "objects": [
+    "deck",
+    "rail",
+    "trunk",
+    "blanket roll",
+    "tin mug and bucket",
+    "bollard"
+   ]
+  },
+  {
+   "src": "bros0.png",
+   "frames": [
+    "bros0.png",
+    "bros1.png",
+    "bros2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -10,
+    620
+   ],
+   "objects": [
+    "Annie with her brothers"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.168,
+     1
+    ],
+    [
+     1.3432,
+     0
+    ],
+    [
+     2.044,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "wet deck planks, close",
+    "ship rail, close",
+    "steamer trunk, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F0F4",
+   "opacity": 0.4
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#8A94A0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
