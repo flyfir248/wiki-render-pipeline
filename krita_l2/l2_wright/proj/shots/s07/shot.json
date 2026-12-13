@@ -1,0 +1,139 @@
+{
+ "name": "s07 59 seconds",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.792,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    520,
+    980,
+    1.06
+   ],
+   [
+    3.792,
+    580,
+    940,
+    1.12
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "cold December sky",
+    "wind-torn clouds",
+    "sand dunes",
+    "wind ripples",
+    "flat sand",
+    "beach grass"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "wing.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": [
+    "lower wing muslin",
+    "spruce ribs",
+    "wing upright",
+    "wing upright",
+    "hip cradle",
+    "wing-warping wires",
+    "elevator lever",
+    "engine"
+   ]
+  },
+  {
+   "src": "wi0.png",
+   "frames": [
+    "wi0.png",
+    "wi1.png",
+    "wi2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    470
+   ],
+   "objects": [
+    "Wilbur Wright"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5168,
+     1
+    ],
+    [
+     1.74432,
+     0
+    ],
+    [
+     2.50272,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "upright, close",
+    "wind, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    900,
+    1080,
+    1920
+   ],
+   "color": "#EEE2C4",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 380,
+   "color": "#DCE2E8",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

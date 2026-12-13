@@ -1,0 +1,125 @@
+{
+ "name": "s02 Twelve seconds",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.165,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.165,
+    540,
+    960,
+    1.084
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "cold December sky",
+    "wind-torn clouds",
+    "sand dunes",
+    "wind ripples",
+    "flat sand",
+    "beach grass"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "flyer.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "the 1903 Wright Flyer"
+   ],
+   "path": [
+    [
+     0,
+     -150,
+     720
+    ],
+    [
+     2.165,
+     -60,
+     690
+    ]
+   ]
+  },
+  {
+   "src": "stopwatch.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "stopwatch at 12 seconds",
+    "watch chain",
+    "wind streaks",
+    "dune lip",
+    "blowing sand",
+    "cold glare"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "dune grass, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    900,
+    1080,
+    1920
+   ],
+   "color": "#EEE2C4",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 380,
+   "color": "#DCE2E8",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
