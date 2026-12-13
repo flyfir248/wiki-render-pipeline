@@ -22,6 +22,8 @@ CAST = {
                   top='#2E5A3A', top2='#C8B060', top_kind='fleece', lips='#C46A60', blush='#F0907A', hat_kind='beanie', hat_col='#C9502C'),
     'researcher': dict(skin='#B87A52', hair='#2A1A12', hair_hi='#5A3A26', iris='#4A2E1E', female=True, long_hair=False, bun=True, age=32,
                        top='#7AAAC4', top2='#3A5A6A', top_kind='uniform', lips='#A85048', blush='#D8806A', hat_kind='campaign', hat_col='#D8C8A0'),
+    'ciranger': dict(skin='#A86E48', hair='#1A1410', hair_hi='#3A2E26', iris='#2A1A10', female=False, long_hair=False, age=38,
+                     top='#6A7A4A', top2='#3A4A2A', top_kind='uniform', lips='#9A5A48', blush='#C87A5A', stubble=True, hat_kind='campaign', hat_col='#4E5A3A'),
     'grower': dict(skin='#C68A60', hair='#3A2A20', hair_hi='#6A5040', iris='#4A3020', female=False, long_hair=False, age=45,
                    top='#EFE6D4', top2='#2E2E3C', top_kind='waistcoat', lips='#9A5A48', blush='#D07A5A', moustache=True, hat='#E0C98E', stubble=True),
 }

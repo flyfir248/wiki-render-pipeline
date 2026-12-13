@@ -89,8 +89,8 @@ if want('s04'): aerial_shot('s04', '600 m', cam('push', D['s04'], 1.2), scale_ba
 if want('s10'): aerial_shot('s10', 'Loop', [[0, 540, 1030, 1.1], [D['s10'], 540, 1000, 1.0]])
 
 def walker(L, x, base, h):
-    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#3A5A6A', '#D8C8A0', '#7AAAC4', '#2A2A30', '#8A7A60', None, 'seedling'
-    grower2(L, x, base, h, np.random.default_rng(71)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', '#6A5038', 'grapes', 'grapes'
+    figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#3A5A6A', '#D8C8A0', '#7AAAC4', '#2A2A30', '#8A7A60', None, 'none'; figure2.OUTDOOR, figure2.HATWEAVE = True, False
+    grower2(L, x, base, h, np.random.default_rng(71)); figure2.VEST, figure2.HAT, figure2.SHIRT, figure2.SASH, figure2.CORD, figure2.BASKET, figure2.HOLD = '#2E2E3C', '#E0C98E', '#EFE6D4', '#B02A26', '#6A5038', 'grapes', 'grapes'; figure2.OUTDOOR, figure2.HATWEAVE = False, True
 
 if want('s02') or want('s03'):
     for sid in ('s02', 's03'):

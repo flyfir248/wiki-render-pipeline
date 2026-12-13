@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 SPEC = os.path.abspath(sys.argv[1]); STEP = sys.argv[2]; ONLY = sys.argv[3:]
-S = json.load(open(SPEC)); P = os.path.dirname(SPEC)
+S = json.load(open(SPEC, encoding='utf-8')); P = os.path.dirname(SPEC)
 FW, FH, FPS = 1080, 1920, 24
 PAINTER = os.environ.get('K2D_PAINTER', r'D:\BlenderWorkspace\04_PIPELINES\krita2d\paint_scene.py')
 KOKORO = os.environ.get('KOKORO_DIR', r'D:\BlenderWorkspace\09_CACHE\kokoro')
