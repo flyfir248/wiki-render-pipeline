@@ -1,0 +1,121 @@
+{
+ "project": "proj-tilly-b2d",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "hook": [
+  "SHE SAVED",
+  "A WHOLE BEACH"
+ ],
+ "dramatized": [
+  "s01",
+  "s02",
+  "s03",
+  "s04",
+  "s05",
+  "s06",
+  "s07",
+  "s08",
+  "s09",
+  "s10"
+ ],
+ "lines": [
+  {
+   "say": "In 2004, ten-year-old Tilly Smith was on a family holiday in Thailand.",
+   "show": "In 2004, 10-year-old Tilly Smith was on a family holiday in Thailand.",
+   "gap": 0.3
+  },
+  {
+   "say": "Two weeks earlier, she had learned about tsunamis in a geography lesson.",
+   "gap": 0.4
+  },
+  {
+   "say": "On the beach, she saw the sea pull far back, and start to froth.",
+   "gap": 0.4
+  },
+  {
+   "say": "She recognised the warning signs, and told her parents.",
+   "gap": 0.3
+  },
+  {
+   "say": "They alerted the hotel staff, and the beach was cleared.",
+   "gap": 0.4
+  },
+  {
+   "say": "Around a hundred people were saved.",
+   "gap": 0.5
+  },
+  {
+   "say": "Because one girl remembered her lesson."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "2 WEEKS",
+   "y": 0.22
+  },
+  {
+   "shot": "s08",
+   "text": "~100 PEOPLE",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 1,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "share": 0.7,
+   "size": "medium"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "wide"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}
