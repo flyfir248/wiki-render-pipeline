@@ -1,0 +1,179 @@
+{
+ "name": "s08 Missed it",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.862,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    480.0,
+    960,
+    1.0
+   ],
+   [
+    1.862,
+    600.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corridor walls",
+    "fluorescent lights",
+    "notice board",
+    "framed photos of past keepers",
+    "terrazzo floor",
+    "office door"
+   ]
+  },
+  {
+   "src": "hall.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1180
+   ],
+   "objects": [
+    "bin",
+    "filing cabinet",
+    "step stool",
+    "pot plant",
+    "exit sign",
+    "box of drop records",
+    "noticeboard clock",
+    "floor mat"
+   ]
+  },
+  {
+   "src": "cab0.png",
+   "frames": [
+    "cab0.png",
+    "cab1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    480,
+    900
+   ],
+   "objects": [
+    "the eighth drop falls"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1172,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "walk0.png",
+   "frames": [
+    "walk0.png",
+    "walk1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    240,
+    900
+   ],
+   "objects": [
+    "the keeper walking away"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     240,
+     900
+    ],
+    [
+     1.862,
+     -140,
+     910
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "doorframe, close",
+    "open door, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#E8ECF0",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
