@@ -1,0 +1,140 @@
+{
+ "name": "s08 The nursery",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.896,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.12
+   ],
+   [
+    3.896,
+    540,
+    920,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "golden light",
+    "hazy sky",
+    "Rift Valley escarpment",
+    "Ol Doinyo Lengai volcano",
+    "red lake",
+    "soda swirls",
+    "distant shoreline",
+    "salt crust",
+    "white trona crust",
+    "flamingo multitudes",
+    "golden sky",
+    "salt flats"
+   ]
+  },
+  {
+   "src": "nests.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "salt flat",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "eggs",
+    "grey chicks",
+    "chick cr\u00e8che",
+    "adult flamingos",
+    "feathers",
+    "footprints"
+   ]
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    360,
+    820
+   ],
+   "objects": [
+    "flamingo chick"
+   ],
+   "blinks": [
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1250
+   ],
+   "objects": [
+    "flamingo bodies",
+    "salt slab",
+    "dead reeds",
+    "dead reed"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#F8C890",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,118 @@
+{
+ "name": "s04 Sixty degrees",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.232,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    980,
+    1.0
+   ],
+   [
+    2.232,
+    540,
+    940,
+    1.09
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "white-hot sky",
+    "hazy sky",
+    "Rift Valley escarpment",
+    "Ol Doinyo Lengai volcano",
+    "red lake",
+    "soda swirls",
+    "distant shoreline",
+    "salt crust",
+    "white trona crust",
+    "heat shimmer",
+    "red shallows"
+   ]
+  },
+  {
+   "src": "shallows.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    1150
+   ],
+   "objects": [
+    "mud pockets",
+    "salt plates",
+    "dead reeds",
+    "bleached log",
+    "pale pebbles",
+    "rocks",
+    "crusted pools"
+   ]
+  },
+  {
+   "src": "probe.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    360,
+    560
+   ],
+   "objects": [
+    "field thermometer"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1300
+   ],
+   "objects": [
+    "thorn branch"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 420,
+   "color": "#FFF0E0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFF0E0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

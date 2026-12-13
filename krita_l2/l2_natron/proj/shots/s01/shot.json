@@ -1,0 +1,121 @@
+{
+ "name": "s01 A bird turned to stone",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.845,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    900,
+    1.14
+   ],
+   [
+    2.845,
+    540,
+    960,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "hazy sky",
+    "Rift Valley escarpment",
+    "Ol Doinyo Lengai volcano",
+    "red lake",
+    "soda swirls",
+    "distant shoreline",
+    "salt crust",
+    "white trona crust"
+   ]
+  },
+  {
+   "src": "shore.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1050
+   ],
+   "objects": [
+    "salt crust plates",
+    "cracked soda mud",
+    "dead reeds",
+    "dead reeds",
+    "pale pebbles",
+    "crusted stones",
+    "salt pillars",
+    "salt pillars",
+    "bleached branch",
+    "red pools"
+   ]
+  },
+  {
+   "src": "bird.png",
+   "layer": "HERO",
+   "depth": 0.95,
+   "pos": [
+    300,
+    780
+   ],
+   "objects": [
+    "calcified bird statue"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1300
+   ],
+   "objects": [
+    "salt slab",
+    "dead reeds",
+    "dead reed"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 320,
+   "color": "#F4D6C0",
+   "opacity": 0.28
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFE6D0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": -0.01
+ },
+ "vignette": 0.25
+}

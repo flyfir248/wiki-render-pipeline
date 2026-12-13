@@ -1,0 +1,129 @@
+{
+ "name": "s06 The statues",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.771,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    500,
+    960,
+    1.04
+   ],
+   [
+    4.771,
+    580,
+    960,
+    1.04
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "hazy sky",
+    "Rift Valley escarpment",
+    "red lake",
+    "soda swirls",
+    "distant shoreline",
+    "salt crust",
+    "white trona crust",
+    "stone ledge",
+    "overcast sky",
+    "dead reeds"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "ledge.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    820
+   ],
+   "objects": [
+    "mineral crusts",
+    "calcified bat",
+    "calcified swallow",
+    "crusted dove",
+    "bleached branch",
+    "bleached branch",
+    "dead twigs"
+   ]
+  },
+  {
+   "src": "eagle.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    300,
+    520
+   ],
+   "objects": [
+    "calcified fish eagle"
+   ]
+  },
+  {
+   "src": "eagle_b.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    300,
+    520
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1300
+   ],
+   "objects": [
+    "dark stone",
+    "dead reeds"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 300,
+   "color": "#E4DCD4",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    100,
+    600,
+    1000,
+    1500
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
