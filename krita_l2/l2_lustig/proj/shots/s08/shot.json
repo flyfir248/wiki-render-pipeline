@@ -1,0 +1,138 @@
+{
+ "name": "s08 Too embarrassed",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.854,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.854,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "office wall",
+    "scrap metal piles",
+    "rusted girders",
+    "window onto the scrap yard",
+    "Poisson et Cie sign",
+    "filing cabinet"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1250
+   ],
+   "objects": [
+    "oak desk",
+    "ledger",
+    "candlestick telephone",
+    "ashtray",
+    "brass scales",
+    "empty envelope"
+   ]
+  },
+  {
+   "src": "poi0.png",
+   "frames": [
+    "poi0.png",
+    "poi1.png",
+    "poi2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    480
+   ],
+   "objects": [
+    "Poisson"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1416000000000002,
+     1
+    ],
+    [
+     1.31284,
+     0
+    ],
+    [
+     1.8836400000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "desk edge, close",
+    "receipt"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.32
+  },
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": 10,
+   "count": 3,
+   "color": "#FFF4E0",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

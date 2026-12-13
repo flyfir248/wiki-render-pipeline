@@ -1,0 +1,197 @@
+{
+ "name": "s10 The police were told",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.07,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.07,
+    520,
+    940,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "night sky with stars",
+    "Paris rooftops",
+    "chimney pots",
+    "Eiffel Tower",
+    "puddled-iron lattice",
+    "Paris rooftops",
+    "chimney pots",
+    "cobbled street"
+   ]
+  },
+  {
+   "src": "street.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    820
+   ],
+   "objects": [
+    "cafe front",
+    "Haussmann building",
+    "wrought-iron balconies",
+    "striped cafe awning",
+    "boulangerie",
+    "Haussmann building",
+    "wrought-iron balconies",
+    "striped cafe awning",
+    "Morris column with posters",
+    "Paris street lamp",
+    "Paris street lamp",
+    "1920s motor car",
+    "bistro table and chairs",
+    "bistro table and chairs",
+    "puddles",
+    "potted bay tree"
+   ]
+  },
+  {
+   "src": "cops0.png",
+   "frames": [
+    "cops0.png",
+    "cops1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    0,
+    940
+   ],
+   "objects": [
+    "gendarmes chasing Lustig"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.32,
+     1
+    ],
+    [
+     0.64,
+     0
+    ],
+    [
+     0.96,
+     1
+    ],
+    [
+     1.28,
+     0
+    ],
+    [
+     1.6,
+     1
+    ],
+    [
+     1.92,
+     0
+    ],
+    [
+     2.24,
+     1
+    ],
+    [
+     2.56,
+     0
+    ],
+    [
+     2.88,
+     1
+    ],
+    [
+     3.2,
+     0
+    ],
+    [
+     3.52,
+     1
+    ],
+    [
+     3.84,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     940
+    ],
+    [
+     4.07,
+     -60,
+     940
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    40,
+    1000
+   ],
+   "objects": [
+    "Paris street lamp",
+    "lamp post, close",
+    "wet cobbles, close",
+    "kerb in shadow, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 320,
+   "color": "#3A4A7A",
+   "opacity": 0.3
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

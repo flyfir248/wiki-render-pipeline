@@ -1,0 +1,174 @@
+{
+ "name": "s03 Hotel de Crillon",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.244,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    468.0,
+    960,
+    1.0
+   ],
+   [
+    3.244,
+    612.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pearl Paris sky",
+    "soft clouds",
+    "Haussmann building",
+    "wrought-iron balconies",
+    "Haussmann building",
+    "wrought-iron balconies",
+    "Haussmann building",
+    "wrought-iron balconies",
+    "Crillon colonnade",
+    "tricolour flags",
+    "Luxor obelisk, Place de la Concorde",
+    "Concorde fountain",
+    "Place de la Concorde"
+   ]
+  },
+  {
+   "src": "place.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "1920s motor car",
+    "1920s motor car",
+    "Paris street lamp",
+    "Paris street lamp",
+    "Paris street lamp",
+    "red carpet at the door",
+    "glass canopy",
+    "brass stanchions",
+    "luggage trolley"
+   ]
+  },
+  {
+   "src": "arr0.png",
+   "frames": [
+    "arr0.png",
+    "arr1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    0,
+    920
+   ],
+   "objects": [
+    "scrap dealers arriving"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.52,
+     0
+    ],
+    [
+     2.94,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     -20,
+     920
+    ],
+    [
+     3.244,
+     120,
+     910
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1100
+   ],
+   "objects": [
+    "Paris street lamp",
+    "clipped hedge, close",
+    "lamp post, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    700,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 320,
+   "color": "#E8DCD0",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

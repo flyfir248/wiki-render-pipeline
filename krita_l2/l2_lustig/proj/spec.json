@@ -1,0 +1,129 @@
+{
+ "project": "proj-lustig-v2",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "HE SOLD THE",
+  "EIFFEL TOWER"
+ ],
+ "dramatized": [
+  "s02",
+  "s04",
+  "s05",
+  "s06",
+  "s07",
+  "s08",
+  "s09"
+ ],
+ "lines": [
+  {
+   "say": "In 1925, con man Victor Lustig read that the Eiffel Tower needed costly repairs.",
+   "gap": 0.3
+  },
+  {
+   "say": "Posing as a government official, he invited scrap metal dealers to a secret meeting at a grand Paris hotel.",
+   "gap": 0.3
+  },
+  {
+   "say": "He told them the tower would be pulled down, and sold for scrap.",
+   "gap": 0.4
+  },
+  {
+   "say": "One dealer, Andr\u00e9 Poisson, paid up, and Lustig left town with the money.",
+   "gap": 0.3
+  },
+  {
+   "say": "Poisson was too embarrassed to go to the police.",
+   "gap": 0.4
+  },
+  {
+   "say": "So, the story goes, Lustig came back and tried to sell it again.",
+   "gap": 0.4
+  },
+  {
+   "say": "This time the police were told. He escaped, but ended up in Alcatraz years later."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1925",
+   "y": 0.36
+  },
+  {
+   "shot": "s05",
+   "text": "FOR SCRAP",
+   "y": 0.2
+  },
+  {
+   "shot": "s09",
+   "text": "TWICE",
+   "y": 0.2
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "share": 0.9,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 1,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 3,
+   "share": 0.8,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 1.3,
+   "size": "wide"
+  },
+  {
+   "id": "s11",
+   "line": 6,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}

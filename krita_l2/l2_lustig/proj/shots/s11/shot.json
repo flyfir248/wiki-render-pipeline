@@ -1,0 +1,111 @@
+{
+ "name": "s11 Alcatraz",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.565,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.565,
+    540,
+    940,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pearl Paris sky",
+    "soft clouds",
+    "low sun",
+    "San Francisco Bay",
+    "Golden Gate in the haze",
+    "cellhouse",
+    "water tower",
+    "lighthouse",
+    "Alcatraz island"
+   ]
+  },
+  {
+   "src": "bay.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1120
+   ],
+   "objects": [
+    "sailboats",
+    "patrol boat",
+    "wave glints",
+    "gull on the water",
+    "buoy",
+    "harbour marker",
+    "mist over the bay",
+    "wooden jetty"
+   ]
+  },
+  {
+   "src": "launch.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    1080
+   ],
+   "objects": [
+    "Lustig on the prison launch"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1240
+   ],
+   "objects": [
+    "shore rocks, close",
+    "barbed-wire fence, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#C8A0A8",
+   "opacity": 0.28
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}
