@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "explosion",
+  "query": "explosion",
+  "source": "sketchfab",
+  "uid": "sketchfab:be45bff647324db5b12fec5f5556a621",
+  "title": "Explosion as Solid",
+  "author": "saeed khalili",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-be45bff647324db5b12fec5f5556a621",
+  "checked": "vision",
+  "triangles": 42480,
+  "bytes": 1619312,
+  "size": [
+    12.6516,
+    12.4534,
+    12.6801
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "intense blast, expanding shockwave",
+  "added": "2026-12-14T14:22:58+00:00"
+}
