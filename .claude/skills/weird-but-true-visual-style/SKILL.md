@@ -1,13 +1,13 @@
 ---
 name: weird-but-true-visual-style
-description: Apply the permanent Weird But True visual identity (bright cinematic low-poly 3D documentary, plus the Painted Diorama profile of 2D stickman characters in painted 3D sets) when designing, modelling, animating, lighting, rendering, reviewing or packaging any channel scene, Short, long video or thumbnail in Three.js or Blender. Read before building or QC-ing any shot.
+description: Apply the permanent Weird But True visual identity (bright cinematic low-poly 3D documentary, the Painted Diorama profile of 2D stickman characters in painted 3D sets, and the Pixel Chronicle profile of retro pixel art) when designing, modelling, animating, lighting, rendering, reviewing or packaging any channel scene, Short, long video or thumbnail in Three.js, Blender or the pixel kit. Read before building or QC-ing any shot.
 ---
 
 # Weird But True — Visual Style Skill
 
-Version 1.3 (3 Dec 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
+Version 1.4 (15 Dec 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
 check, adds Shorts, a pinned palette, thumbnails, a render budget, a colour-blind rule and a growing mistakes list;
-v1.3 adds the Painted Diorama profile (section 19).
+v1.3 adds the Painted Diorama profile (section 19); v1.4 adds the Pixel Chronicle profile (section 20).
 Where a number and an adjective disagree, the number wins. Where narrative truth and "bright" disagree, truth wins
 and the scene uses the sombre profile (section 4.3).
 
@@ -18,14 +18,15 @@ and the scene uses the sombre profile (section 4.3).
 **Rule zero: rich environments.** Section 3A is mandatory and outranks every other style rule except narrative truth.
 No scene is built without a written dressing plan, and no scene is approved until the density gate passes.
 
-**How to use it.** Before building: read sections 1-10 and 3A, section 19 for a Painted Diorama video, and the mistakes list (section 17). Before rendering: run the
+**How to use it.** Before building: read sections 1-10 and 3A, section 19 for a Painted Diorama video, section 20 for a Pixel Chronicle video, and the mistakes list (section 17). Before rendering: run the
 browser preview and `scripts/wbt_frame_qc.py` (section 14). After a review: put every repeated note into section 17
 and fix the skill, not only the video (section 18).
 
 **Profiles.** Every shot uses one look profile, named in its shot plan: **Low-Poly Documentary** (the default,
-sections 1-18) or **Painted Diorama** (section 19: flat 2D "Ink Folk" characters inside faceted 3D sets with
-painted textures). Section 19 replaces only the rules it names; everything else, including 3A, the palette, the
-exposure numbers, the Shorts rules and the QC gates, applies to both. Never mix profiles inside one video.
+sections 1-18), **Painted Diorama** (section 19: flat 2D "Ink Folk" characters inside faceted 3D sets with
+painted textures) or **Pixel Chronicle** (section 20: retro pixel art drawn in code, for 2D videos). Sections 19 and
+20 replace only the rules they name; everything else, including 3A, the palette, the exposure numbers, the Shorts
+rules and the QC gates, applies to all three. Never mix profiles inside one video.
 
 ## 1. Creative direction
 
@@ -460,6 +461,8 @@ Add a row whenever a note repeats (section 18). Counts come from `05_REFERENCES\
 | M-27 | Style test round 2: the high wide shot lost contrast (luma std 39) with soft fill on pale stone | On wides over pale ground, drop fill to ≤ 0.3 of the key and raise the key so shadows draw the shapes |
 | M-28 | Style test rounds 1-2: environments read as a character, a floor and a few isolated objects; the winter plaza was a blank white field (largest empty patch 21%) | Section 3A: dressing plan, five layers, per-layer counts and the empty-space gate; on snow add tracks, a shovelled path, piles, paw prints |
 | M-29 | Style test round 3: the new path check found walkers passing through planters, a lamp, a cart, ticket gates and a timetable, and vanishing into the back wall | Run the path check every render; move props or reroute; exits go through an opening |
+| M-30 | Pixel test (15 Dec): the first wide had 16% empty space in a flat sunset band and a bare road; the night woods shot had mean luma 71 | Section 20.6: grit, cracks, tyre tracks and a puddle on roads; cloud bands in every sky third; woods after dark are graded blue hour (luma ≥ 105), with the glow and torch beams as the brightest values |
+| M-31 | Pixel test (15 Dec): the landing smoke column sat behind a foreground telephone pole and its wires, so the payoff of the shot was hidden | Plan the hero's landing or end mark first, then place foreground pieces so they never cross it (check the last 2 s, not only frame 1) |
 | M-24 | (Known 3D failure modes) billboard trees and people turning with the camera; people walking through furniture | No sprites for solid objects (sprites only for smoke, sparks, mist); walker paths clear set pieces by 0.3 m |
 
 ## 18. Learning loop
@@ -556,7 +559,87 @@ Same gates as section 14 (exposure, density, empty space, paths). Add to the hum
 turning with the camera, line width readable at phone size, paper border intact against dark backgrounds, every
 hero accent present and consistent between shots.
 
+
+## 20. Pixel Chronicle profile (retro pixel art, 2D)
+
+A playful, crafted pixel-art world for odd true stories: a 16-bit-era look drawn entirely in code from the pinned
+palette, with the same density, colour and exposure discipline as the 3D profiles. It must read as this channel's own
+pixel world, never as a named game: no characters, tiles, UI, fonts or palettes taken from an existing game. Built
+with the pixel kit in the FacelessYT repo (`fyt/pixel/`), CPU only, about 1 s of compute per 3 s of film, so it is
+the lightest render on the laptop (section 13 heat rules still apply: one job at a time).
+
+**Replaces:** section 3 (geometry and modelling), section 6 (materials), section 7's lens and move numbers, section
+9's 3D character kit and walk numbers, section 12 (engine use), section 10's caption look. **Keeps:** everything
+else, including 3A, the palettes (4.2, 4.3), the colour-blind rule, exposure numbers, Shorts safe zones and timing,
+storytelling numbers and all QC gates. M-24's "no sprites for solid objects" applies to the 3D profiles only.
+
+**When to use it.** Odd, light or mysterious stories that read in one picture (strange events, failed plans, odd
+animals, unexplained signals). Deaths and disasters only with the sombre palette and only when the story is told
+through places and consequences, never bodies (section 10 still applies); if that cannot be done, use a 3D profile.
+Run pixel videos as a named series so the feed knows what to expect.
+
+### 20.1 Canvas and pixel grid
+- Native canvas: Shorts 180 x 320, long-form 320 x 180. Upscale 6x with nearest-neighbour only to 1080 x 1920 or
+  1920 x 1080. Never smooth, blur, rotate or scale a sprite; never a sub-pixel position (round every coordinate).
+- One pixel size per frame: text, sprites and sets all sit on the same native grid. No mixed-resolution art.
+- Encode H.264 CRF ≤ 16, yuv420p, 24 fps; the 6x factor keeps chroma blocks inside each big pixel.
+
+### 20.2 Palette and light
+- Colours come from 4.2 (or 4.3) plus at most one darker and one lighter step per family (ramps); 48 colours
+  at most per video. Name the 3-5 families in the shot plan as usual.
+- No smooth gradients. Skies, glows, light shafts and torch beams are 4 x 4 ordered (Bayer) dither between two palette
+  colours whose luma differs by at least 12 (closer pairs read as flat to the empty-space gate and to the eye).
+- Light is painted, not simulated: a lit side one ramp step up, a shadow side one step down, cast shadows as a 1-2 px
+  darker band on the ground. Lit windows use a warm window yellow (`#FFE08A`); `#FFD23F` stays for the one evidence
+  object per shot.
+- Night is blue hour (sky `#3A4D78` → `#6E8496` → `#8C9CC0`), never black; mean luma ≥ 105 still applies (M-30).
+
+### 20.3 Sprites and characters
+- Every moving sprite (people, animals, vehicles, hero props) has a 1 px selective outline in `#1E2130`; scenery has
+  none. Build sprites on their own layer and outline the layer, so overlapping sprites outline as one shape.
+- Heights: 13-20 px people in wides, 40-50 px for a hero in a medium shot, 80-120 px for a close-up head and
+  shoulders. A 1 px eye, a head of at least 3 x 3 px and one accent colour must read at 1x.
+- Every person differs from the others by hat, hair, shirt colour or height; skin tones from 4.2 chosen by who the
+  people were. Recurring characters get a registered sprite sheet like section 9's table.
+- Uniforms, vehicles and buildings are period-correct in silhouette and colour (natural colour may be added, as
+  with olive for an Army truck), but stylised; never a logo or a real person's likeness.
+
+### 20.4 Animation and camera
+- Drawn on twos: 12 drawings per second, each held for 2 frames at 24 fps. Particles may also run at 12.
+- Walk: 4 drawings, 0.8-1.3 px per drawing in wides. Pointing, looking up and turning are instant pose swaps,
+  changed on the first drawing after the motivating event. No character fully still for more than 1.5 s (an arm, a
+  head turn, breath, a blink).
+- Something moves in the subject band by 0.5 s; a new visual event every 3 s (section 8).
+- Camera: parallax trucks and tilts by whole pixels only. Per shot: background 3-6 px, midground about 12 px,
+  foreground 10-26 px. No rotation, no zoom (cut to a closer shot instead; the closer shot is drawn at the same
+  pixel size, not magnified). Shake on impacts: whole-pixel offsets of 1-2 px for ≤ 0.3 s.
+- Transitions: hard cuts, or a 6-drawing dither dissolve (a Bayer threshold sweep). No cross-fade blending.
+
+### 20.5 Text, captions and thumbnails
+- Hook, dates and labels: Press Start 2P at 8 px native; captions: Silkscreen at 8 px native (both SIL Open Font
+  License; keep the licence file with the fonts). Text is drawn with anti-aliasing off on the native grid, with a
+  1 px outline and a 1 px drop shadow in `#1E2130`. Digits always in Press Start 2P (Silkscreen digits misread at 1x).
+- Captions sit in a `#1E2130` box inside section 8's caption band; at most 2 lines of 26 characters. The hook's key
+  word goes in signal yellow.
+- Thumbnails: the frame-1 scene redrawn at the same pixel size with the hero filling 30-45% of the height and 2-3
+  words of thumbnail text in Press Start 2P (section 11 otherwise).
+
+### 20.6 Density in pixel sets
+3A applies unchanged: write the five-layer dressing plan in the shot file before drawing, and meet the per-layer
+counts. Pixel-specific fixes for empty space, in order: ground texture (grit, cracks, tyre tracks, puddles, leaf
+litter as 1-2 px marks), props along the edges, cloud bands across each third of the sky, background windows and
+rooftops, motion (smoke, birds, leaves, traffic). Plan the end mark of every hero action first and keep foreground
+pieces off it for the whole shot (M-31).
+
+### 20.7 QC
+Run `scripts/wbt_frame_qc.py frames <clip> --profile short|long` on the encoded clip (same gates as section 14).
+Add to the human review: every edge is hard (no smoothing anywhere), one pixel size per frame, outlines on every
+sprite, no text below 8 px native, no look borrowed from a named game, and the hero's end mark visible.
+
 ## Changelog
+- 1.4 (15 Dec 2026): Pixel Chronicle profile (section 20): retro pixel art drawn in code at 180 x 320 / 320 x 180
+  native, 6x nearest-neighbour upscale, pinned palette with ramps and Bayer dither, outlined sprites, animation on
+  twos, whole-pixel parallax, dither dissolves, Press Start 2P and Silkscreen text; M-30, M-31 from the first test.
 - 1.3 (3 Dec 2026): Painted Diorama profile (section 19): 2D Ink Folk characters in faceted 3D sets with painted
   gouache textures (Krita tiles or procedural), locked-per-shot character cards, 15 fps acting, paper captions,
   ink-stroke wipe, nine-step script machine; profiles named in the intro.
