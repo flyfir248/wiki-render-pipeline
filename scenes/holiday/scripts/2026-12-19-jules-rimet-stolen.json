@@ -1,0 +1,64 @@
+{
+  "core_message": "The Jules Rimet Trophy, the original World Cup, was stolen twice: in 1966 a dog named Pickles found it under a hedge, but after the 1983 theft from Brazil's football headquarters it was never seen again.",
+  "mood": "curious",
+  "title": "The World Cup That Was Stolen Twice",
+  "description": "On 19 December 1983 the Jules Rimet Trophy, the original World Cup, was stolen from the headquarters of the Brazilian Football Confederation in Rio de Janeiro. It sat in a cabinet with a bullet-proof glass front, but the thieves forced open the cabinet's wooden back with a crowbar. Brazil had kept the trophy for good after winning its third World Cup in 1970. It had been stolen once before: on 20 March 1966 it was taken from an exhibition at Westminster Central Hall in London, and seven days later a collie named Pickles found it wrapped in newspaper under a garden hedge in Beulah Hill, south London. After 1983 four men were convicted, but the trophy was never recovered and is widely believed to have been melted down.\n\nSources: Wikipedia, FIFA World Cup Trophy.\n\nAnimated 3D illustration made with Three.js; places, objects, people and the dog are stylised reconstructions, not archival footage.",
+  "tags": [
+    "world cup",
+    "jules rimet trophy",
+    "football history",
+    "brazil",
+    "pickles the dog",
+    "heist",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "STOLEN TWICE",
+  "thumbnail_kicker": "Rio, 1983",
+  "thumbnail_query": "jules rimet trophy",
+  "comment_question": "Do you think it still exists somewhere?",
+  "series": "On This Day",
+  "blender": "jules-rimet-stolen",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "R01",
+      "narration": "The original World Cup trophy was stolen twice. The second time, it vanished for good.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "R05",
+      "narration": "In 1966 it was taken from an exhibition in London. A week later, a dog named Pickles sniffed it out under a garden hedge, wrapped in newspaper.",
+      "purpose": "the first theft"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "R02",
+      "narration": "In 1970 Brazil won its third World Cup, and the rules said the trophy was theirs to keep.",
+      "purpose": "kept for good"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "R03",
+      "narration": "It went on show in Rio, behind bullet-proof glass.",
+      "purpose": "behind glass"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "R04",
+      "narration": "But on the nineteenth of December 1983, thieves broke in at night and simply prised off the cabinet's wooden back.",
+      "purpose": "the theft"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "R06",
+      "narration": "Four men were convicted. The trophy was never found, and many believe it was melted down.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy"
+  ]
+}

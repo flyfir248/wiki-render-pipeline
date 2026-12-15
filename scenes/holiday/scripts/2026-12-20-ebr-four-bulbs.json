@@ -1,0 +1,65 @@
+{
+  "core_message": "At 1:50 p.m. on 20 December 1951, the experimental reactor EBR-I in the Idaho desert made enough electricity to light four 200-watt bulbs, one of the first times nuclear power made usable electricity; the crew chalked their names on the wall, and the names are still there.",
+  "mood": "curious",
+  "title": "The Reactor That Lit Four Light Bulbs",
+  "description": "At 1:50 p.m. on 20 December 1951, Experimental Breeder Reactor I, in the desert about 18 miles south-east of Arco, Idaho, made enough electricity to light four 200-watt light bulbs. It was one of the world's first nuclear reactors to make electricity (an earlier reactor at Oak Ridge had made a little in 1948). The staff who were there wrote their names in chalk on the wall next to the generator, and visitors can still see them. EBR-I was also the world's first breeder reactor, built to show a reactor could make new fuel as it ran. It was shut down in 1964 and is now a National Historic Landmark and a summer museum.\n\nSources: Wikipedia, Experimental Breeder Reactor I; American Nuclear Society, Experimental Breeder Reactor I: a retrospective.\n\nAnimated 3D illustration made with Three.js; places, objects and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "nuclear power",
+    "EBR-I",
+    "Idaho",
+    "science history",
+    "electricity",
+    "light bulb",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "JUST 4 BULBS",
+  "thumbnail_kicker": "Idaho, 1951",
+  "thumbnail_query": "EBR-I four light bulbs 1951",
+  "comment_question": "Would you have signed the wall too?",
+  "series": "On This Day",
+  "blender": "ebr-four-bulbs",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "E01",
+      "narration": "One of the first jobs nuclear power ever did was tiny. It lit four light bulbs.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "E02",
+      "narration": "This was Experimental Breeder Reactor One, out in the Idaho desert near the town of Arco.",
+      "purpose": "the place"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "E03",
+      "narration": "At 1:50 in the afternoon on the twentieth of December 1951, the team sent its electricity through a generator, and four 200-watt bulbs glowed.",
+      "purpose": "the switch"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "E04",
+      "narration": "So the crew picked up chalk and wrote their names on the wall next to the generator.",
+      "purpose": "the chalk"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "E05",
+      "narration": "Those chalk names are still there today, and visitors can go and see them.",
+      "purpose": "still there"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "E06",
+      "narration": "The building is now a museum, and a National Historic Landmark.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+    "https://www.ans.org/news/article-2172/experimental-breeder-reactor-i-a-retrospective"
+  ]
+}

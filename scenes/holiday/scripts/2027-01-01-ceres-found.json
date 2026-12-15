@@ -1,0 +1,66 @@
+{
+  "core_message": "On 1 January 1801 the priest-astronomer Giuseppe Piazzi spotted a 'star' that moved, lost it in the Sun's glare after six weeks, and it was found again a year later only because a 24-year-old Carl Friedrich Gauss invented a new way to calculate its orbit. That lost object was Ceres.",
+  "mood": "curious",
+  "title": "The Planet That Got Lost",
+  "description": "On the night of 1 January 1801, Giuseppe Piazzi, a Catholic priest working at the Palermo Observatory in Sicily, was checking star positions when he noticed a faint object that shifted from night to night. He tracked it 24 times, the last on 11 February 1801, when illness interrupted his work. By then it was moving toward the Sun's glare, and it disappeared from view. Nobody knew where it would reappear. Carl Friedrich Gauss, then 24, developed a new method to work out its orbit from only a few observations and predicted where to look. On 31 December 1801, Franz Xaver von Zach and Heinrich Olbers found it close to the predicted position. Piazzi named it Ceres, after the Roman goddess of agriculture, who is linked to Sicily. Ceres was counted as a planet for about half a century, and in 2006 it was reclassified as a dwarf planet. It is about 939 km across. NASA's Dawn spacecraft reached it on 6 March 2015 and found bright patches in Occator Crater, salt deposits that scientists link to brine from deep below the surface.\n\nSources: Wikipedia, Ceres (dwarf planet).\n\nAnimated 3D illustration made with Three.js; the observatories, study, people, spacecraft and space scenes are stylised reconstructions, not archival footage, and sizes and distances in space are not to scale.",
+  "tags": [
+    "ceres",
+    "dwarf planet",
+    "giuseppe piazzi",
+    "gauss",
+    "asteroid belt",
+    "dawn spacecraft",
+    "astronomy history",
+    "new year 1801",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "THE PLANET THAT GOT LOST",
+  "thumbnail_kicker": "Found 1 Jan 1801",
+  "thumbnail_query": "ceres dwarf planet discovery piazzi 1801",
+  "comment_question": "Should Ceres still be called a planet?",
+  "series": "On This Day",
+  "blender": "ceres-found",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "C01",
+      "narration": "New Year's Day, 1801. A priest in Sicily is mapping the stars. And one of them moves.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C02",
+      "narration": "Giuseppe Piazzi tracks it twenty-four times over six weeks. Then he falls ill.",
+      "purpose": "the discovery"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C03",
+      "narration": "By the time anyone looks again, it has slipped into the Sun's glare. Found, and lost.",
+      "purpose": "the weird fact"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C04",
+      "narration": "A twenty-four-year-old named Carl Friedrich Gauss invents a new way to work out its orbit from just a few sightings.",
+      "purpose": "the turn"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C05",
+      "narration": "On the last night of 1801, astronomers point their telescopes where Gauss said. And there it is.",
+      "purpose": "the proof"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C06",
+      "narration": "Today we call it Ceres, a dwarf planet. In 2015 the Dawn spacecraft found bright salt spots there, left by brine from deep below.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)"
+  ]
+}
