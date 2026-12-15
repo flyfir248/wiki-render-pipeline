@@ -15,7 +15,9 @@ from PIL import Image, ImageDraw, ImageFont
 from fyt.config import ROOT
 
 SCALE = 6
-SIZES = {"short": (180, 320), "long": (320, 180)}
+# Native canvas per format. "fine" formats (270 x 480, 4x) carry the painterly, scenic look (skill 20.1).
+SIZES = {"short": (180, 320), "long": (320, 180), "short_fine": (270, 480), "long_fine": (480, 270)}
+SCALES = {"short": 6, "long": 6, "short_fine": 4, "long_fine": 4}
 FPS = 24          # encoded frame rate
 DRAW_FPS = 12     # drawings per second (animation on twos)
 FONT_DIR = ROOT / "assets" / "fonts" / "pixel"
@@ -44,6 +46,9 @@ _PALETTE = dict(
     smoke3="#58758F", leafb="#8E5A2E", leafo="#C9772F", white="#FFFFFF", outline="#1E2130",
     office="#C9C2B0", office_d="#A59E8C", steel="#8F9AA3", steel_d="#6B757D", whale="#5B5F6B", whale_d="#43464F",
     blubber="#E7D3C1", emu="#5A4A3A", emu_d="#3E3228", emu_l="#7C6A55",
+    # sunset family for the scenic look (skill 20.2): hue-shifted from gold through rose to violet
+    sunglow="#FFE3A0", coral="#F0805E", rose="#D9668A", mauve="#9461A6", violet="#6E4C9C", violet_d="#4A3A74",
+    teal_d="#1E5F63", saffron="#F29A2E", india_green="#2E8B3E", flag_navy="#263D7A", flag_red="#B83A3A",
 )
 C: dict[str, tuple[int, int, int]] = {k: hx(v) for k, v in _PALETTE.items()}
 
@@ -144,35 +149,42 @@ def apply_mask(img: Image.Image, mask: np.ndarray, col: tuple[int, int, int], k:
 _fonts: dict[tuple[str, int], ImageFont.FreeTypeFont] = {}
 
 
-def font(kind: str = "hook") -> ImageFont.FreeTypeFont:
-    """hook: Press Start 2P (also all digits); cap: Silkscreen. Both 8 px native, SIL OFL."""
+def font(kind: str = "hook", size: int = 8) -> ImageFont.FreeTypeFont:
+    """hook: Press Start 2P (also all digits); cap: Silkscreen. 8 px native (16 px on fine canvases), SIL OFL."""
     name = {"hook": "PressStart2P.ttf", "cap": "Silkscreen.ttf"}[kind]
-    key = (name, 8)
+    key = (name, size)
     if key not in _fonts:
-        _fonts[key] = ImageFont.truetype(str(FONT_DIR / name), 8)
+        _fonts[key] = ImageFont.truetype(str(FONT_DIR / name), size)
     return _fonts[key]
+
+
+def text_size(img: Image.Image) -> int:
+    """Text stays 48-64 px tall on the final 1080-wide frame: 8 px on 180-wide canvases, 16 px on fine ones."""
+    return 16 if min(img.size) >= 270 else 8
 
 
 def text_lines(img: Image.Image, lines: list[tuple[str, tuple[int, int, int]] | str], y: int, kind: str = "hook",
                box: bool = False, line_h: int | None = None) -> None:
     """Centred pixel text with a 1 px outline and drop shadow; optional caption box (skill 20.5)."""
-    f = font(kind)
-    line_h = line_h or (12 if kind == "hook" else 9)
+    sz = text_size(img)
+    f = font(kind, sz)
+    k = sz // 8
+    line_h = (line_h or (12 if kind == "hook" else 9)) * k
     W = img.width
     d = ImageDraw.Draw(img)
     d.fontmode = "1"
     items = [(ln, C["offwhite"]) if isinstance(ln, str) else ln for ln in lines]
     widths = [d.textlength(s, font=f) for s, _ in items]
     if box and items:
-        bw = int(max(widths)) + 8
-        bh = line_h * len(items) + 4
+        bw = int(max(widths)) + 8 * k
+        bh = line_h * len(items) + 4 * k
         bx = (W - bw) // 2
-        d.rectangle([bx, y - 3, bx + bw, y - 3 + bh], fill=A("outline"))
+        d.rectangle([bx, y - 3 * k, bx + bw, y - 3 * k + bh], fill=A("outline"))
     for i, ((s, col), wdt) in enumerate(zip(items, widths)):
         x = (W - int(wdt)) // 2
         yy = y + i * line_h
         for ox, oy in ((-1, 0), (1, 0), (0, -1), (0, 1), (1, 1)):
-            d.text((x + ox, yy + oy), s, font=f, fill=A("outline"))
+            d.text((x + ox * k, yy + oy * k), s, font=f, fill=A("outline"))
         d.text((x, yy), s, font=f, fill=(*col, 255))
 
 

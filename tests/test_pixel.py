@@ -48,7 +48,7 @@ def test_caption_chunks_break_on_punctuation_and_length():
     assert clean("it’s") == "IT'S"
 
 
-@pytest.mark.parametrize("name", ["kecksburg", "whale"])
+@pytest.mark.parametrize("name", ["kecksburg", "whale", "india_us_deal"])
 def test_every_shot_draws_a_full_native_frame(name):
     story = importlib.import_module(f"fyt.pixel.stories.{name}")
     W, H = core.SIZES[story.FORMAT]

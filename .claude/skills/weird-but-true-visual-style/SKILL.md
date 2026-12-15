@@ -5,9 +5,10 @@ description: Apply the permanent Weird But True visual identity (bright cinemati
 
 # Weird But True — Visual Style Skill
 
-Version 1.4 (15 Dec 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
+Version 1.5 (16 Dec 2026). v1.0 was the owner's text; v1.1 keeps its direction and turns it into numbers QC can
 check, adds Shorts, a pinned palette, thumbnails, a render budget, a colour-blind rule and a growing mistakes list;
-v1.3 adds the Painted Diorama profile (section 19); v1.4 adds the Pixel Chronicle profile (section 20).
+v1.3 adds the Painted Diorama profile (section 19); v1.4 adds the Pixel Chronicle profile (section 20);
+v1.5 adds its fine grid and the sunset light family.
 Where a number and an adjective disagree, the number wins. Where narrative truth and "bright" disagree, truth wins
 and the scene uses the sombre profile (section 4.3).
 
@@ -463,6 +464,7 @@ Add a row whenever a note repeats (section 18). Counts come from `05_REFERENCES\
 | M-29 | Style test round 3: the new path check found walkers passing through planters, a lamp, a cart, ticket gates and a timetable, and vanishing into the back wall | Run the path check every render; move props or reroute; exits go through an opening |
 | M-30 | Pixel test (15 Dec): the first wide had 16% empty space in a flat sunset band and a bare road; the night woods shot had mean luma 71 | Section 20.6: grit, cracks, tyre tracks and a puddle on roads; cloud bands in every sky third; woods after dark are graded blue hour (luma ≥ 105), with the glow and torch beams as the brightest values |
 | M-31 | Pixel test (15 Dec): the landing smoke column sat behind a foreground telephone pole and its wires, so the payoff of the shot was hidden | Plan the hero's landing or end mark first, then place foreground pieces so they never cross it (check the last 2 s, not only frame 1) |
+| M-32 | Trade deal Short (16 Dec): the first sunset palette (violet `#5B3C88`, violet dark `#3B2D5E`) left four of six shots at luma 71-104; lifting mauve too far then made it too close to rose (luma gap 7) and the skies failed the empty-space gate; a hero stage sat under the caption band | Use the 1.5 sunset values, keep dither pairs ≥ 12 luma apart, give night scenes a moon and lit reflections plus one dark silhouette, and lay heroes out of the caption band |
 | M-24 | (Known 3D failure modes) billboard trees and people turning with the camera; people walking through furniture | No sprites for solid objects (sprites only for smoke, sparks, mist); walker paths clear set pieces by 0.3 m |
 
 ## 18. Learning loop
@@ -582,7 +584,11 @@ Run pixel videos as a named series so the feed knows what to expect.
 - Native canvas: Shorts 180 x 320, long-form 320 x 180. Upscale 6x with nearest-neighbour only to 1080 x 1920 or
   1920 x 1080. Never smooth, blur, rotate or scale a sprite; never a sub-pixel position (round every coordinate).
 - One pixel size per frame: text, sprites and sets all sit on the same native grid. No mixed-resolution art.
-- Encode H.264 CRF ≤ 16, yuv420p, 24 fps; the 6x factor keeps chroma blocks inside each big pixel.
+- Fine grid (formats `short_fine` / `long_fine`): 270 x 480 or 480 x 270 native, upscaled 4x. Use it for scenic
+  news and current-affairs Shorts that need painted light, sun discs, reflections and crowds; keep the 6x chunky grid
+  for mysteries and retro-game moods. Text doubles to 16 px (Press Start 2P / Silkscreen at 16) and captions sit at
+  native y 296 (Shorts), so keep hero subjects out of y 280-330: drop the whole set lower rather than hide it.
+- Encode H.264 CRF ≤ 16, yuv420p, 24 fps; the 4x or 6x factor keeps chroma blocks inside each big pixel.
 
 ### 20.2 Palette and light
 - Colours come from 4.2 (or 4.3) plus at most one darker and one lighter step per family (ramps); 48 colours
@@ -593,6 +599,12 @@ Run pixel videos as a named series so the feed knows what to expect.
   darker band on the ground. Lit windows use a warm window yellow (`#FFE08A`); `#FFD23F` stays for the one evidence
   object per shot.
 - Night is blue hour (sky `#3A4D78` → `#6E8496` → `#8C9CC0`), never black; mean luma ≥ 105 still applies (M-30).
+- Sunset family (fine grid, scenic look): sunglow `#FFE3A0`, gold `#F2B45A`-range, coral `#F0805E`, rose `#D9668A`,
+  mauve `#9461A6`, violet `#6E4C9C`, violet dark `#4A3A74`, hue-shifting warm to cool from horizon to zenith. Use
+  `fyt/pixel/light.py` for the sun or moon disc with dithered halo, shimmering water reflection columns, dithered light
+  shafts, streak clouds and silhouette ridges. Sunset water and violet skies pull mean luma down: start from these
+  values, never darker, and anchor each frame with one dark silhouette and one bright light so contrast stays ≥ 40
+  (M-32).
 
 ### 20.3 Sprites and characters
 - Every moving sprite (people, animals, vehicles, hero props) has a 1 px selective outline in `#1E2130`; scenery has
@@ -637,6 +649,8 @@ Add to the human review: every edge is hard (no smoothing anywhere), one pixel s
 sprite, no text below 8 px native, no look borrowed from a named game, and the hero's end mark visible.
 
 ## Changelog
+- 1.5 (16 Dec 2026): Pixel Chronicle fine grid (270 x 480 / 480 x 270 at 4x, 16 px text, caption band rule) and the
+  sunset light family with `light.py`; M-32 from the India–US trade deal Short.
 - 1.4 (15 Dec 2026): Pixel Chronicle profile (section 20): retro pixel art drawn in code at 180 x 320 / 320 x 180
   native, 6x nearest-neighbour upscale, pinned palette with ramps and Bayer dither, outlined sprites, animation on
   twos, whole-pixel parallax, dither dissolves, Press Start 2P and Silkscreen text; M-30, M-31 from the first test.

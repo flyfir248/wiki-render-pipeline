@@ -28,13 +28,13 @@ import numpy as np
 from PIL import Image
 
 from fyt.pixel import core
-from fyt.pixel.core import C, DRAW_FPS, FPS, SCALE, SIZES
+from fyt.pixel.core import C, DRAW_FPS, FPS, SCALES, SIZES
 
 RATE = 44100
 GAP = 0.3            # seconds of picture after each line before the next scene
 DISSOLVE = 6         # drawings
-CAPTION_Y = {"short": 198, "long": 140}
-HOOK_Y = {"short": 44, "long": 22}
+CAPTION_Y = {"short": 198, "long": 140, "short_fine": 296, "long_fine": 210}
+HOOK_Y = {"short": 44, "long": 22, "short_fine": 66, "long_fine": 32}
 
 
 @dataclass
@@ -58,7 +58,7 @@ def voice(story, work: Path, silent: bool) -> None:
     from fyt.tts import estimate_words, synthesize
 
     cfg = load_config()
-    cfg.format = "short" if story.FORMAT == "short" else "long"
+    cfg.format = "short" if story.FORMAT.startswith("short") else "long"
     for i, sc in enumerate(story.SCENES):
         if silent:
             words, dur = estimate_words(sc.narration, words_per_second=2.8)
@@ -89,7 +89,8 @@ def clean(text: str) -> str:
 def draw_caption(img: Image.Image, text: str, fmt: str) -> None:
     text = clean(text).rstrip(",")
     kind = core.caption_kind(text)
-    limit = 20 if kind == "hook" else 26
+    fine = fmt.endswith("_fine")
+    limit = (15 if kind == "hook" else 22) if fine else (20 if kind == "hook" else 26)
     lines = core.wrap_caption(text.split(), limit)[:2]
     core.text_lines(img, lines, CAPTION_Y[fmt], kind=kind, box=True, line_h=10 if kind == "hook" else 9)
 
@@ -116,7 +117,7 @@ def mix(story, starts: list[float], total: float, cues: list[tuple[float, str, f
             v = _read_wav(sc.wav)
             i = int(t * RATE)
             out[i:i + len(v)] += v[:, None]
-    mpath = music.write(work / "music.wav", total + 1, energetic=story.FORMAT == "short", seed=7, mood=story.MOOD)
+    mpath = music.write(work / "music.wav", total + 1, energetic=story.FORMAT.startswith("short"), seed=7, mood=story.MOOD)
     with wave.open(str(mpath)) as w:
         m = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32).reshape(-1, 2) / 32767
     m = m[:n]
@@ -179,7 +180,8 @@ def build(name: str, out_dir: Path, silent: bool = False, stills: bool = False, 
             if si == 0 and story.HOOK:
                 core.text_lines(img, [(s, C[c]) for s, c in story.HOOK], HOOK_Y[fmt], kind="hook")
                 if story.KICKER:
-                    core.text_lines(img, [(story.KICKER, C["cream"])], HOOK_Y[fmt] + 12 * len(story.HOOK) + 4, kind="hook")
+                    k = core.text_size(img) // 8
+                    core.text_lines(img, [(story.KICKER, C["cream"])], HOOK_Y[fmt] + (12 * len(story.HOOK) + 4) * k, kind="hook")
             live = [c for c in chunks if c[0] <= tt + 0.05]
             if live and tt <= sc.duration + 0.2:
                 draw_caption(img, live[-1][1], fmt)
@@ -197,6 +199,7 @@ def build(name: str, out_dir: Path, silent: bool = False, stills: bool = False, 
     total = t
 
     thumb = out_dir / f"{name}_frame1.png"
+    SCALE = SCALES[fmt]
     first_frame.resize((W * SCALE, H * SCALE), Image.NEAREST).save(thumb)
     if stills:
         tiles = sorted(frames_dir.glob("s*.png"))
