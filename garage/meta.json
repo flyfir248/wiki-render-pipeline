@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "garage",
+  "query": "garage",
+  "source": "sketchfab",
+  "uid": "sketchfab:d665126c67ff4a8badec7864e2479d9f",
+  "title": "Old garage",
+  "author": "Yury Misiyuk",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-d665126c67ff4a8badec7864e2479d9f",
+  "checked": "vision",
+  "triangles": 2204,
+  "bytes": 8741604,
+  "size": [
+    7154.889,
+    4389.6272,
+    11292.5458
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "small suburban garage, wooden door, tools",
+  "added": "2026-12-15T12:49:33+00:00"
+}
