@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "lewis-machine-gun",
+  "query": "lewis machine gun",
+  "source": "sketchfab",
+  "uid": "sketchfab:b08b34811b4447b38ed59c063fc164de",
+  "title": "Lewis Machine Gun",
+  "author": "Pepe Orejel",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-b08b34811b4447b38ed59c063fc164de",
+  "checked": "vision",
+  "triangles": 39972,
+  "bytes": 752908,
+  "size": [
+    1391.0754,
+    384.4646,
+    304.7994
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "black and brass light machine gun, tripod mount, 0.303 caliber, early 20th century",
+  "added": "2026-12-16T19:05:11+00:00"
+}
