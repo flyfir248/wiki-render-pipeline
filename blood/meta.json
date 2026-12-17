@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "blood",
+  "query": "blood",
+  "source": "sketchfab",
+  "uid": "sketchfab:2797a131014a489f8c92e3398e354efa",
+  "title": "BLOOD SPATTERED",
+  "author": "adolfochs",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-2797a131014a489f8c92e3398e354efa",
+  "checked": "vision",
+  "triangles": 15000,
+  "bytes": 439204,
+  "size": [
+    13.4852,
+    1.0927,
+    16.1344
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "wide",
+  "illustrative": false,
+  "look": "red liquid, Type A, flowing in veins",
+  "added": "2026-12-17T08:35:06+00:00"
+}
