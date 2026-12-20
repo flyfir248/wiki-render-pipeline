@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "standing-stone",
+  "query": "standing stone",
+  "source": "sketchfab",
+  "uid": "sketchfab:ea4a511423bd4a1dab2fe32665edd67e",
+  "title": "Stone Entrance",
+  "author": "DJMaesen",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-ea4a511423bd4a1dab2fe32665edd67e",
+  "checked": "vision",
+  "triangles": 6378,
+  "bytes": 6170500,
+  "size": [
+    12.5136,
+    21.4797,
+    4.733
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "large sarsen standing stone, ~13 ft tall, 25 tons, granite-like, upright",
+  "added": "2026-12-20T05:22:34+00:00"
+}
