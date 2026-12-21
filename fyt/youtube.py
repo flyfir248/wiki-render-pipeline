@@ -188,11 +188,21 @@ def _subscribe_link(cfg: Config) -> str | None:
         return None
 
 
+def _clean(text: str, limit: int) -> str:
+    """Title or description as YouTube takes it: no '<' or '>' (it answers invalidDescription/invalidTitle,
+    e.g. for a source written as <https://...>), and at most `limit` bytes of UTF-8, not characters."""
+    text = text.replace("<", "").replace(">", "")
+    data = text.encode("utf-8")
+    if len(data) > limit:
+        text = data[:limit].decode("utf-8", "ignore")
+    return text
+
+
 def localized(cfg: Config, script: Script, translations: dict[str, dict]) -> dict[str, dict]:
     """The `localizations` part of a video: each translated title and description, with the same footer."""
     footer = description_footer(cfg, script)
     return {
-        lang: {"title": t["title"][:100], "description": (t["description"].strip() + footer)[:5000]}
+        lang: {"title": _clean(t["title"], 400)[:100], "description": _clean(t["description"].strip() + footer, 5000)}
         for lang, t in translations.items()
         if lang != cfg.channel.language
     }
@@ -217,8 +227,8 @@ def build_body(
         status["publishAt"] = publish.strftime("%Y-%m-%dT%H:%M:%SZ")
     return {
         "snippet": {
-            "title": script.title[:100],
-            "description": description[:5000],
+            "title": _clean(script.title, 400)[:100],
+            "description": _clean(description, 5000),
             "tags": script.tags,
             "categoryId": cfg.youtube.category_id,
             "defaultLanguage": cfg.channel.language,

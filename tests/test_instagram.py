@@ -1,3 +1,4 @@
+import pytest
 from datetime import datetime, timedelta, timezone
 
 from fyt import instagram
@@ -333,3 +334,22 @@ def test_a_failing_supabase_falls_back_to_the_temporary_host(tmp_path, monkeypat
             return _Resp({"message": "Bucket not found"}, status=404)
 
     assert instagram.hosted(_cfg(tmp_path, host="litterbox"), video, S(), sleep=lambda _: None) == "https://litter.catbox.moe/abc.mp4"
+
+
+def test_a_copy_too_big_for_the_bucket_is_made_again_smaller(tmp_path):
+    import subprocess
+
+    import imageio_ffmpeg
+
+    video = tmp_path / "job" / "video.mp4"
+    video.parent.mkdir()
+    subprocess.run(
+        [imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=size=540x960:rate=30:duration=4",
+         "-f", "lavfi", "-i", "sine=frequency=440:duration=4", "-c:v", "libx264", "-crf", "5", "-shortest", str(video)],
+        check=True,
+    )
+    big = instagram.for_instagram(video, tmp_path / "a.mp4")
+    limit = big.stat().st_size // 3
+    small = instagram.for_instagram(video, tmp_path / "b.mp4", max_bytes=limit)
+    assert small.stat().st_size <= limit
+    assert instagram._seconds(video) == pytest.approx(4, abs=0.2)
