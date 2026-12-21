@@ -1,0 +1,65 @@
+{
+  "core_message": "On 26 December 1898 Marie and Pierre Curie announced a new element, radium, to the French Academy of Sciences, and their notebooks are still so radioactive they are kept in lead-lined boxes.",
+  "mood": "curious",
+  "title": "The Notebooks You Still Can't Touch",
+  "description": "In 1898 Marie and Pierre Curie were working in a converted shed at the School of Physics and Chemistry in Paris, a building with a leaking roof, boiling down tonnes of pitchblende residue by hand. On 21 December 1898 they recorded a new element that gave off powerful rays, and on 26 December 1898 they announced it to the French Academy of Sciences. They named it radium, from the Latin word for ray. Isolating it was brutal work: in 1902 they obtained about a tenth of a gram of radium chloride from roughly a tonne of pitchblende. More than a century later, Marie Curie's papers and notebooks are still radioactive. They are kept in lead-lined boxes, and visitors who want to see them wear protective clothing. The most common form of radium has a half-life of about 1,600 years.\n\nSources: Wikipedia, Radium; Wikipedia, Marie Curie.\n\nAnimated 3D illustration made with Three.js; the people, shed, hall and objects are stylised reconstructions, not archival footage.",
+  "tags": [
+    "marie curie",
+    "radium",
+    "pierre curie",
+    "1898",
+    "radioactivity",
+    "science history",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "STILL RADIOACTIVE",
+  "thumbnail_kicker": "Marie Curie's notebooks",
+  "thumbnail_query": "marie curie radium notebook",
+  "comment_question": "Would you sign the waiver to read Marie Curie's notebooks?",
+  "series": "On This Day",
+  "blender": "curie-radium",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "M01",
+      "narration": "These notebooks are so radioactive they're kept in lead-lined boxes. More than a century after they were written.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "M02",
+      "narration": "In 1898, Marie and Pierre Curie worked in a converted shed with a leaking roof, boiling down tonnes of pitchblende.",
+      "purpose": "the shed"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "M03",
+      "narration": "On the twenty-first of December they recorded a new element giving off rays. They called it radium, from the Latin for ray.",
+      "purpose": "the discovery"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "M04",
+      "narration": "On the twenty-sixth of December 1898, they announced it to the French Academy of Sciences.",
+      "purpose": "the announcement"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "M05",
+      "narration": "Getting it out was brutal. About a tonne of pitchblende gave them a tenth of a gram of radium chloride.",
+      "purpose": "the cost"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "M06",
+      "narration": "Today, anyone who wants to read her papers wears protective clothing. Radium takes about sixteen hundred years just to lose half its strength.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Radium",
+    "https://en.wikipedia.org/wiki/Marie_Curie"
+  ]
+}

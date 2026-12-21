@@ -1,0 +1,65 @@
+{
+  "core_message": "The first powered flight, on 17 December 1903, covered 120 feet in 12 seconds: shorter than the wingspan of a Boeing 747.",
+  "mood": "curious",
+  "title": "The First Flight Was Shorter Than a Jumbo Jet",
+  "description": "On 17 December 1903, near Kitty Hawk, North Carolina, Orville Wright lay on the lower wing of the Flyer and took off into a wind of more than 20 mph from a 60-foot wooden launch rail the brothers called the Junction Railroad. He flew 120 feet (37 m) in 12 seconds. That is shorter than the wingspan of a Boeing 747, about 60 m. John T. Daniels of the local lifesaving crew took the famous photograph with Orville's camera. The brothers took turns that day; the fourth flight, by Wilbur, went 852 feet in 59 seconds. Minutes later a gust flipped the parked Flyer end over end, and it never flew again. It is now on display at the National Air and Space Museum in Washington.\n\nSources: Wikipedia, Wright Flyer; Wikipedia, Wright brothers.\n\nAnimated 3D illustration made with Three.js; places, aircraft and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "wright brothers",
+    "first flight",
+    "kitty hawk",
+    "aviation history",
+    "boeing 747",
+    "inventions",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "120 FEET",
+  "thumbnail_kicker": "Kitty Hawk, 1903",
+  "thumbnail_query": "wright flyer first flight 1903",
+  "comment_question": "Would you have climbed aboard the Flyer?",
+  "series": "On This Day",
+  "blender": "wright-first-flight",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "W01",
+      "narration": "The first powered flight in history was shorter than the wings of a jumbo jet. Just 120 feet, in twelve seconds.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "W02",
+      "narration": "It was the seventeenth of December 1903, near Kitty Hawk. Orville Wright lay flat on the lower wing, into a cold wind of over twenty miles an hour.",
+      "purpose": "setup"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "W03",
+      "narration": "The Flyer ran down a wooden rail and lifted off. A local lifesaver, John Daniels, squeezed the shutter on the most famous photo in aviation.",
+      "purpose": "the moment"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "W04",
+      "narration": "The brothers took turns. By the fourth flight, Wilbur stayed up for 59 seconds and covered 852 feet.",
+      "purpose": "escalation"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "W05",
+      "narration": "Then a gust caught the parked Flyer and flipped it end over end. It never flew again.",
+      "purpose": "twist"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "W06",
+      "narration": "Today it hangs in the Smithsonian in Washington. Sixty-six years later, the first 747 flew, with wings longer than that whole first flight.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wright_Flyer",
+    "https://en.wikipedia.org/wiki/Wright_brothers"
+  ]
+}

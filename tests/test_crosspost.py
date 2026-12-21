@@ -186,7 +186,7 @@ def _all_on(tmp_path, monkeypatch, now):
     job = _folder(cfg)
     Uploads(cfg).queue_reel("yt1", job.id, (now - timedelta(hours=1)).isoformat(timespec="seconds"))
     monkeypatch.setattr(crosspost, "_ready", lambda cfg, p: True)
-    monkeypatch.setattr(instagram, "for_instagram", lambda video, out: video)
+    monkeypatch.setattr(instagram, "for_instagram", lambda video, out, **kw: video)
     return cfg
 
 

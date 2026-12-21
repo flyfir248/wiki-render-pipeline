@@ -1,0 +1,65 @@
+{
+  "core_message": "On 22 December 1938 a trawler brought a strange steely blue fish into East London, South Africa; museum curator Marjorie Courtenay-Latimer saved it, and J. L. B. Smith recognised a coelacanth, a fish known only from fossils and thought extinct since the age of the dinosaurs.",
+  "mood": "curious",
+  "title": "The Fish That Came Back From the Fossils",
+  "description": "On 22 December 1938 Captain Hendrik Goosen brought the trawler Nerine into East London harbour, South Africa, after fishing between the Chalumna and Ncera rivers. He called his friend Marjorie Courtenay-Latimer, curator of the East London Museum, and in the catch was a large steely blue fish she could not find in any of her books. She had it preserved, and when the ichthyologist J. L. B. Smith saw it he recognised it as a coelacanth, a fish known to science only from fossils. Coelacanths had been believed to have died out at the end of the Cretaceous, with the dinosaurs. The species is named Latimeria after her. More were later found off the Comoros, and a second species in Indonesia.\n\nSources: Wikipedia, West Indian Ocean coelacanth; Wikipedia, Coelacanth.\n\nAnimated 3D illustration made with Three.js; places, objects, people and fish are stylised reconstructions, not archival footage.",
+  "tags": [
+    "coelacanth",
+    "living fossil",
+    "marine biology",
+    "south africa",
+    "science history",
+    "fish",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "BACK FROM EXTINCT",
+  "thumbnail_kicker": "South Africa, 1938",
+  "thumbnail_query": "coelacanth",
+  "comment_question": "What other 'extinct' animal do you wish was still out there?",
+  "series": "On This Day",
+  "blender": "coelacanth-found",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "C01",
+      "narration": "Scientists thought this fish had died out with the dinosaurs.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C02",
+      "narration": "Then on the twenty-second of December 1938, a trawler called the Nerine came into East London harbour, in South Africa.",
+      "purpose": "the catch"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C03",
+      "narration": "Its captain called his friend Marjorie Courtenay-Latimer, the curator of the local museum. In the catch was a big, steely blue fish.",
+      "purpose": "the curator"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C04",
+      "narration": "She couldn't find it in any of her books, so she had it preserved.",
+      "purpose": "not in any book"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C05",
+      "narration": "When the scientist J. L. B. Smith saw it, he knew it was a coelacanth, a fish known only from fossils.",
+      "purpose": "known from fossils"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "C06",
+      "narration": "And they're still out there. More have been found off the Comoros, and in Indonesia.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/West_Indian_Ocean_coelacanth",
+    "https://en.wikipedia.org/wiki/Coelacanth"
+  ]
+}

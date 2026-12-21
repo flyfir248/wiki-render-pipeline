@@ -1,0 +1,64 @@
+{
+  "core_message": "On 23 December 1986 the Rutan Voyager landed at Edwards Air Force Base after 9 days, 3 minutes and 44 seconds in the air, the first aircraft to fly around the world without stopping or refuelling, with about 1.5% of its fuel left.",
+  "mood": "uplifting",
+  "title": "Around the World Without Landing Once",
+  "description": "On 14 December 1986 Dick Rutan and Jeana Yeager took off from Edwards Air Force Base in California in Voyager, a long-winged aircraft designed by Burt Rutan and loaded almost entirely with fuel. On the takeoff roll the heavy wingtips scraped the runway and the winglets broke off, but they flew on. For nine days the two pilots lived in a cabin about the size of a phone box, one flying while the other tried to rest. On 23 December 1986 they landed back at Edwards after 9 days, 3 minutes and 44 seconds and 40,212 km (24,986 mi), the first non-stop, non-refuelled flight around the world. They had 106 lb (48 kg) of fuel left, about 1.5% of what they took off with. Voyager now hangs in the Smithsonian's National Air and Space Museum.\n\nSources: Wikipedia, Rutan Voyager.\n\nAnimated 3D illustration made with Three.js; the aircraft, airfield, cabin, museum and people are stylised reconstructions, not archival footage.",
+  "tags": [
+    "rutan voyager",
+    "aviation history",
+    "around the world",
+    "dick rutan",
+    "jeana yeager",
+    "edwards air force base",
+    "on this day",
+    "weird but true",
+    "shorts"
+  ],
+  "thumbnail_text": "NINE DAYS, NO FUEL STOP",
+  "thumbnail_kicker": "Edwards, 1986",
+  "thumbnail_query": "rutan voyager",
+  "comment_question": "Could you spend nine days in a cabin the size of a phone box?",
+  "series": "On This Day",
+  "blender": "voyager-nonstop",
+  "scenes": [
+    {
+      "type": "broll",
+      "blender_shot": "V01",
+      "narration": "Nine days in the air, and the fuel gauges are almost on empty.",
+      "purpose": "hook"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "V02",
+      "narration": "On the fourteenth of December 1986, an aircraft called Voyager took off from Edwards Air Force Base, so heavy with fuel that its wingtips scraped the runway.",
+      "purpose": "the takeoff"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "V03",
+      "narration": "The plan was to fly all the way around the world without landing once, and without refuelling.",
+      "purpose": "the plan"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "V04",
+      "narration": "Pilots Dick Rutan and Jeana Yeager lived in a cabin about the size of a phone box, one flying while the other tried to sleep.",
+      "purpose": "the phone box"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "V05",
+      "narration": "On the twenty-third of December they landed back at Edwards, after forty thousand kilometres, with about one and a half percent of their fuel left.",
+      "purpose": "the landing"
+    },
+    {
+      "type": "broll",
+      "blender_shot": "V06",
+      "narration": "Voyager now hangs in the National Air and Space Museum.",
+      "purpose": "payoff"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rutan_Voyager"
+  ]
+}

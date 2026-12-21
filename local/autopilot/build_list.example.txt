@@ -1,0 +1,8 @@
+# Build list for the autopilot: one job per line, done top to bottom, one at a time.
+#   name | folder to run in | command | the file that exists once the job is done
+# A job runs again on the next run until its finished file exists (so commands should skip work already done),
+# and after 3 failed tries it is skipped and you get an alert. Lines starting with # are ignored.
+#
+# Examples:
+# oymyakon-paint | D:\BlenderWorkspace\04_PIPELINES\krita2d | python paint_scene.py oymyakon | D:\BlenderWorkspace\01_PROJECTS\buffett2d\layers\oymyakon\DONE
+# oymyakon-cut   | D:\BlenderWorkspace\04_PIPELINES\krita2d | python run_batch.py oymyakon   | D:\BlenderWorkspace\08_EXPORTS\upload_queue\2026-12-23.mp4
