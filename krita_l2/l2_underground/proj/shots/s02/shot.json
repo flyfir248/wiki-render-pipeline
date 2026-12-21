@@ -1,0 +1,137 @@
+{
+ "name": "s02 Opening day",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.158,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.158,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "wet January sky",
+    "low cloud",
+    "platform edge",
+    "flagged platform",
+    "wooden canopy with valance",
+    "iron columns"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "gen0.png",
+   "frames": [
+    "gen0.png",
+    "gen1.png",
+    "gen2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a passenger on opening day"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.2632,
+     1
+    ],
+    [
+     1.45268,
+     0
+    ],
+    [
+     2.08428,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "plat.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "platform edge",
+    "flagged platform",
+    "wooden canopy with valance",
+    "iron columns",
+    "the crowd",
+    "station clock"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "canopy column, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E8EC",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 600,
+   "color": "#C8C8C4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

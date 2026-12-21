@@ -1,0 +1,116 @@
+{
+ "project": "proj-underground-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST SUBWAY",
+  "RAN ON STEAM"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 10th, 1863, London opened the world's first underground railway.",
+   "gap": 0.3
+  },
+  {
+   "say": "The Metropolitan Railway ran three point seven five miles, from Paddington to Farringdon.",
+   "show": "The Metropolitan Railway ran 3.75 miles, from Paddington to Farringdon.",
+   "gap": 0.4
+  },
+  {
+   "say": "Workers built it by digging a trench under the road, then roofing it over.",
+   "gap": 0.4
+  },
+  {
+   "say": "And the trains were pulled by steam engines.",
+   "gap": 0.4
+  },
+  {
+   "say": "Underground.",
+   "gap": 0.5
+  },
+  {
+   "say": "The tunnels filled with smoke, and the wooden carriages were lit by gas.",
+   "gap": 0.4
+  },
+  {
+   "say": "On the first day, thirty-eight thousand people rode it anyway.",
+   "show": "On the first day, 38,000 people rode it anyway.",
+   "gap": 0.3
+  },
+  {
+   "say": "It became the start of the London Underground."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "3.75 MILES"
+  },
+  {
+   "shot": "s05",
+   "text": "STEAM"
+  },
+  {
+   "shot": "s08",
+   "text": "38,000",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

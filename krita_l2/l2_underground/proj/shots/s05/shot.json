@@ -1,0 +1,125 @@
+{
+ "name": "s05 Steam",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.747,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.747,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "wet January sky",
+    "low cloud",
+    "stock-brick terraces",
+    "stucco ground floors",
+    "chimney pots",
+    "area railings"
+   ]
+  },
+  {
+   "src": "works.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "London clay",
+    "timber shoring",
+    "struts across the cut",
+    "brick arch rings",
+    "arch centring",
+    "timber crane",
+    "timber crane",
+    "spoil cart",
+    "navvies at work"
+   ]
+  },
+  {
+   "src": "engine.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    880
+   ],
+   "objects": [
+    "copper-capped chimney",
+    "brass dome",
+    "condensing pipes",
+    "condensing pipes",
+    "red buffer beam",
+    "buffers",
+    "head lamps",
+    "steam and smoke",
+    "a condensing steam engine"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "steam, close",
+    "smoke"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 1200,
+   "color": "#8A8478",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
