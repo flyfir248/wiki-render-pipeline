@@ -50,6 +50,21 @@ def test_frozen_span_and_end_hold():
     assert "frozen" in k and "end-hold" in k
 
 
+def test_slow_push_is_not_frozen():
+    """A slow push-in moves far less than the threshold per frame but clearly over the shot: not a frozen span."""
+    h, w = 90, 160
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    out = []
+    for i in range(90):
+        z = 1 + 0.0015 * i  # about 13% over 3 s, inside style section 7's push limit
+        u, v = (xx - w / 2) / z, (yy - h / 2) / z
+        out.append((128 + 60 * np.sin(u / 6) * np.cos(v / 5)).astype(np.uint8))
+    fr = np.stack(out)
+    assert np.abs(np.diff(fr.astype(np.int16), axis=0)).mean(axis=(1, 2)).max() < 0.6  # every step is tiny
+    assert np.abs(fr[-1].astype(np.int16) - fr[0]).mean() > 10  # but the shot clearly moves
+    assert qc.motion_faults(fr, 30) == []  # neither "frozen" nor a whole-shot "end-hold"
+
+
 def test_short_end_hold_is_allowed():
     fr = moving(90)
     fr[-30:] = fr[-30]  # 1.0 s
