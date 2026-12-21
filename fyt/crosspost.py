@@ -26,6 +26,7 @@ import requests
 from fyt import instagram
 from fyt.config import Config, secret
 from fyt.models import Script
+from fyt import external
 from fyt.store import Uploads
 
 THREADS = "https://graph.threads.net"
@@ -303,6 +304,7 @@ def post_due(cfg: Config, platform: str, now: datetime | None = None, tmp: Path 
     uploads = Uploads(cfg)
     since = (now - timedelta(hours=cfg.instagram.max_age_hours)).isoformat(timespec="seconds")
     uploads.queue_recent_shorts(since)
+    uploads.queue_external(external.load(), since)
     posted = 0
     with tempfile.TemporaryDirectory() as own:
         for youtube_id, job_id, run in uploads.due_crossposts(platform, now.isoformat(timespec="seconds"), since)[: conf.max_per_run]:
@@ -419,6 +421,7 @@ def post_all(cfg: Config, now: datetime | None = None, tmp: Path | None = None, 
     uploads = Uploads(cfg)
     since = (now - timedelta(hours=cfg.instagram.max_age_hours)).isoformat(timespec="seconds")
     uploads.queue_recent_shorts(since)
+    uploads.queue_external(external.load(), since)
     at = now.isoformat(timespec="seconds")
     shorts: dict[str, tuple[str, str | None, list[str]]] = {}
     for p in ready:
