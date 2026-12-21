@@ -127,20 +127,39 @@ def loudness(video: Path) -> float | None:
     return (float("-inf") if found.group(1) == "-inf" else float(found.group(1))) if found else None
 
 
-def for_instagram(video: Path, out: Path) -> Path:
-    """A copy in the exact format Instagram's Reels spec asks for: H.264 yuv420p (limited range),
-    AAC 48 kHz, 30 fps, the moov atom first and no extra metadata boxes. Falls back to the original."""
+def _seconds(video: Path) -> float | None:
+    """The video's length, read from ffmpeg's header dump."""
     import imageio_ffmpeg
 
-    cmd = [
-        imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-y", "-i", str(video),
-        "-map", "0:v:0", "-map", "0:a:0?", "-map_metadata", "-1",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-profile:v", "high", "-level", "4.1",
-        "-pix_fmt", "yuv420p", "-color_range", "tv", "-r", "30", "-maxrate", "20M", "-bufsize", "40M",
-        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out),
-    ]
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-i", str(video)], capture_output=True, text=True)
+    m = re.search(r"Duration: (\d+):(\d+):(\d+(?:\.\d+)?)", r.stderr)
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
+
+
+def for_instagram(video: Path, out: Path, max_bytes: int | None = None) -> Path:
+    """A copy in the exact format Instagram's Reels spec asks for: H.264 yuv420p (limited range),
+    AAC 48 kHz, 30 fps, the moov atom first and no extra metadata boxes. Falls back to the original.
+    `max_bytes`: when the copy comes out bigger, it is made again at a bitrate that fits (the Supabase
+    free plan takes files up to 50 MB)."""
+    import imageio_ffmpeg
+
+    def encode(rate: list[str]) -> None:
+        cmd = [
+            imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-y", "-i", str(video),
+            "-map", "0:v:0", "-map", "0:a:0?", "-map_metadata", "-1",
+            "-c:v", "libx264", "-preset", "veryfast", *rate, "-profile:v", "high", "-level", "4.1",
+            "-pix_fmt", "yuv420p", "-color_range", "tv", "-r", "30",
+            "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out),
+        ]
+        subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=900)
+
     try:
-        subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=600)
+        encode(["-crf", "20", "-maxrate", "20M", "-bufsize", "40M"])
+        seconds = _seconds(video) if max_bytes and out.stat().st_size > max_bytes else None
+        if seconds:
+            kbps = max(int(max_bytes * 8 * 0.9 / seconds / 1000) - 128, 500)  # 10% room for the container
+            print(f"{video.parent.name}: copy is {out.stat().st_size / 1e6:.0f} MB, made again at {kbps} kb/s to fit {max_bytes / 1e6:.0f} MB")
+            encode(["-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k"])
         before, after = loudness(video), loudness(out)
         print(f"{video.parent.name}: sound {_db(before)} in the video, {_db(after)} in the copy sent")
         if before is not None and after is None:
@@ -210,6 +229,7 @@ AUTO = object()  # publish(link=AUTO): put the video on the temporary host itsel
 # SUPABASE_SERVICE_KEY secrets). Unlike the free hosts it serves a plain video/mp4 link, which Threads
 # needs; each video is deleted once the Short is posted.
 SUPABASE_BUCKET = "reels"
+SUPABASE_MAX = 47_000_000  # the free plan's limit is 50 MB a file
 
 
 def _supabase() -> tuple[str, dict] | None:

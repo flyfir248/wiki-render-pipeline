@@ -136,3 +136,12 @@ def test_uploading_a_short_queues_it_for_instagram(tmp_path, monkeypatch):
     monkeypatch.setattr(youtube, "can_manage", lambda: False)
     pipeline.upload_job(cfg, job)
     assert Uploads(cfg).due_reels("2030-01-01", "2000-01-01") == [("vid9", job.id, None)]
+
+
+def test_titles_and_descriptions_are_cleaned_the_way_youtube_takes_them():
+    from fyt.youtube import _clean
+
+    assert _clean("Source: <https://example.org/a>", 5000) == "Source: https://example.org/a"
+    long = "世" * 2000  # 6000 bytes in UTF-8
+    cut = _clean(long, 5000)
+    assert len(cut.encode()) <= 5000 and cut == "世" * 1666

@@ -372,7 +372,7 @@ def post_short(cfg: Config, folder: Path, youtube_id: str, targets: list[str], e
     posts = {"instagram": instagram.publish, "facebook": post_facebook}
     sources = {"instagram": instagram.media_url, "facebook": video_source}
     with tempfile.TemporaryDirectory() as tmp:
-        upload = instagram.for_instagram(folder / "video.mp4", Path(tmp) / "reel.mp4")
+        upload = instagram.for_instagram(folder / "video.mp4", Path(tmp) / "reel.mp4", max_bytes=instagram.SUPABASE_MAX if instagram._supabase() else None)
         link = instagram.hosted(cfg, upload, always="threads" in targets)  # None: no host set, or it is down
         with ThreadPoolExecutor(max_workers=len(targets) or 1) as pool:
             running = {}
