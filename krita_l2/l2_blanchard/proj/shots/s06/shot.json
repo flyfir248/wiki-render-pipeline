@@ -1,0 +1,144 @@
+{
+ "name": "s06 The President",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.623,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.623,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January sky",
+    "clouds",
+    "Georgian brick rows",
+    "white sash windows",
+    "dormers",
+    "people on the rooftops",
+    "Christ Church steeple",
+    "rubble-stone jail",
+    "barred windows",
+    "jail cupola",
+    "pediment"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "was0.png",
+   "frames": [
+    "was0.png",
+    "was1.png",
+    "was2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "President George Washington, 60"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.6492000000000004,
+     1
+    ],
+    [
+     3.04658,
+     0
+    ],
+    [
+     4.371180000000001,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "yard.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "high yard wall",
+    "frozen jail yard",
+    "snow patches",
+    "the crowd",
+    "raised arms",
+    "barrels of iron filings and acid",
+    "filling hose",
+    "militia drummer"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "heads, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 500,
+   "color": "#E8F0F4",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

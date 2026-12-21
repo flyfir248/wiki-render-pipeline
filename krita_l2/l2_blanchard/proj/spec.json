@@ -1,0 +1,118 @@
+{
+ "project": "proj-blanchard-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "A PRESIDENT WATCHED",
+  "THIS BALLOON LIFT OFF"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 9th, 1793, a crowd packed into Philadelphia to watch a man fly.",
+   "gap": 0.3
+  },
+  {
+   "say": "Jean-Pierre Blanchard, a French balloonist, launched his balloon from the yard of the Walnut Street Jail.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was the first balloon flight in the Americas.",
+   "gap": 0.4
+  },
+  {
+   "say": "Watching from below was President George Washington.",
+   "gap": 0.3
+  },
+  {
+   "say": "So were John Adams, Thomas Jefferson, James Madison and James Monroe. Four future presidents.",
+   "gap": 0.5
+  },
+  {
+   "say": "The balloon drifted east, out of Pennsylvania.",
+   "gap": 0.3
+  },
+  {
+   "say": "And came down by an oak tree in Deptford, New Jersey.",
+   "gap": 0.3
+  },
+  {
+   "say": "Eight years earlier, Blanchard had flown over the English Channel."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1793"
+  },
+  {
+   "shot": "s06",
+   "text": "5 PRESIDENTS",
+   "color": "blue"
+  },
+  {
+   "shot": "s08",
+   "text": "NEW JERSEY"
+  },
+  {
+   "shot": "s09",
+   "text": "1785"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}
