@@ -1,0 +1,115 @@
+{
+ "project": "proj-galileo-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE NIGHT EARTH",
+  "STOPPED BEING THE CENTRE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 7th, 1610, Galileo wrote about something strange next to Jupiter.",
+   "gap": 0.3
+  },
+  {
+   "say": "Through his telescope, which magnified twenty times, he saw three tiny stars in a line beside it.",
+   "show": "Through his telescope, which magnified 20 times, he saw three tiny stars in a line beside it.",
+   "gap": 0.4
+  },
+  {
+   "say": "Night after night, the stars moved.",
+   "gap": 0.3
+  },
+  {
+   "say": "On January 13th he saw a fourth.",
+   "gap": 0.3
+  },
+  {
+   "say": "By January 15th he knew what they were. Moons, going around Jupiter.",
+   "gap": 0.5
+  },
+  {
+   "say": "That meant not everything in the sky goes around the Earth.",
+   "gap": 0.4
+  },
+  {
+   "say": "Less than two months later, he published it in a short book called the Starry Messenger.",
+   "gap": 0.3
+  },
+  {
+   "say": "Today we call them the Galilean moons."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "20x"
+  },
+  {
+   "shot": "s05",
+   "text": "4 MOONS"
+  },
+  {
+   "shot": "s07",
+   "text": "NOT AROUND EARTH",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

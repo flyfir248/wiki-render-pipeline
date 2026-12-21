@@ -1,0 +1,136 @@
+{
+ "name": "s04 Night after night",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.412,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.412,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dark panelled study",
+    "arched window, night outside",
+    "vellum-bound books",
+    "gilt spines",
+    "pinned diagram of the Moon",
+    "wooden floor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    880
+   ],
+   "objects": [
+    "oak table",
+    "ground lenses",
+    "inkwell and quill",
+    "brass dividers",
+    "red-bound book",
+    "candle wax drips",
+    "lens grinding stone",
+    "candle",
+    "candle snuffer"
+   ]
+  },
+  {
+   "src": "nb0.png",
+   "frames": [
+    "nb0.png",
+    "nb1.png",
+    "nb2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    700
+   ],
+   "objects": [
+    "his notebook of nightly sketches"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.79596,
+     1
+    ],
+    [
+     1.59192,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "his sleeve, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 400,
+   "height": 700,
+   "color": "#E8B870",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

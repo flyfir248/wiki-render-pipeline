@@ -1,0 +1,139 @@
+{
+ "name": "s05 A fourth",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.668,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    2.668,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "deep space stars",
+    "nebula glow",
+    "distant galaxies",
+    "star clusters",
+    "dark dust lanes"
+   ]
+  },
+  {
+   "src": "orbits.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    320
+   ],
+   "objects": [
+    "orbit of Io",
+    "orbit of Europa",
+    "orbit of Ganymede",
+    "orbit of Callisto",
+    "orbit ticks",
+    "faint ring glow",
+    "background galaxies",
+    "star twinkles"
+   ]
+  },
+  {
+   "src": "jm0.png",
+   "frames": [
+    "jm0.png",
+    "jm1.png",
+    "jm2.png",
+    "jm3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    320
+   ],
+   "objects": [
+    "Jupiter and its four moons"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.67,
+     1
+    ],
+    [
+     1.33,
+     2
+    ],
+    [
+     2.0,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "near star glints",
+    "lens bloom"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 900,
+   "color": "#3A2A6A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

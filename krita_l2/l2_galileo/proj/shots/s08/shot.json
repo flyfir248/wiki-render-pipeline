@@ -1,0 +1,119 @@
+{
+ "name": "s08 Starry Messenger",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.844,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.844,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dark panelled study",
+    "arched window, night outside",
+    "vellum-bound books",
+    "gilt spines",
+    "pinned diagram of the Moon",
+    "wooden floor",
+    "wooden hand press",
+    "press screw and bar",
+    "forme of type",
+    "print shop"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "book.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    380
+   ],
+   "objects": [
+    "Jupiter, banded",
+    "Sidereus Nuncius title page"
+   ]
+  },
+  {
+   "src": "bench.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "stack of printed sheets",
+    "case of metal type",
+    "ink ball",
+    "composing stick",
+    "ink smudges",
+    "drying line of pages"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "press bed, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 400,
+   "height": 700,
+   "color": "#E8B870",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

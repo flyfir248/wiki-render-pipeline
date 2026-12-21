@@ -1,0 +1,138 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 0.911,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    0.911,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "frosty starfield",
+    "Milky Way haze",
+    "Jupiter, bright in the east",
+    "crescent moon",
+    "terracotta roofs",
+    "shuttered windows, candlelit",
+    "chimney pots",
+    "campanile",
+    "domes of the Santo"
+   ]
+  },
+  {
+   "src": "../s01/terrace.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "flagstone terrace",
+    "balustrade parapet",
+    "potted lemon tree",
+    "oil lantern",
+    "star chart",
+    "stool",
+    "brass cup",
+    "lens case"
+   ]
+  },
+  {
+   "src": "../s01/galileo.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    110,
+    560
+   ],
+   "objects": [
+    "Galileo's telescope, leather and brass",
+    "Galileo at his telescope"
+   ],
+   "bob": [
+    2,
+    4
+   ]
+  },
+  {
+   "src": "../s01/galileo_b.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    110,
+    560
+   ],
+   "objects": [],
+   "bob": [
+    2,
+    4
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1400
+   ],
+   "objects": [
+    "balusters, close",
+    "parapet coping"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#C8D0FF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 500,
+   "color": "#3A3A6A",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}
