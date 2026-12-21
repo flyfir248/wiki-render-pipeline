@@ -1,0 +1,116 @@
+{
+ "name": "s05 Both sides match",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.261,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    806.0,
+    1.0
+   ],
+   [
+    4.261,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "clouds",
+    "the South Atlantic",
+    "whitecaps",
+    "open ocean horizon"
+   ]
+  },
+  {
+   "src": "coasts.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "matching rock bands",
+    "Brazilian cliff",
+    "West African cliff",
+    "coastal forest",
+    "the South Atlantic",
+    "whitecaps",
+    "fossil leaves in both cliffs",
+    "surf at the cliff foot",
+    "seabirds on the cliffs"
+   ]
+  },
+  {
+   "src": "slab.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    90,
+    1100
+   ],
+   "objects": [
+    "Mesosaurus and Glossopteris slab"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1220
+   ],
+   "objects": [
+    "beach pebbles",
+    "field hammer"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#E8F0F4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

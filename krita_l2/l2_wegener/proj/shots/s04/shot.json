@@ -1,0 +1,137 @@
+{
+ "name": "s04 Like a jigsaw",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.965,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.965,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "striped wallpaper",
+    "bookshelf of atlases",
+    "gilt book spines",
+    "framed coast maps",
+    "picture rail",
+    "window light on the wall",
+    "wall clock",
+    "barometer"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "desktop.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    420
+   ],
+   "objects": [
+    "walnut desk",
+    "open atlas",
+    "inkwell and quill",
+    "scissors",
+    "paper offcuts",
+    "blank sea chart",
+    "chart grid"
+   ]
+  },
+  {
+   "src": "jig0.png",
+   "frames": [
+    "jig0.png",
+    "jig1.png",
+    "jig2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -10,
+    420
+   ],
+   "objects": [
+    "paper South America and Africa"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.73775,
+     1
+    ],
+    [
+     3.4755,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "his sleeve, close",
+    "paper offcut, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 600,
+   "color": "#E8C890",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
