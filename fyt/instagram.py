@@ -415,6 +415,10 @@ def _from_artifact(run: str, job_id: str, into: Path) -> Path | None:
 
 
 def find_files(cfg: Config, job_id: str, run: str | None, tmp: Path) -> Path | None:
+    from fyt import external
+    short = external.by_job(job_id)
+    if short:
+        return external.folder(short, tmp)
     for folder in (cfg.jobs_path / job_id, cfg.jobs_path / "pending" / job_id):
         if (folder / "video.mp4").exists():
             return folder
@@ -441,6 +445,8 @@ def post_due(cfg: Config, now: datetime | None = None, tmp: Path | None = None) 
     uploads = Uploads(cfg)
     since = (now - timedelta(hours=ig.max_age_hours)).isoformat(timespec="seconds")
     uploads.queue_recent_shorts(since)
+    from fyt import external
+    uploads.queue_external(external.load(), since)
     due = uploads.due_reels(now.isoformat(timespec="seconds"), since)
     posted = 0
     with tempfile.TemporaryDirectory() as own:  # `tmp`: where run artifacts fetched for other platforms are kept

@@ -222,6 +222,14 @@ class Uploads:
         )
         self.db.commit()
 
+    def queue_external(self, shorts, since: str) -> None:
+        """Queue Shorts uploaded outside the pipeline (fyt/external.py) that go public after `since`."""
+        self.db.executemany(
+            "insert or ignore into reels(youtube_id, job, run, due) values (?, ?, null, ?)",
+            [(x.youtube_id, x.job, x.publish_at) for x in shorts if x.publish_at >= since],
+        )
+        self.db.commit()
+
     def due_reels(self, now: str, since: str, max_tries: int = 6) -> list[tuple[str, str, str | None]]:
         """(youtube_id, job, run) of Shorts public on YouTube by now, but not since before `since`, not yet Reels."""
         rows = self.db.execute(
