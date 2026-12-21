@@ -1,0 +1,144 @@
+{
+ "name": "s06 Half Way to Hell",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.342,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.342,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "sky over the Golden Gate",
+    "Marin Headlands",
+    "chaparral gullies",
+    "San Francisco hills",
+    "chaparral gullies",
+    "San Francisco skyline, 1930s",
+    "pastel houses on the hills",
+    "Fort Point",
+    "Pacific chop",
+    "whitecaps",
+    "gulls"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "iro0.png",
+   "frames": [
+    "iro0.png",
+    "iro1.png",
+    "iro2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "a worker caught by the net"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.1368,
+     1
+    ],
+    [
+     2.4573199999999997,
+     0
+    ],
+    [
+     3.5257199999999997,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "netbed.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "rope mesh of the net",
+    "deck edge above",
+    "outrigger beams",
+    "a dropped wrench",
+    "net border rope",
+    "falling rivets"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "rope mesh of the net",
+    "net, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#EEF0F2",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

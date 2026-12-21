@@ -1,0 +1,155 @@
+{
+ "name": "s03 Two towers",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.417,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.417,
+    540,
+    778.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "sky over the Golden Gate",
+    "Marin Headlands",
+    "chaparral gullies",
+    "San Francisco hills",
+    "chaparral gullies",
+    "San Francisco skyline, 1930s",
+    "pastel houses on the hills",
+    "Fort Point",
+    "Pacific chop",
+    "whitecaps",
+    "rolling fog",
+    "gulls"
+   ]
+  },
+  {
+   "src": "water.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1120
+   ],
+   "objects": [
+    "Pacific chop",
+    "whitecaps",
+    "steam tug",
+    "work barge with a derrick",
+    "materials on deck",
+    "marker buoys",
+    "foam lines",
+    "gulls"
+   ]
+  },
+  {
+   "src": "tower.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    -40
+   ],
+   "objects": [
+    "a finished tower, 746 feet tall",
+    "ironworkers on top"
+   ]
+  },
+  {
+   "src": "tower_b.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    -40
+   ],
+   "objects": []
+  },
+  {
+   "src": "tower_c.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    -40
+   ],
+   "objects": []
+  },
+  {
+   "src": "tower_d.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    -40
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1420
+   ],
+   "objects": [
+    "dock planks",
+    "mooring bollards",
+    "coil of rope"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#EEF0F2",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

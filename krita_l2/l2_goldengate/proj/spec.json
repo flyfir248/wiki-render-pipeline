@@ -1,0 +1,117 @@
+{
+ "project": "proj-goldengate-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE BRIDGE WITH",
+  "A NET UNDERNEATH"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 5th, 1933, work began on a bridge across the Golden Gate.",
+   "gap": 0.3
+  },
+  {
+   "say": "Its two towers would rise seven hundred and forty-six feet above the water.",
+   "show": "Its two towers would rise 746 feet above the water.",
+   "gap": 0.3
+  },
+  {
+   "say": "The main cables were spun from about eighty thousand miles of steel wire.",
+   "show": "The main cables were spun from about 80,000 miles of steel wire.",
+   "gap": 0.4
+  },
+  {
+   "say": "Under the work hung a huge safety net.",
+   "gap": 0.3
+  },
+  {
+   "say": "Nineteen men fell into it and lived. They called themselves the Half Way to Hell Club.",
+   "gap": 0.5
+  },
+  {
+   "say": "The bridge was painted International Orange, partly so it would stand out in fog.",
+   "gap": 0.3
+  },
+  {
+   "say": "It opened in 1937, ahead of schedule.",
+   "gap": 0.3
+  },
+  {
+   "say": "And one point three million dollars under budget.",
+   "show": "And $1.3 million under budget."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "746 FT"
+  },
+  {
+   "shot": "s04",
+   "text": "80,000 MILES"
+  },
+  {
+   "shot": "s06",
+   "text": "19 SAVED",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}
