@@ -1,0 +1,142 @@
+{
+ "name": "s05 Not for long",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.687,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.687,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "plastered walls",
+    "plank floor",
+    "tall sash windows",
+    "window light on the floor",
+    "shelves of ledgers",
+    "labelled spines",
+    "wall clock",
+    "iron strongroom door"
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "Treasury register",
+    "gold and silver coin",
+    "baize",
+    "calendar for 1835",
+    "candle stub",
+    "wax seal",
+    "pen knife",
+    "folded letters",
+    "spectacles"
+   ]
+  },
+  {
+   "src": "hg0.png",
+   "frames": [
+    "hg0.png",
+    "hg1.png",
+    "hg2.png",
+    "hg3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    190,
+    520
+   ],
+   "objects": [
+    "hourglass running"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.42175,
+     1
+    ],
+    [
+     0.8435,
+     2
+    ],
+    [
+     1.26525,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1420
+   ],
+   "objects": [
+    "desk edge, close",
+    "gold and silver coin"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF4D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

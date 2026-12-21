@@ -1,0 +1,131 @@
+{
+ "name": "s07 Pet banks",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.757,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.757,
+    660.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "clouds",
+    "brick row houses",
+    "sash windows",
+    "chimney smoke"
+   ]
+  },
+  {
+   "src": "bank.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "Greek Revival bank front",
+    "Doric columns",
+    "bank name board",
+    "granite steps",
+    "brick pavement",
+    "oil street lamp",
+    "oil street lamp",
+    "depositors at the door",
+    "guard"
+   ]
+  },
+  {
+   "src": "wagon.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -10,
+    1080
+   ],
+   "objects": [
+    "carriage and coachman",
+    "iron strongbox",
+    "iron strongbox",
+    "a wagon of Treasury coin"
+   ],
+   "path": [
+    [
+     0,
+     -160,
+     1080
+    ],
+    [
+     6.757,
+     80,
+     1080
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1400
+   ],
+   "objects": [
+    "kerb, close",
+    "oil street lamp"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.6
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 500,
+   "color": "#D8D4CC",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,115 @@
+{
+ "project": "proj-zerodebt-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE DAY AMERICA",
+  "OWED NOTHING"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 8th, 1835, President Andrew Jackson did something no president has done since.",
+   "gap": 0.3
+  },
+  {
+   "say": "He paid off the entire national debt.",
+   "gap": 0.5
+  },
+  {
+   "say": "It's the only time the United States government has reported owing nothing at all.",
+   "gap": 0.4
+  },
+  {
+   "say": "It didn't last long.",
+   "gap": 0.3
+  },
+  {
+   "say": "By January 1836, the debt was back, at thirty-seven thousand dollars.",
+   "show": "By January 1836, the debt was back, at $37,000.",
+   "gap": 0.4
+  },
+  {
+   "say": "Spare government money went to state banks, which helped set off the Panic of 1837.",
+   "gap": 0.4
+  },
+  {
+   "say": "And the government had to start borrowing again.",
+   "gap": 0.3
+  },
+  {
+   "say": "It has owed money ever since."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "$0",
+   "color": "blue"
+  },
+  {
+   "shot": "s06",
+   "text": "$37,000"
+  },
+  {
+   "shot": "s08",
+   "text": "1837"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

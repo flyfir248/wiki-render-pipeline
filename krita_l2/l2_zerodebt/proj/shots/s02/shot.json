@@ -1,0 +1,139 @@
+{
+ "name": "s02 Paid off",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.518,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.518,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "plastered walls",
+    "plank floor",
+    "tall sash windows",
+    "window light on the floor",
+    "shelves of ledgers",
+    "labelled spines",
+    "wall clock",
+    "iron strongroom door"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "jac0.png",
+   "frames": [
+    "jac0.png",
+    "jac1.png",
+    "jac2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "President Andrew Jackson, 67"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.4072,
+     1
+    ],
+    [
+     1.61828,
+     0
+    ],
+    [
+     2.32188,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "green baize desk",
+    "Treasury register",
+    "gold and silver coin",
+    "iron strongbox",
+    "quill",
+    "brass paperweight",
+    "inkpot"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "desk edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF4D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
