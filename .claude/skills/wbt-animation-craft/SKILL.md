@@ -1,11 +1,11 @@
 ---
 name: wbt-animation-craft
-description: Motion, acting, editing and review techniques for Weird But True 2D and 3D animation (Three.js, Blender, Krita, Painted Diorama), distilled from 100 public animation skills. Use with the weird-but-true-visual-style skill when blocking, animating, cutting, sound-syncing or QC-ing any shot.
+description: Motion, acting, editing, thumbnail and delivery techniques for Weird But True 2D and 3D animation (Three.js, Blender, Krita, Painted Diorama), distilled from 100 public animation skills and Anthropic's own skills and creative tools. Use with the weird-but-true-visual-style skill when blocking, animating, cutting, sound-syncing, packaging or QC-ing any shot, Short or thumbnail.
 ---
 
 # Weird But True — Animation Craft
 
-Version 1.0 (21 Dec 2026). A companion to `weird-but-true-visual-style` (v1.3). That skill says what the channel
+Version 1.1 (21 Dec 2026). A companion to `weird-but-true-visual-style` (v1.3). That skill says what the channel
 looks like; this one says how things move, how shots cut together and how to check the motion before a render.
 
 **Order of authority.** The style skill wins every conflict (its numbers, profiles, density gate, Shorts rules,
@@ -16,9 +16,12 @@ that counts. Section 11 lists the conflicts already resolved.
 (99 of 100 repositories; one was unavailable). Nothing here is copied code: every rule is restated in our own words
 and adapted to our engines and limits. `references/skills-catalogue.md` lists every skill, what it does, and what we
 took from it. No third-party skill is installed; read the catalogue before installing one (section 12).
+Version 1.1 adds section 13, from Anthropic's own skills (the public `anthropics/skills` repository) and its creative
+tools (Blender connector, Claude Design); `references/anthropic-sources.md` lists what was read and what was taken.
 
 **How to use it.** Read sections 1-3 before animating any shot, section 4 for 2D characters, section 5 for 3D,
-section 6 when cutting, section 7 for sound timing, section 8 before every render. Add new lessons to section 10.
+section 6 when cutting, section 7 for sound timing, section 8 before every render, section 13 for thumbnails, title
+cards and the upload. Add new lessons to section 10.
 
 ## 1. Determinism (every engine)
 
@@ -295,9 +298,10 @@ motion checks. Iterate on stills: a still costs seconds, a full shot costs minut
    `ffmpeg -ss <t-0.2> -i shot.mp4 -vf "scale=320:-1,tile=12x1" -frames:v 1 strip.png`
 3. **Overview and phone checks.** A contact sheet at 2 frames per second (`fps=2,scale=270:-1,tile=6x5`) and a
    phone-width sheet at 360 px (`fps=1,scale=360:-1,tile=5x3`).
-4. **Automatic motion faults** (candidates for `wbt_frame_qc.py`): a one-frame pop (frame n differs from both
-   neighbours while n-1 and n+1 match); a frozen span of 12+ frames; a black or white frame; a loop seam where frame 0
-   ≠ the frame after the last; an end hold longer than 1.4 s.
+4. **Automatic motion faults:** `python scripts/wbt_deliver_qc.py motion <mp4-or-frame-dir> [--loop]` finds a
+   one-frame pop (frame n differs from both neighbours while n-1 and n+1 match), a frozen span of 12+ frames, a black
+   or white frame, an end hold longer than 1.4 s and, with `--loop`, a seam where the frame after the last ≠ frame 0.
+   It exits 1 on any of them. A held text card is a frozen span too: give it a creep (section 6) or cut sooner.
 5. **Score it like a harsh director.** Score 1-10: hook in the first 2 s, readability at 360 px, motion quality (no
    linear moves, no dead frames), variety (something new every 2-4 s), composition, factual accuracy, sound sync.
    Write the three worst problems with timestamps, fix, re-render only the affected seconds, re-score; ship at 8+.
@@ -343,13 +347,85 @@ No rows yet. Use IDs A-01, A-02, … in the style skill's section 17 format: `| 
 | A number that counts up as a line draws | No running counters across beats (M-02); a line may draw on, the value lands as a fixed card on its spoken word |
 | Film grain 2-3% | Grain ≤ 2% (style 5); off when it bloats files |
 | Bounce and elastic easing for playful motion | Only designed overshoot tied to a force (section 2) |
+| Thin, quiet type on posters and art (Anthropic `canvas-design`) | Thumbnail text cap height ≥ 9% of the height, ≤ 3 words (style 11); thin weights fail at 168 px |
+| Sophisticated, never cartoony; abstract reference over literal subject (`canvas-design`) | The thumbnail shows something the video shows (style 11), in the bright low-poly or Painted Diorama look |
+| `bounce_out`, `elastic_out` and `back_out` easings for GIFs (`slack-gif-creator`) | Not for channel motion (section 2); fine only in review GIFs that copy the shot's own timing |
+| Cream background and the skill's own brand colours in generated viewers (`algorithmic-art`) | Our pinned palettes (style 4.2, 4.3) in anything the audience sees |
 
-## 12. Third-party skills
+## 12. Third-party skills and official tools
 
-None is installed. If one is ever added, read its source first (several download models, call paid APIs such as
+Anthropic's own skills and connectors are covered in section 13; the rules below are for everyone else's. No
+third-party skill is installed. If one is ever added, read its source first (several download models, call paid APIs such as
 ElevenLabs or OpenRouter, or run setup scripts), keep its code out of our repos unless its licence allows it, and run
 its output through both this skill and the style skill. The catalogue marks the few worth a closer look.
 
+## 13. Packaging, review and delivery (from Anthropic's own skills and tools)
+
+Style section 11 sets the thumbnail numbers and section 8 the Shorts frame; this section is how to get there and how
+to prove it before upload. Where anything here disagrees with the style skill, the style skill wins.
+
+### 13.1 Thumbnails and title cards: concept, build, critique, subtract
+
+From Anthropic's `canvas-design` and `frontend-design` skills, adapted to our numbers.
+
+1. **Write before drawing.** Three one-line concepts, each naming: the single subject (the thing the video shows,
+   style 11), the one bold element (the face, the impossible scale, the broken object), the words (≤ 3), the palette
+   pair from style 4.2 or 4.3. Pick one; say in a sentence why it beats the other two.
+2. **Check the plan for defaults.** If the concept would fit any channel's video on the topic, it is a default:
+   change it. Our known defaults to avoid: a dark empty gradient, a red arrow or circle, a shocked face that the video
+   never shows, text across the whole frame, one word in a different colour for no reason.
+3. **Spend boldness in one place.** One element is loud (size, colour or contrast); everything else is quiet and
+   supports it. Text is one family in at most two weights, set as part of the picture (on a surface, in the world's
+   light) where it can be, never a floating sticker over the subject.
+4. **Nothing overlaps, nothing touches the edge.** Text, subject and badge zone each keep clear space; every element
+   sits inside a 5% margin. Check it, don't assume it.
+5. **Critique at the sizes people see.** `python scripts/wbt_deliver_qc.py thumb <png> --kind long|short --sheet
+   sheet.png` checks the measurable parts of style 11 and writes the image at full, 360 px and 168 px (the
+   phone feed) side by side. At 168 px: can you say the subject and read the words in one second? If not, it fails.
+6. **Subtract, don't add.** The second pass removes one thing (a word, a prop, a glow) and sharpens what stays. If
+   the instinct is to add a new shape, stop and make an existing one clearer.
+7. **Owner review in a Design artifact.** When the owner should choose between concepts, lay the two or three finished
+   takes out on one Claude Design canvas (the "Design" artifact type) at real size and feed size, rather than sending
+   loose files. The pipeline's own pick (`fyt/thumbs.py`) still renders the final.
+
+### 13.2 Seeded variation instead of hand-placed sameness
+
+From `algorithmic-art`: every procedural system (scatter, crowds, clouds, debris, rain) takes a `params` object with
+a `seed`, and the same seed always gives the same picture (section 1). To choose a look, render a contact sheet of
+6-9 seeds at quarter size from one frame, pick one, and write the chosen seed into the shot file. Never tune by
+re-running until something looks right: a seed you didn't write down can't be rendered again.
+
+### 13.3 Review loops and GIFs
+
+From `slack-gif-creator`: short review loops travel better than full renders. `python scripts/wbt_deliver_qc.py gif
+<mp4> <out.gif> --start <s> --dur 3` makes a 480 px, 12 fps, 128-colour loop for showing one action or one fix in
+chat or a community post. Use it for the motion strip moments in section 8.2, not instead of watching the render.
+
+### 13.4 Upload gate
+
+`python scripts/wbt_deliver_qc.py upload <mp4> --kind short|long --platforms youtube,instagram,threads` checks the
+final file: 1080×1920 or 1920×1080 (style 8), a standard frame rate, audio present, -14 LUFS ± 1 and true peak ≤
+-1 dBTP (style M-21), and each platform's length limits (YouTube Shorts ≤ 3 min, Instagram Reels 3 s-3 min, Threads
+≤ 5 min, as of Dec 2026). A cross-posted Short must pass for every platform it goes to. Run `motion` and `upload`
+on every final, and `thumb` on every thumbnail, before it enters the upload queue.
+
+### 13.5 Blender through the official connector
+
+Anthropic's Blender connector (April 2026) drives Blender's Python API from Claude Desktop or Claude Code on the same
+machine; it needs Blender 4.2+ and the BlenderMCP add-on, started from Blender each session. Rules for the laptop:
+
+- Save before every request and after every accepted change: the connector edits the open session, and nothing reaches
+  the `.blend` until it is saved.
+- Ask for the Python first on anything that deletes, renames in bulk or touches materials used by more than one
+  object; run it once it has been read.
+- Good uses: count objects per dressing layer against the density gate (style 3A), report polygon count against
+  on-screen size, find what uses a material, clean unused data before a render, set up the blocking keys in section
+  5's studio order.
+- It does not change the heat rule: one render job at a time, and never start a render while another tool is baking.
+
 ## Changelog
+- 1.1 (21 Dec 2026): section 13 (thumbnails, seeded variation, review GIFs, upload gate, Blender connector) from
+  Anthropic's own skills and creative tools; `scripts/wbt_deliver_qc.py` implements the section 8.4 motion faults and
+  the section 13 checks; sources in `references/anthropic-sources.md`.
 - 1.0 (21 Dec 2026): first version, distilled from the 100 skills at claude-skills.art/skills (catalogue in
   `references/skills-catalogue.md`).
