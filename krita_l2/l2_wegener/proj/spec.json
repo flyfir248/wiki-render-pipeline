@@ -1,0 +1,114 @@
+{
+ "project": "proj-wegener-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "HE SAID THE",
+  "CONTINENTS MOVE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 6th, 1912, a German scientist named Alfred Wegener stood up in a museum in Frankfurt.",
+   "gap": 0.3
+  },
+  {
+   "say": "He said the continents had once been joined together, and had slowly drifted apart.",
+   "gap": 0.4
+  },
+  {
+   "say": "Look at a map, he said. South America and Africa fit together like a jigsaw.",
+   "gap": 0.4
+  },
+  {
+   "say": "The rocks and fossil plants on both sides of the Atlantic match too.",
+   "gap": 0.4
+  },
+  {
+   "say": "He called the giant old landmass the Urkontinent, the primal continent.",
+   "gap": 0.4
+  },
+  {
+   "say": "Most experts answered with withering criticism.",
+   "gap": 0.4
+  },
+  {
+   "say": "Wegener died on the Greenland ice in 1930.",
+   "gap": 0.4
+  },
+  {
+   "say": "It took until the 1960s for geologists to agree. The continents really do move."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1912"
+  },
+  {
+   "shot": "s05",
+   "text": "PERFECT FIT"
+  },
+  {
+   "shot": "s09",
+   "text": "1960s",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

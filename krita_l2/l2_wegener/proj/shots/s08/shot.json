@@ -1,0 +1,145 @@
+{
+ "name": "s08 Greenland, 1930",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.942,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.942,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "clouds",
+    "ice sheet",
+    "sastrugi ridges",
+    "far ice dome"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "weg0.png",
+   "frames": [
+    "weg0.png",
+    "weg1.png",
+    "weg2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Wegener on the ice, 1930"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5768000000000002,
+     1
+    ],
+    [
+     1.8133200000000003,
+     0
+    ],
+    [
+     2.6017200000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "camp.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "ice sheet",
+    "sastrugi ridges",
+    "far ice dome",
+    "expedition tent",
+    "guy ropes",
+    "dog sled with lashed crates",
+    "Greenland sled dogs",
+    "traces",
+    "route flag",
+    "route flag"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "ice sheet",
+    "sastrugi ridges",
+    "far ice dome",
+    "snow drift, close",
+    "boot prints"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 120,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.8,
+   "drift": 200
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 700,
+   "color": "#EEF4F8",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

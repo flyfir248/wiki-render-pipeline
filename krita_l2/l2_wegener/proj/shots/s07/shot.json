@@ -1,0 +1,131 @@
+{
+ "name": "s07 Withering criticism",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.088,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.088,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "oak wall panels",
+    "plaster frieze",
+    "arch to the dinosaur hall",
+    "Diplodocus skeleton",
+    "wall map of the world",
+    "map roller cord",
+    "slate board with chalk",
+    "gas chandeliers",
+    "parquet floor",
+    "tiered benches",
+    "audience of scientists"
+   ]
+  },
+  {
+   "src": "benches.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "rows of seated scientists",
+    "bench rails",
+    "papers waved",
+    "bowler hats",
+    "gaslit heads",
+    "scattered notes",
+    "walking canes",
+    "top hat on the bench"
+   ]
+  },
+  {
+   "src": "critics.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    560
+   ],
+   "objects": [
+    "two professors objecting"
+   ]
+  },
+  {
+   "src": "critics_b.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    560
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1420
+   ],
+   "objects": [
+    "front bench, close",
+    "heads in the front row"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 600,
+   "color": "#E8C890",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,119 @@
+{
+ "name": "s09 The ridge",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.51,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    792.0,
+    1.0
+   ],
+   [
+    4.51,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "clouds",
+    "deep Atlantic water",
+    "mid-Atlantic ridge",
+    "rift valley",
+    "magnetic stripes, mirrored",
+    "magma rising"
+   ]
+  },
+  {
+   "src": "surface.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    540
+   ],
+   "objects": [
+    "the South Atlantic",
+    "whitecaps",
+    "sonar pings",
+    "wake",
+    "survey buoy",
+    "second ship on the horizon",
+    "swell lines",
+    "seabirds"
+   ]
+  },
+  {
+   "src": "ship.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    470
+   ],
+   "objects": [
+    "1960s research ship",
+    "stern A-frame",
+    "radar mast"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "ridge rock, close",
+    "vent glow"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#E8F0F4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
