@@ -1,0 +1,114 @@
+{
+ "project": "proj-insulin-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE INJECTION THAT",
+  "SAVED MILLIONS"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 11th, 1922, in Toronto General Hospital, a teenage boy named Leonard Thompson got an injection.",
+   "gap": 0.3
+  },
+  {
+   "say": "He had diabetes, and it was the first ever dose of insulin given to a person.",
+   "gap": 0.4
+  },
+  {
+   "say": "Frederick Banting and Charles Best had been extracting it from the pancreas.",
+   "gap": 0.4
+  },
+  {
+   "say": "But the first batch was impure, and Leonard had an allergic reaction.",
+   "gap": 0.4
+  },
+  {
+   "say": "So the team quickly refined it.",
+   "gap": 0.3
+  },
+  {
+   "say": "Twelve days later, he started daily injections, and he rapidly got better.",
+   "gap": 0.4
+  },
+  {
+   "say": "The next year, Banting and John Macleod won the Nobel Prize, and shared the money with Best and James Collip.",
+   "gap": 0.3
+  },
+  {
+   "say": "Insulin has kept people with diabetes alive ever since."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1922"
+  },
+  {
+   "shot": "s07",
+   "text": "12 DAYS"
+  },
+  {
+   "shot": "s08",
+   "text": "NOBEL 1923",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

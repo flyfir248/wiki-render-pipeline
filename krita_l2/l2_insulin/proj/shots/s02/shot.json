@@ -1,0 +1,142 @@
+{
+ "name": "s02 Leonard",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.992,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.992,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "cream and green walls",
+    "linoleum floor",
+    "tall windows with blinds",
+    "radiators",
+    "winter light on the floor",
+    "ward clock",
+    "iron hospital bed",
+    "bed chart",
+    "iron hospital bed",
+    "bed chart",
+    "iron hospital bed",
+    "bed chart"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "leo0.png",
+   "frames": [
+    "leo0.png",
+    "leo1.png",
+    "leo2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Leonard Thompson, 14"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5968,
+     1
+    ],
+    [
+     1.8363200000000002,
+     0
+    ],
+    [
+     2.63472,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "bed.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "white counterpane",
+    "iron bed rail",
+    "nurse's trolley",
+    "enamel kidney dish",
+    "glass bottles",
+    "temperature chart"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "bed rail, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF8E0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF8E0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

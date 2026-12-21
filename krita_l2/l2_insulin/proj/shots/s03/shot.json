@@ -1,0 +1,141 @@
+{
+ "name": "s03 The first dose",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.264,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.264,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "cream and green walls",
+    "linoleum floor",
+    "tall windows with blinds",
+    "radiators",
+    "winter light on the floor",
+    "ward clock",
+    "iron hospital bed",
+    "bed chart",
+    "iron hospital bed",
+    "bed chart",
+    "iron hospital bed",
+    "bed chart"
+   ]
+  },
+  {
+   "src": "ward.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    960
+   ],
+   "objects": [
+    "iron hospital bed",
+    "bed chart",
+    "nurse's trolley",
+    "enamel kidney dish",
+    "glass bottles",
+    "a nurse",
+    "the doctors",
+    "screens round the bed",
+    "ward screen"
+   ]
+  },
+  {
+   "src": "syr0.png",
+   "frames": [
+    "syr0.png",
+    "syr1.png",
+    "syr2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    760
+   ],
+   "objects": [
+    "the first insulin, drawn into a syringe"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.7371200000000002,
+     1
+    ],
+    [
+     3.4742400000000004,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1400
+   ],
+   "objects": [
+    "bed rail, close",
+    "counterpane"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF8E0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF8E0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
