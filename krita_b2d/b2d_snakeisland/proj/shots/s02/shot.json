@@ -1,0 +1,108 @@
+{
+ "name": "s02 Closed to the public",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.703,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.703,
+    540,
+    792.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "tropical sky",
+    "sun",
+    "clouds",
+    "distant ship",
+    "Atlantic Ocean"
+   ]
+  },
+  {
+   "src": "island.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    380
+   ],
+   "objects": [
+    "the island up close"
+   ]
+  },
+  {
+   "src": "sea.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "whitecaps",
+    "sailboat",
+    "seabirds",
+    "rocks breaking the surface",
+    "swell lines",
+    "foam",
+    "buoy",
+    "flying fish",
+    "warning sign, no words"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "boat bow, left",
+    "boat rail, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#E8F2F4",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

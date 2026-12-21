@@ -1,0 +1,159 @@
+{
+ "name": "s09 Loop: back to the farm",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.124,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    560,
+    950,
+    1.0
+   ],
+   [
+    1.124,
+    540,
+    1000,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "low sun",
+    "big Colorado sky",
+    "cumulus",
+    "red sandstone mesas",
+    "Colorado National Monument",
+    "orchards and fields",
+    "orchard row",
+    "farmyard",
+    "scattered grain",
+    "dirt farm track with ruts",
+    "hay wagon",
+    "dry grass tufts",
+    "cloud shadows on the yard",
+    "white clapboard farmhouse",
+    "porch",
+    "red barn",
+    "hayloft door",
+    "farm windmill",
+    "telegraph wire and posts"
+   ]
+  },
+  {
+   "src": "yard.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "split-rail fence",
+    "chicken coop",
+    "galvanised water trough",
+    "hay bale",
+    "feed sack",
+    "wheelbarrow",
+    "pitchfork against the fence",
+    "hens",
+    "loose feathers"
+   ]
+  },
+  {
+   "src": "farm0.png",
+   "frames": [
+    "farm0.png",
+    "farm1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    60,
+    900
+   ],
+   "objects": [
+    "farmer and Mike crossing the yard"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     900
+    ],
+    [
+     1.124,
+     150,
+     890
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1260
+   ],
+   "objects": [
+    "straw, close",
+    "fence post, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    900,
+    1080,
+    1920
+   ],
+   "color": "#F4E6C4",
+   "opacity": 0.32
+  },
+  {
+   "kind": "haze",
+   "y": 980,
+   "height": 300,
+   "color": "#F0B890",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

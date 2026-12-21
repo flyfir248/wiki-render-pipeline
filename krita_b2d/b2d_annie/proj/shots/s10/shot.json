@@ -1,0 +1,135 @@
+{
+ "name": "s10 The real Annie",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.506,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.506,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "brick tenements",
+    "fire escapes",
+    "washing lines"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "the character"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2024000000000004,
+     1
+    ],
+    [
+     2.53276,
+     0
+    ],
+    [
+     3.5789000000000004,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "family photograph",
+    "teapot",
+    "cups",
+    "candle",
+    "lace cloth",
+    "bread"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

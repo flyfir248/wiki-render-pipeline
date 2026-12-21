@@ -1,0 +1,150 @@
+{
+ "name": "s08 The 4th of July twice",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.693,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.06
+   ],
+   [
+    6.693,
+    540,
+    920,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "tropical sky",
+    "cumulus",
+    "tropical sky",
+    "waterfall",
+    "volcanic ridges",
+    "rainforest",
+    "reef surf line",
+    "lagoon",
+    "coral heads",
+    "three-masted sailing ship",
+    "furled sails and rigging",
+    "three-masted sailing ship",
+    "furled sails and rigging",
+    "verandah",
+    "green shutters",
+    "1890s trading house",
+    "white sand",
+    "shells",
+    "coconut palm",
+    "coconut palm",
+    "sepia 1892 wash"
+   ]
+  },
+  {
+   "src": "shore.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "fine mats",
+    "carved fale posts",
+    "Samoan fale",
+    "rolled woven blinds",
+    "flagpole with the Stars and Stripes",
+    "bunting",
+    "outrigger canoe",
+    "trade crates",
+    "kava bowl"
+   ]
+  },
+  {
+   "src": "cel0.png",
+   "frames": [
+    "cel0.png",
+    "cel1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    930
+   ],
+   "objects": [
+    "villagers celebrating, 1892"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     3.3465,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1240
+   ],
+   "objects": [
+    "sand, close",
+    "palm frond, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 260,
+   "color": "#E8F4F8",
+   "opacity": 0.2
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 380
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

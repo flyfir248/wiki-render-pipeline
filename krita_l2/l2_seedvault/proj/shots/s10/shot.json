@@ -1,0 +1,113 @@
+{
+ "name": "s10 Permafrost",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.805,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    764.0,
+    1.0
+   ],
+   [
+    2.805,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "polar night sky",
+    "stars",
+    "aurora curtains",
+    "Svalbard peaks",
+    "snow gullies"
+   ]
+  },
+  {
+   "src": "section.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    780
+   ],
+   "objects": [
+    "snow skin",
+    "frozen strata",
+    "ice lenses",
+    "permafrost line",
+    "access tunnel cut-away",
+    "vault chambers",
+    "temperature probe",
+    "vent stack"
+   ]
+  },
+  {
+   "src": "vault.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    80,
+    500
+   ],
+   "objects": [
+    "Seed Vault entrance",
+    "light artwork",
+    "steel door",
+    "door lamp",
+    "concrete formwork"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "ice crystals, left",
+    "ice crystals, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 80,
+   "color": "#FFFFFF",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 320,
+   "color": "#9AB8D8",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

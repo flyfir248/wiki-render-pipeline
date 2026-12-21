@@ -1,0 +1,154 @@
+{
+ "name": "s08 Opening day",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.671,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.671,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "sky over the Golden Gate",
+    "Marin Headlands",
+    "chaparral gullies",
+    "San Francisco hills",
+    "chaparral gullies",
+    "San Francisco skyline, 1930s",
+    "pastel houses on the hills",
+    "Fort Point",
+    "Pacific chop",
+    "whitecaps",
+    "the two towers",
+    "main cables and suspenders",
+    "the deck",
+    "gulls"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "gir0.png",
+   "frames": [
+    "gir0.png",
+    "gir1.png",
+    "gir2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    540
+   ],
+   "objects": [
+    "a girl on opening day"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.4684,
+     1
+    ],
+    [
+     1.68866,
+     0
+    ],
+    [
+     2.42286,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "crowd.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "opening-day crowd",
+    "roadway",
+    "orange railing",
+    "flags",
+    "hats waving",
+    "balloons"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "suspender cable, close",
+    "roadway, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#EEF0F2",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "color": "#E8B83A",
+   "drift": 120,
+   "life": 4
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

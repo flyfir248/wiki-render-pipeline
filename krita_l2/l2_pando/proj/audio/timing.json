@@ -1,0 +1,44 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 2.88,
+  "show": "This forest in Utah looks like thousands of trees."
+ },
+ {
+  "line": 1,
+  "start": 3.18,
+  "end": 4.481,
+  "show": "It's actually one."
+ },
+ {
+  "line": 2,
+  "start": 5.081,
+  "end": 10.457,
+  "show": "Pando is a single aspen, with around 47,000 trunks sharing one root system."
+ },
+ {
+  "line": 3,
+  "start": 10.857,
+  "end": 15.081,
+  "show": "It covers 43 hectares, and weighs an estimated 6,000 tonnes."
+ },
+ {
+  "line": 4,
+  "start": 15.381,
+  "end": 17.92,
+  "show": "That makes it the heaviest living thing we know of."
+ },
+ {
+  "line": 5,
+  "start": 18.32,
+  "end": 20.56,
+  "show": "Its name is Latin for: I spread."
+ },
+ {
+  "line": 6,
+  "start": 20.96,
+  "end": 25.035,
+  "show": "But deer and elk keep eating its young shoots, so fences now protect it."
+ }
+]

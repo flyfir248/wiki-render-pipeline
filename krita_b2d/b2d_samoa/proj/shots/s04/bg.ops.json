@@ -1,0 +1,1 @@
+{"W": 1320, "H": 2300, "name": "bg", "objects": ["shop wall", "wooden planks", "nail"], "ops": [{"op": "poly", "pts": [[0, 0], [1320, 0], [1320, 2300], [0, 2300]], "col": "#E8DCC0", "alpha": 1.0, "grad": 0.3, "light": [1, -1], "streak": 0.06, "clip": null, "id": 1}]}

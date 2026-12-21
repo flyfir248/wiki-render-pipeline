@@ -1,0 +1,125 @@
+{
+ "name": "s01 New York Harbor, 1 Jan 1892",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.931,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.06
+   ],
+   [
+    4.931,
+    560,
+    950,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "cold dawn sky",
+    "low winter sun",
+    "choppy harbor water",
+    "distant Manhattan and Jersey shores",
+    "Statue of Liberty in the distance",
+    "arched windows",
+    "snow on the roof",
+    "slate roof",
+    "corner turrets",
+    "flags on the turrets",
+    "clock in the gable",
+    "main entrance pavilion",
+    "wooden Ellis Island station, 1892",
+    "timber pier and bollards",
+    "falling snow"
+   ]
+  },
+  {
+   "src": "boats.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1120
+   ],
+   "objects": [
+    "ferry barge",
+    "sailing tug",
+    "pilings with snow caps",
+    "pilings with snow caps",
+    "ice floes",
+    "gulls",
+    "floating crates",
+    "channel buoy"
+   ]
+  },
+  {
+   "src": "trio.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    940
+   ],
+   "objects": [
+    "Annie and her brothers looking at the new station"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1120
+   ],
+   "objects": [
+    "wet deck planks, close",
+    "ship rail, close",
+    "steamer trunk, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 320,
+   "color": "#D8DEE6",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

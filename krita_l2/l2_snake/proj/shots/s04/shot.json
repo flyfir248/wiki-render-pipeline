@@ -1,0 +1,157 @@
+{
+ "name": "s04 The golden lancehead",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.902,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.902,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sunlit gaps in the canopy",
+    "distant trees in green haze",
+    "ju\u00e7ara palms",
+    "ju\u00e7ara palms",
+    "ju\u00e7ara palms",
+    "tree ferns",
+    "sub-canopy trees",
+    "forked canopy trees",
+    "hanging lianas",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "bromeliads",
+    "epiphytes on the trunks",
+    "understory leaves"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "branchmid.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    820
+   ],
+   "objects": [
+    "bromeliads",
+    "bromeliads",
+    "wild orchids",
+    "hanging moss",
+    "lichen on the bark",
+    "liana",
+    "philodendron leaves"
+   ]
+  },
+  {
+   "src": "sn0.png",
+   "frames": [
+    "sn0.png",
+    "sn1.png",
+    "sn2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -10,
+    700
+   ],
+   "objects": [
+    "golden lancehead"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.6657,
+     1
+    ],
+    [
+     0.951,
+     0
+    ],
+    [
+     1.4264999999999999,
+     2
+    ],
+    [
+     1.55964,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "leaves, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 700,
+   "angle": -12,
+   "count": 4,
+   "color": "#FFF6D0",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

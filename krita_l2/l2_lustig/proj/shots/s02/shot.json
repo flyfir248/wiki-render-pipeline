@@ -1,0 +1,145 @@
+{
+ "name": "s02 He read about the repairs",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.968,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.968,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pearl Paris sky",
+    "soft clouds",
+    "low sun",
+    "Paris rooftops",
+    "chimney pots",
+    "Eiffel Tower",
+    "puddled-iron lattice",
+    "repair scaffolding",
+    "crane",
+    "Paris rooftops",
+    "chimney pots",
+    "cobbled street"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "cafe.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1150
+   ],
+   "objects": [
+    "striped cafe awning",
+    "bistro table and chairs",
+    "bistro table and chairs",
+    "Paris street lamp",
+    "cafe terrace",
+    "pigeon",
+    "potted bay tree"
+   ]
+  },
+  {
+   "src": "lus0.png",
+   "frames": [
+    "lus0.png",
+    "lus1.png",
+    "lus2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    470
+   ],
+   "objects": [
+    "Lustig"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1872,
+     1
+    ],
+    [
+     1.36528,
+     0
+    ],
+    [
+     1.9588800000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1240
+   ],
+   "objects": [
+    "bistro table top, close",
+    "coffee cup and absinthe glass",
+    "bentwood chair, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    700,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 320,
+   "color": "#E8DCD0",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

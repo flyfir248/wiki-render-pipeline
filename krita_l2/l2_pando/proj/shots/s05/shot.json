@@ -1,0 +1,176 @@
+{
+ "name": "s05 Hand on bark",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.31,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    560,
+    960,
+    1.04
+   ],
+   [
+    2.31,
+    520,
+    960,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "autumn sky",
+    "cumulus clouds",
+    "afternoon sun",
+    "Fishlake plateau",
+    "spruce ridge",
+    "distant golden aspens",
+    "autumn meadow",
+    "fallen leaves",
+    "grass tufts",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "rg0.png",
+   "frames": [
+    "rg0.png",
+    "rg1.png",
+    "rg2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    200,
+    760
+   ],
+   "objects": [
+    "the ranger"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9702,
+     1
+    ],
+    [
+     1.1088,
+     0
+    ],
+    [
+     1.617,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "trunk.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    -100
+   ],
+   "objects": [
+    "quaking aspen",
+    "aspen bark",
+    "black bark eyes",
+    "lichen",
+    "knots",
+    "branch scars"
+   ]
+  },
+  {
+   "src": "floor.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    1400
+   ],
+   "objects": [
+    "golden shrubs",
+    "ferns",
+    "leaf litter"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1550
+   ],
+   "objects": [
+    "leaves, out of focus",
+    "twig"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 45,
+   "color": "#F6D86A",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "shafts",
+   "x": 850,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

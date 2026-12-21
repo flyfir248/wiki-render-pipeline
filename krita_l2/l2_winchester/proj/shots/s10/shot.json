@@ -1,0 +1,147 @@
+{
+ "name": "s10 The easy-riser stairs",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.436,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.436,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "damask wallpaper",
+    "picture rail",
+    "oak wainscot",
+    "parquet",
+    "Tiffany stained-glass window",
+    "gasolier"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "stair.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    900
+   ],
+   "objects": [
+    "switchback stairs with two-inch steps",
+    "velvet curtain",
+    "framed photograph",
+    "wall sconce",
+    "stair runner",
+    "banister post",
+    "hat stand with a bonnet"
+   ]
+  },
+  {
+   "src": "climb0.png",
+   "frames": [
+    "climb0.png",
+    "climb1.png",
+    "climb2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    180,
+    820
+   ],
+   "objects": [
+    "Sarah, older, on the easy-riser stairs"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5526,
+     1
+    ],
+    [
+     2.8834,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     180,
+     820
+    ],
+    [
+     4.436,
+     300,
+     760
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1300
+   ],
+   "objects": [
+    "newel post, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 820,
+   "angle": -12,
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 0.96,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

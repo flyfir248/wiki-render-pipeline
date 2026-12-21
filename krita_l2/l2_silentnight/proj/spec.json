@@ -1,0 +1,31 @@
+{
+ "project": "proj-silentnight-b2d",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": ["THE CAROL FIRST", "PLAYED ON A GUITAR"],
+ "dramatized": ["s02", "s04", "s05", "s07"],
+ "lines": [
+  {"say": "On Christmas Eve 1818, in a small village church in Austria, there was a problem.", "gap": 0.3},
+  {"say": "Floods from the river may have damaged the organ.", "gap": 0.4},
+  {"say": "So the young priest, Joseph Mohr, brought the organist a poem he had written two years earlier.", "gap": 0.4},
+  {"say": "He asked Franz Gruber for a melody that could be played on a guitar.", "gap": 0.4},
+  {"say": "That night, the two men sang it together at midnight mass. It was called Stille Nacht.", "gap": 0.4},
+  {"say": "Today we know it as Silent Night. It has been translated into around three hundred languages.", "show": "Today we know it as Silent Night. It has been translated into around 300 languages."}
+ ],
+ "emphasis": [
+  {"shot": "s01", "text": "24 DEC 1818", "color": "blue"},
+  {"shot": "s09", "text": "300 LANGUAGES"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.5, "size": "medium"},
+  {"id": "s03", "line": 1, "size": "wide"},
+  {"id": "s04", "line": 2, "size": "medium"},
+  {"id": "s05", "line": 3, "size": "medium"},
+  {"id": "s06", "line": 4, "share": 1.0, "size": "wide"},
+  {"id": "s07", "line": 4, "share": 1.0, "size": "medium"},
+  {"id": "s08", "line": 5, "share": 0.8, "size": "wide"},
+  {"id": "s09", "line": 5, "share": 1.0, "size": "wide"},
+  {"id": "s10", "line": 5, "share": 0.4, "size": "wide"}
+ ]
+}

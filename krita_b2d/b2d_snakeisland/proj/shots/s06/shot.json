@@ -1,0 +1,108 @@
+{
+ "name": "s06 Rising seas",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.373,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.373,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pale sky",
+    "sun",
+    "mainland forest",
+    "the sea, ages ago",
+    "hills"
+   ]
+  },
+  {
+   "src": "land.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "old land bridge",
+    "flooding shoreline",
+    "waves",
+    "drowned valleys",
+    "sand bars",
+    "reeds",
+    "rocks",
+    "gulls"
+   ]
+  },
+  {
+   "src": "island.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -10,
+    800
+   ],
+   "objects": [
+    "the island, cut off"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "wave, left",
+    "wave, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#E8F2F4",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.0,
+  "saturation": 0.85
+ },
+ "vignette": 0.25
+}

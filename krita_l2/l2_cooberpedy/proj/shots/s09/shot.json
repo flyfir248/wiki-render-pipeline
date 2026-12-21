@@ -1,0 +1,123 @@
+{
+ "name": "s09 Forty-five in the shade",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.832,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.832,
+    540,
+    960,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "white-hot sun",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "empty main street",
+    "corrugated iron shops",
+    "verandahs",
+    "corrugated iron shops",
+    "verandahs",
+    "corrugated iron shops",
+    "verandahs",
+    "corrugated iron shops",
+    "verandahs",
+    "sleeping dog",
+    "heat shimmer"
+   ]
+  },
+  {
+   "src": "street.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -60,
+    1000
+   ],
+   "objects": [
+    "wooden bench",
+    "roo bar",
+    "dusty white ute",
+    "rubbish bin",
+    "old fuel bowser",
+    "hand-painted shop sign",
+    "water trough"
+   ]
+  },
+  {
+   "src": "therm.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    600,
+    560
+   ],
+   "objects": [
+    "shade thermometer"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    -200
+   ],
+   "objects": [
+    "verandah post",
+    "saltbush"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 420,
+   "color": "#FFF0D0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.02,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

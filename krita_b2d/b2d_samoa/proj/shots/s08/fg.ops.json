@@ -1,0 +1,1 @@
+{"W": 1300, "H": 500, "name": "fg", "objects": ["barrels, left", "rope coil, right"], "ops": [{"op": "ellipse", "c": [80, 400], "r": [240, 160], "col": "#5A4A3A", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 1}, {"op": "ellipse", "c": [1180, 400], "r": [240, 160], "col": "#5A4A3A", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 2}]}

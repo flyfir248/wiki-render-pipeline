@@ -1,0 +1,31 @@
+{
+ "project": "proj-redcrabs-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": ["THE ISLAND WHERE", "CRABS CLOSE THE ROADS"],
+ "dramatized": ["s04", "s09"],
+ "lines": [
+  {"say": "Every year on Christmas Island, in the Indian Ocean, the forest floor starts to move.", "gap": 0.3},
+  {"say": "Tens of millions of red crabs leave their burrows and march to the sea.", "gap": 0.4},
+  {"say": "They wait for the first big rains of the wet season, and time the trip to the phase of the moon.", "gap": 0.4},
+  {"say": "Rangers close roads, and the island has built crab tunnels, and even a bridge just for crabs.", "gap": 0.4},
+  {"say": "At the shore, each female releases about a hundred thousand eggs into the waves, just before dawn.", "gap": 0.4},
+  {"say": "About a month later, in good years, the beaches turn red again, with tiny baby crabs marching home.", "show": "About a month later, in good years, the beaches turn red again, with tiny baby crabs marching home."}
+ ],
+ "emphasis": [
+  {"shot": "s03", "text": "MILLIONS", "color": "blue"},
+  {"shot": "s07", "text": "100,000 EGGS"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.6, "size": "wide"},
+  {"id": "s03", "line": 1, "size": "wide"},
+  {"id": "s04", "line": 2, "share": 1.0, "size": "medium"},
+  {"id": "s05", "line": 2, "share": 0.7, "size": "wide"},
+  {"id": "s06", "line": 3, "share": 1.0, "size": "wide"},
+  {"id": "s07", "line": 4, "size": "wide"},
+  {"id": "s08", "line": 5, "share": 1.0, "size": "wide"},
+  {"id": "s09", "line": 5, "share": 0.7, "size": "medium"},
+  {"id": "s10", "line": 5, "share": 0.4, "size": "wide"}
+ ]
+}

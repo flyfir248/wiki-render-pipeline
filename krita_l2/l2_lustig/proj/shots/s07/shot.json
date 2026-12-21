@@ -1,0 +1,162 @@
+{
+ "name": "s07 He left town",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.02,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    468.0,
+    960,
+    1.0
+   ],
+   [
+    2.02,
+    612.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "hanging station lamps",
+    "iron and glass train shed",
+    "station clock",
+    "platform",
+    "brass steam dome",
+    "cab window",
+    "buffer beam",
+    "steam",
+    "steam locomotive",
+    "wagon-lits carriage"
+   ]
+  },
+  {
+   "src": "platform.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1100
+   ],
+   "objects": [
+    "steamer trunks",
+    "departures board",
+    "platform clock",
+    "porter trolley",
+    "travellers",
+    "pigeons on the platform",
+    "poster kiosk",
+    "platform edge line",
+    "newspaper boy satchel"
+   ]
+  },
+  {
+   "src": "go0.png",
+   "frames": [
+    "go0.png",
+    "go1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    60,
+    960
+   ],
+   "objects": [
+    "Lustig leaving with a suitcase"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.8,
+     0
+    ],
+    [
+     1.2,
+     1
+    ],
+    [
+     1.6,
+     0
+    ],
+    [
+     2.0,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     960
+    ],
+    [
+     2.02,
+     260,
+     950
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1100
+   ],
+   "objects": [
+    "steam, close",
+    "iron column, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 500,
+   "color": "#F0F0EC",
+   "opacity": 0.3
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,134 @@
+{
+ "name": "s09 Then the camera failed, 2000",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.128,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.128,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corridor walls",
+    "fluorescent lights",
+    "notice board",
+    "framed photos of past keepers",
+    "terrazzo floor",
+    "office door"
+   ]
+  },
+  {
+   "src": "night.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1100
+   ],
+   "objects": [
+    "desk",
+    "VHS recorder stack",
+    "status lights",
+    "tapes",
+    "cables",
+    "desk lamp, off",
+    "cold mug",
+    "logbook open at 2000"
+   ]
+  },
+  {
+   "src": "cam0.png",
+   "frames": [
+    "cam0.png",
+    "cam1.png",
+    "cam2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    40,
+    760
+   ],
+   "objects": [
+    "camera fails as the ninth drop falls"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7448,
+     1
+    ],
+    [
+     1.3832000000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "desk edge, close",
+    "maintenance report, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#B8D8F0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#3A4A6A",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

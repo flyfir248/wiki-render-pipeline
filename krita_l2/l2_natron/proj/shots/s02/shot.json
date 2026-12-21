@@ -1,0 +1,133 @@
+{
+ "name": "s02 From above",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.032,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    820,
+    1.0
+   ],
+   [
+    2.032,
+    540,
+    1000,
+    1.07
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "hazy sky",
+    "Rift Valley escarpment",
+    "Ol Doinyo Lengai volcano",
+    "red lake",
+    "soda swirls",
+    "red water swirls",
+    "salt crust",
+    "white trona crust",
+    "salt flats"
+   ]
+  },
+  {
+   "src": "flats.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1050
+   ],
+   "objects": [
+    "salt islands",
+    "river channels",
+    "crust ridges",
+    "dirt track",
+    "thorn trees",
+    "thorn trees",
+    "thorn trees",
+    "boma",
+    "acacia",
+    "pale pebbles",
+    "rocks"
+   ]
+  },
+  {
+   "src": "cloud.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -100,
+    500
+   ],
+   "objects": [
+    "drifting cloud"
+   ],
+   "path": [
+    [
+     0,
+     -160,
+     520
+    ],
+    [
+     2.032,
+     40,
+     480
+    ]
+   ]
+  },
+  {
+   "src": "frame.png",
+   "layer": "FG",
+   "depth": 1.0,
+   "pos": [
+    -160,
+    -250
+   ],
+   "objects": [
+    "window frame",
+    "rivets",
+    "aircraft wing strut"
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 600,
+   "height": 300,
+   "color": "#F4D6C0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 20,
+   "box": [
+    100,
+    300,
+    1000,
+    1600
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

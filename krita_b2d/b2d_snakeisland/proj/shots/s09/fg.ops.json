@@ -1,0 +1,1 @@
+{"W": 1300, "H": 500, "name": "fg", "objects": ["rocks, left", "rocks, right"], "ops": [{"op": "ellipse", "c": [60, 380], "r": [260, 150], "col": "#3A3A3E", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 1}, {"op": "ellipse", "c": [1240, 380], "r": [260, 150], "col": "#3A3A3E", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 2}]}

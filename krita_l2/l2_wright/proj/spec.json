@@ -1,0 +1,146 @@
+{
+ "project": "proj-wright-flyer-b2d",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "drone_hz": 58,
+ "hook": [
+  "THE FIRST FLIGHT",
+  "LASTED 12 SECONDS"
+ ],
+ "dramatized": [
+  "s01",
+  "s03",
+  "s04",
+  "s05",
+  "s06",
+  "s07",
+  "s08"
+ ],
+ "characters": {
+  "orville": {
+   "seed": 1903,
+   "desc": "Orville Wright in 1903, a slim American man of thirty-two with a neat dark moustache and short dark hair, dark wool three-piece suit, white shirt with a stiff high white collar, dark tie, gentle friendly face"
+  },
+  "wilbur": {
+   "seed": 1867,
+   "desc": "Wilbur Wright in 1903, a lean American man of thirty-six, clean-shaven with a long narrow face and receding hair, dark wool suit, white shirt with a stiff high white collar, dark tie, dark flat cap"
+  }
+ },
+ "lines": [
+  {
+   "say": "On December seventeenth, nineteen oh three, a machine flew for twelve seconds.",
+   "show": "On December 17, 1903, a machine flew for 12 seconds.",
+   "gap": 0.3
+  },
+  {
+   "say": "Orville Wright was lying flat on the lower wing, steering.",
+   "gap": 0.3
+  },
+  {
+   "say": "It went just a hundred and twenty feet.",
+   "show": "It went just 120 feet.",
+   "gap": 0.5
+  },
+  {
+   "say": "They flew four times that day.",
+   "gap": 0.2
+  },
+  {
+   "say": "The last, with Wilbur, lasted fifty-nine seconds.",
+   "show": "The last, with Wilbur, lasted 59 seconds.",
+   "gap": 0.4
+  },
+  {
+   "say": "Then a gust of wind flipped the Flyer, and it never flew again.",
+   "gap": 0.5
+  },
+  {
+   "say": "Today it hangs in the Smithsonian, in Washington.",
+   "show": "Today it hangs in the Smithsonian, in Washington."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "12 SECONDS"
+  },
+  {
+   "shot": "s05",
+   "text": "120 FT"
+  },
+  {
+   "shot": "s07",
+   "text": "59 SECONDS",
+   "color": "blue",
+   "y": 0.22
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.3,
+   "size": "wide",
+   "purpose": "hook: the machine leaves the ground"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.9,
+   "size": "medium",
+   "purpose": "the 12 seconds: a stopwatch in a gloved hand"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "medium",
+   "purpose": "Orville flat on the lower wing"
+  },
+  {
+   "id": "s04",
+   "line": 1,
+   "share": 0.8,
+   "size": "close",
+   "purpose": "close: his face into the wind"
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "share": 1.2,
+   "size": "wide",
+   "purpose": "scale: 120 feet over the sand"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "size": "wide",
+   "purpose": "the brothers take turns: Wilbur at the camp"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "medium",
+   "purpose": "59 seconds: Wilbur flies far over the dunes"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "share": 1.1,
+   "size": "medium",
+   "purpose": "the gust: the Flyer wrecked on the sand"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "size": "wide",
+   "purpose": "today: hanging in the museum"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.6,
+   "size": "wide",
+   "purpose": "loop: back to the dunes, the Flyer lifts again"
+  }
+ ]
+}

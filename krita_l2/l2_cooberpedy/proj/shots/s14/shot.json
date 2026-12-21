@@ -1,0 +1,182 @@
+{
+ "name": "s14 The name",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.768,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1300,
+    1.15
+   ],
+   [
+    3.768,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starry outback sky",
+    "Milky Way",
+    "moon",
+    "Breakaways ridge, mesa line",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "mullock heaps to the horizon",
+    "open mine shafts",
+    "solar panel",
+    "satellite dish",
+    "TV aerial",
+    "sandstone hillside home",
+    "arched front door",
+    "windows cut in rock",
+    "ventilation shafts"
+   ]
+  },
+  {
+   "src": "yard.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -60,
+    1080
+   ],
+   "objects": [
+    "clothesline",
+    "roo bar",
+    "dusty white ute",
+    "corrugated rainwater tank",
+    "red letterbox",
+    "saltbush",
+    "wheelbarrow",
+    "dog kennel",
+    "lantern",
+    "tyre tracks",
+    "gibber stones"
+   ]
+  },
+  {
+   "src": "opa0.png",
+   "frames": [
+    "opa0.png",
+    "opa1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    240,
+    700
+   ],
+   "objects": [
+    "walking home with a lantern"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.45,
+     1
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.35,
+     1
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     2.25,
+     1
+    ],
+    [
+     2.7,
+     0
+    ],
+    [
+     3.15,
+     1
+    ],
+    [
+     3.6,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     160,
+     830
+    ],
+    [
+     3.768,
+     290,
+     770
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1380
+   ],
+   "objects": [
+    "weathered sandstone boulder",
+    "rusty steel star picket",
+    "gibber stones, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 260,
+   "color": "#3A4A7A",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#B8C8F0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05
+ },
+ "vignette": 0.25
+}

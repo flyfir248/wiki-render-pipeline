@@ -1,0 +1,114 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.152,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.152,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter night sky",
+    "stars",
+    "moon",
+    "snowy Alps",
+    "snowfield"
+   ]
+  },
+  {
+   "src": "../s01/church.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -10,
+    420
+   ],
+   "objects": [
+    "St Nicholas church, Oberndorf"
+   ]
+  },
+  {
+   "src": "../s01/houses.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    950
+   ],
+   "objects": [
+    "snowy cottages",
+    "lit windows",
+    "fir tree",
+    "fence",
+    "woodpile",
+    "chimney smoke",
+    "sledge",
+    "footprints"
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "snowbank, left",
+    "fir, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.55
+  },
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 400,
+   "color": "#8A9AC8",
+   "opacity": 0.25
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

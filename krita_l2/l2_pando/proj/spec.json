@@ -1,0 +1,114 @@
+{
+ "project": "proj-pando-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THIS FOREST",
+  "IS ONE TREE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "This forest in Utah looks like thousands of trees.",
+   "gap": 0.3
+  },
+  {
+   "say": "It's actually one.",
+   "gap": 0.6
+  },
+  {
+   "say": "Pando is a single aspen, with around forty-seven thousand trunks sharing one root system.",
+   "show": "Pando is a single aspen, with around 47,000 trunks sharing one root system.",
+   "gap": 0.4
+  },
+  {
+   "say": "It covers forty-three hectares, and weighs an estimated six thousand tonnes.",
+   "show": "It covers 43 hectares, and weighs an estimated 6,000 tonnes.",
+   "gap": 0.3
+  },
+  {
+   "say": "That makes it the heaviest living thing we know of.",
+   "gap": 0.4
+  },
+  {
+   "say": "Its name is Latin for: I spread.",
+   "gap": 0.4
+  },
+  {
+   "say": "But deer and elk keep eating its young shoots, so fences now protect it."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "1 TREE"
+  },
+  {
+   "shot": "s04",
+   "text": "47,000"
+  },
+  {
+   "shot": "s06",
+   "text": "6,000 TONNES",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "medium"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "share": 1.4,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

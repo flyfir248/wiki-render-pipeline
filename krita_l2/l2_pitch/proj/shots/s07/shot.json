@@ -1,0 +1,139 @@
+{
+ "name": "s07 The keeper, 1988",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.66,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.66,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corridor walls",
+    "fluorescent lights",
+    "notice board",
+    "framed photos of past keepers",
+    "terrazzo floor",
+    "office door"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "office.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1100
+   ],
+   "objects": [
+    "desk",
+    "glass beaker with fallen drops",
+    "a drop of pitch",
+    "the pitch drop in its bell jar",
+    "1980s computer",
+    "logbook",
+    "biscuit tin",
+    "desk lamp"
+   ]
+  },
+  {
+   "src": "cus0.png",
+   "frames": [
+    "cus0.png",
+    "cus1.png",
+    "cus2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    470
+   ],
+   "objects": [
+    "the keeper"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.064,
+     1
+    ],
+    [
+     1.2236,
+     0
+    ],
+    [
+     1.7556000000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "desk edge, close",
+    "saucer, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#E8ECF0",
+   "opacity": 0.18
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

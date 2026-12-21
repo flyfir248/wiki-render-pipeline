@@ -1,0 +1,143 @@
+{
+ "name": "s09 Mouth full",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.227,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.227,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "living room wallpaper",
+    "window with fireworks",
+    "TV showing the clock",
+    "sideboard",
+    "house plant",
+    "framed photos",
+    "paper garland",
+    "curtains",
+    "parquet floor"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    520
+   ],
+   "objects": [
+    "Lucia"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.8908,
+     1
+    ],
+    [
+     1.0244199999999999,
+     0
+    ],
+    [
+     1.44755,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "table.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1330
+   ],
+   "objects": [
+    "twelve grapes on a plate",
+    "cava flutes",
+    "cava bottle in ice",
+    "lace tablecloth",
+    "turr\u00f3n",
+    "polvorones",
+    "party poppers",
+    "confetti"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "cava flute, close",
+    "grapes, close"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 200,
+   "height": 900,
+   "color": "#FFD8A0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.03,
+  "saturation": 1.05
+ },
+ "vignette": 0.25
+}

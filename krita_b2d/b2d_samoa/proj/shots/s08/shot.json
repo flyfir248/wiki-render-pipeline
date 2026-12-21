@@ -1,0 +1,113 @@
+{
+ "name": "s08 1892",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.693,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.693,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sepia sky",
+    "clouds",
+    "hills",
+    "harbour",
+    "old jetty"
+   ]
+  },
+  {
+   "src": "harbour.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "wooden pier",
+    "barrels",
+    "crates",
+    "traders",
+    "rowing boats",
+    "flags",
+    "bunting",
+    "warehouse"
+   ]
+  },
+  {
+   "src": "ships.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    40,
+    700
+   ],
+   "objects": [
+    "trading ships, 1892"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "barrels, left",
+    "rope coil, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F2E2C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 400
+  }
+ ],
+ "grade": {
+  "saturation": 0.6,
+  "contrast": 1.04
+ },
+ "vignette": 0.25
+}

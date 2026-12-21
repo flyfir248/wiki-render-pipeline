@@ -1,0 +1,139 @@
+{
+ "name": "s08 First withdrawal",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.116,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.08
+   ],
+   [
+    3.116,
+    540,
+    980,
+    1.02
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corrugated steel tube",
+    "concrete tunnel",
+    "ceiling lamps",
+    "cable trays",
+    "pipes",
+    "yellow guide line",
+    "far doors",
+    "frost"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "crates.png",
+   "layer": "MID",
+   "depth": 0.85,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "export crates",
+    "shipping labels",
+    "pallet",
+    "clipboard",
+    "door frame",
+    "wall lamp"
+   ]
+  },
+  {
+   "src": "kp0.png",
+   "frames": [
+    "kp0.png",
+    "kp1.png",
+    "kp2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "the keeper"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.2464000000000002,
+     1
+    ],
+    [
+     1.4333600000000002,
+     0
+    ],
+    [
+     2.05656,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    700,
+    1600
+   ],
+   "objects": [
+    "crate edge"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "x": 760,
+   "angle": -8,
+   "count": 4,
+   "color": "#FFF8E0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

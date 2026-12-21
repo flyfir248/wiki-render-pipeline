@@ -1,0 +1,139 @@
+{
+ "name": "s02 Bed on Thursday",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.58,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.58,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "stars",
+    "moon",
+    "reef surf line",
+    "lagoon",
+    "coral heads",
+    "fale posts",
+    "thatch ceiling",
+    "rolled blind"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "room.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1230
+   ],
+   "objects": [
+    "fine mat floor",
+    "bed with pillow",
+    "mosquito net",
+    "kerosene lamp",
+    "alarm clock",
+    "Bible on a stool"
+   ]
+  },
+  {
+   "src": "sin0.png",
+   "frames": [
+    "sin0.png",
+    "sin1.png",
+    "sin2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    480
+   ],
+   "objects": [
+    "Sina"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.032,
+     1
+    ],
+    [
+     1.1868,
+     0
+    ],
+    [
+     1.7028,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "sheet fold, close",
+    "hibiscus-print pillow"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE6A0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#2A3A6A",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,136 @@
+{
+ "name": "s10 Tiny steps",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.436,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.436,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "damask wallpaper",
+    "stained-glass window",
+    "wood panelling",
+    "gas chandelier",
+    "portrait on the wall"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "the character"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.7744,
+     1
+    ],
+    [
+     2.04056,
+     0
+    ],
+    [
+     2.8834,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "tiny-step staircase",
+    "banister",
+    "balusters",
+    "runner carpet",
+    "newel post",
+    "floorboards"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

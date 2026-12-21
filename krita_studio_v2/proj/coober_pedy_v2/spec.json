@@ -1,0 +1,2119 @@
+{
+ "project": "proj-coober-pedy-v2",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "drone_hz": 55,
+ "hook": [
+  "HALF THIS TOWN",
+  "LIVES UNDERGROUND"
+ ],
+ "dramatized": [
+  "s04",
+  "s05",
+  "s06",
+  "s07"
+ ],
+ "characters": {
+  "resident": {
+   "seed": 21,
+   "desc": "a weathered Australian opal miner in his fifties, grey stubble, faded wide-brim sun hat, faded blue work shirt with rolled sleeves, khaki shorts, dusty leather boots, stocky build"
+  },
+  "boy": {
+   "seed": 1915,
+   "desc": "a 14-year-old Australian boy in 1915, slim, wide-brim brown felt hat, collarless cream cotton shirt with braces, brown wool trousers, scuffed boots, sunburnt face"
+  }
+ },
+ "lines": [
+  {
+   "say": "There's a town in the Australian desert where about half the people live underground."
+  },
+  {
+   "say": "This is Coober Pedy, eight hundred and forty-six kilometres north of Adelaide.",
+   "show": "This is Coober Pedy, 846 km north of Adelaide."
+  },
+  {
+   "say": "In 1915, a teenage boy was searching this ground.",
+   "show": "In 1915, a teenage boy was searching this ground."
+  },
+  {
+   "say": "He found opal.",
+   "gap": 1.6
+  },
+  {
+   "say": "Today, the town supplies most of the world's gem-quality opal."
+  },
+  {
+   "say": "But summers are brutal. It can hit forty-five degrees in the shade.",
+   "show": "But summers are brutal. It can hit 45 degrees in the shade."
+  },
+  {
+   "say": "So people dug their homes into the hills."
+  },
+  {
+   "say": "Down here, it stays around twenty-four degrees, all year round.",
+   "show": "Down here, it stays around 24 degrees, all year round."
+  },
+  {
+   "say": "They even carved churches underground."
+  },
+  {
+   "say": "The golf course has no grass, so people play at night, with glowing balls."
+  },
+  {
+   "say": "And the name? It's thought to come from the Kokatha words kupa piti.",
+   "show": "And the name? It's thought to come from the Kokatha words kupa piti."
+  },
+  {
+   "say": "A white man's hole in the ground."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "846 KM"
+  },
+  {
+   "shot": "s09",
+   "text": "45 \u00b0C"
+  },
+  {
+   "shot": "s11",
+   "text": "24 \u00b0C",
+   "color": "blue"
+  },
+  {
+   "shot": "s14",
+   "text": "KUPA PITI"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.3,
+   "size": "wide",
+   "purpose": "premise: a front door in a hill",
+   "camera": [
+    [
+     0,
+     540,
+     1000,
+     1.12
+    ],
+    [
+     1.0,
+     540,
+     940,
+     1.04
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a sandstone hillside in the red ochre gibber desert of Coober Pedy, pale mullock heaps, big blue outback sky, warm afternoon light, a rendered white arched doorway and two small windows cut into the hill, ventilation shafts poking out of the hilltop, solar panel, satellite dish, background plate, no people, vertical composition",
+     "objects": [
+      "sandstone hillside home",
+      "arched front door",
+      "windows cut in rock",
+      "ventilation shafts",
+      "outback sky"
+     ]
+    },
+    {
+     "name": "yard",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1080
+     ],
+     "size": [
+      1200,
+      800
+     ],
+     "prompt": "an outback yard cluster: dusty white ute, corrugated rainwater tank, red letterbox, saltbush, wheelbarrow, clothesline",
+     "key": true,
+     "objects": [
+      "ute",
+      "rainwater tank",
+      "letterbox",
+      "saltbush",
+      "wheelbarrow",
+      "clothesline",
+      "gibber stones",
+      "tyre tracks"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      260,
+      620
+     ],
+     "size": [
+      700,
+      1050
+     ],
+     "prompt": "walking toward a door, three-quarter back view",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "walk_a",
+      "walk_b",
+      "step_down"
+     ],
+     "objects": [
+      "walking toward a door"
+     ],
+     "schedule": [
+      [
+       0,
+       0
+      ],
+      [
+       0.45,
+       1
+      ],
+      [
+       0.9,
+       0
+      ],
+      [
+       1.35,
+       1
+      ],
+      [
+       1.8,
+       2
+      ]
+     ],
+     "path": [
+      [
+       0,
+       140,
+       640
+      ],
+      [
+       3.0,
+       330,
+       610
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1260
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a weathered red sandstone boulder and a yellow mine-shaft warning sign post",
+     "key": true,
+     "objects": [
+      "sandstone boulder",
+      "shaft warning sign"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 300,
+     "color": "#F6E2C2",
+     "opacity": 0.22
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#F2C894",
+     "opacity": 0.4
+    },
+    {
+     "kind": "birds",
+     "count": 3,
+     "y": 360
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 1,
+   "size": "wide",
+   "purpose": "prove underground: crane down through the hill",
+   "camera": [
+    [
+     0,
+     540,
+     700,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     1500,
+     1.0
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 1.0,
+     "pos": [
+      -120,
+      -200
+     ],
+     "size": [
+      1320,
+      3000
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a cross-section cutaway illustration of a sandstone hill: the red desert surface with a doorway on top, below it underground carved rooms with a living room, kitchen and bedroom lit by warm lamps, tunnels connecting them, vertical composition, no people",
+     "objects": [
+      "desert surface",
+      "cutaway sandstone layers",
+      "carved living room",
+      "kitchen",
+      "bedroom",
+      "connecting tunnel"
+     ]
+    },
+    {
+     "name": "rooms",
+     "kind": "MID",
+     "depth": 1.0,
+     "pos": [
+      110,
+      1450
+     ],
+     "size": [
+      1100,
+      700
+     ],
+     "prompt": "a cluster of underground home furniture: a sofa, a standard lamp, a bookshelf, a kitchen table with chairs, a fridge, a bed, a framed picture, a rug",
+     "key": true,
+     "objects": [
+      "sofa",
+      "standard lamp",
+      "bookshelf",
+      "kitchen table",
+      "fridge",
+      "bed",
+      "framed picture",
+      "rug"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 1.0,
+     "pos": [
+      600,
+      1600
+     ],
+     "size": [
+      380,
+      570
+     ],
+     "prompt": "standing in an underground kitchen holding a mug, three-quarter view",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "stand_34"
+     ],
+     "objects": [
+      "standing in an underground kitchen holding a mug"
+     ]
+    },
+    {
+     "name": "roots",
+     "kind": "FG",
+     "depth": 1.3,
+     "pos": [
+      -140,
+      1400
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "roots and rock strata edge, cross-section texture",
+     "key": true,
+     "objects": [
+      "rock strata edge",
+      "roots"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 60,
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "color": "#FFE8C0",
+     "opacity": 0.35
+    },
+    {
+     "kind": "haze",
+     "y": 300,
+     "height": 300,
+     "color": "#F6E2C2",
+     "opacity": 0.15
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide",
+   "purpose": "place and scale from above",
+   "camera": [
+    [
+     0,
+     540,
+     820,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     1000,
+     1.07
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "high aerial view of Coober Pedy opal fields, thousands of pale cone-shaped mullock heaps to the horizon, a straight highway, small town in the distance, red desert, background plate, no people, vertical composition",
+     "objects": [
+      "mullock heaps to the horizon",
+      "Stuart Highway",
+      "distant town",
+      "red desert",
+      "big sky"
+     ]
+    },
+    {
+     "name": "field",
+     "kind": "MID",
+     "depth": 0.6,
+     "pos": [
+      -60,
+      1000
+     ],
+     "size": [
+      1200,
+      700
+     ],
+     "prompt": "a cluster of opal field details: small pale mullock heaps, a mine shaft winch frame, yellow warning signs, a parked ute, a caravan, a water tank, rusty drums, a tin shed",
+     "key": true,
+     "objects": [
+      "small mullock heaps",
+      "winch frame",
+      "warning signs",
+      "parked ute",
+      "caravan",
+      "water tank",
+      "rusty drums",
+      "tin shed"
+     ]
+    },
+    {
+     "name": "truck",
+     "kind": "HERO",
+     "depth": 0.7,
+     "pos": [
+      220,
+      860
+     ],
+     "size": [
+      600,
+      420
+     ],
+     "prompt": "a yellow opal blower truck with a tall exhaust stack, side view",
+     "key": true,
+     "objects": [
+      "opal blower truck"
+     ],
+     "path": [
+      [
+       0,
+       180,
+       860
+      ],
+      [
+       5,
+       330,
+       850
+      ]
+     ]
+    },
+    {
+     "name": "sign",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      380,
+      1250
+     ],
+     "size": [
+      700,
+      600
+     ],
+     "prompt": "a green highway road sign on two posts with a blank face, beside a saltbush",
+     "key": true,
+     "objects": [
+      "blank highway sign",
+      "saltbush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 260,
+     "color": "#F6E2C2",
+     "opacity": 0.3
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#F2C894",
+     "opacity": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "wide",
+   "purpose": "1915: establish the boy, screen direction L to R",
+   "grade": {
+    "contrast": 1.05,
+    "lift": 0.01
+   },
+   "camera": [
+    [
+     0,
+     520,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     580,
+     960,
+     1.03
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "an empty red gibber plain in 1915 outback South Australia, low golden sun, a lone mulga tree, faint ridge, no mine heaps, sepia-warm, background plate, no people, vertical composition",
+     "objects": [
+      "gibber plain",
+      "low sun",
+      "lone mulga tree",
+      "distant ridge",
+      "scattered clouds"
+     ]
+    },
+    {
+     "name": "camp",
+     "kind": "MID",
+     "depth": 0.55,
+     "pos": [
+      -60,
+      880
+     ],
+     "size": [
+      1200,
+      600
+     ],
+     "prompt": "a scattered 1915 prospector camp: a canvas tent, a campfire with a billy can, a resting camel, wooden crates, a windlass over a hole, a sieve, a water barrel, a rolled swag",
+     "key": true,
+     "objects": [
+      "canvas tent",
+      "campfire and billy",
+      "camel",
+      "wooden crates",
+      "windlass",
+      "sieve",
+      "water barrel",
+      "swag"
+     ]
+    },
+    {
+     "name": "boy",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      0,
+      560
+     ],
+     "size": [
+      700,
+      1050
+     ],
+     "prompt": "walking across the plain, side view facing right, looking down at the ground",
+     "char": "boy",
+     "key": true,
+     "poses": [
+      "walk_a",
+      "walk_b"
+     ],
+     "objects": [
+      "walking across the plain"
+     ],
+     "fps": 4,
+     "path": [
+      [
+       0,
+       -60,
+       560
+      ],
+      [
+       3.0,
+       260,
+       560
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -140,
+      1350
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "foreground gibber stones and a dry saltbush",
+     "key": true,
+     "objects": [
+      "gibber stones",
+      "dry saltbush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFD8A0",
+     "opacity": 0.4
+    },
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 300,
+     "color": "#F8C890",
+     "opacity": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "size": "medium",
+   "purpose": "notice: he kneels and brushes the dirt",
+   "camera": [
+    [
+     0,
+     540,
+     980,
+     1.05
+    ],
+    [
+     1.0,
+     560,
+     1040,
+     1.12
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "close ground-level view of a red gibber plain in 1915 at golden hour, cracked earth, sandstone outcrop, background plate, no people, vertical composition",
+     "objects": [
+      "red earth",
+      "sandstone outcrop",
+      "golden sky"
+     ]
+    },
+    {
+     "name": "ground",
+     "kind": "MID",
+     "depth": 1.0,
+     "pos": [
+      -40,
+      1180
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "ground details: a tin sieve, a small pick, a tin cup, scattered pebbles, a dry twig, a leather satchel",
+     "key": true,
+     "objects": [
+      "tin sieve",
+      "small pick",
+      "tin cup",
+      "pebbles",
+      "dry twig",
+      "leather satchel"
+     ]
+    },
+    {
+     "name": "boy",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      180,
+      700
+     ],
+     "size": [
+      800,
+      1200
+     ],
+     "prompt": "kneeling and brushing dirt from the ground with one hand, three-quarter view",
+     "char": "boy",
+     "key": true,
+     "poses": [
+      "crouch_dig",
+      "kneel_reach"
+     ],
+     "objects": [
+      "kneeling and brushing dirt from the ground with one hand"
+     ],
+     "schedule": [
+      [
+       0,
+       0
+      ],
+      [
+       0.9,
+       1
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -100,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a canvas water bag and a pick lying on red ground",
+     "key": true,
+     "objects": [
+      "canvas water bag",
+      "pick"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 50,
+     "box": [
+      200,
+      1000,
+      1000,
+      1700
+     ],
+     "color": "#FFD8A0",
+     "opacity": 0.5
+    },
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 300,
+     "color": "#F8C890",
+     "opacity": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "share": 0.9,
+   "size": "close",
+   "purpose": "reveal: the opal fire in his fingers",
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.12
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.9,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "blurred red earth and gibber stones at golden hour, shallow depth of field, warm light",
+     "objects": [
+      "red earth",
+      "gibber stones",
+      "golden light",
+      "dust"
+     ]
+    },
+    {
+     "name": "chips",
+     "kind": "MID",
+     "depth": 1.1,
+     "pos": [
+      -40,
+      1300
+     ],
+     "size": [
+      1150,
+      500
+     ],
+     "prompt": "a few loose red pebbles, tiny opal chips and dry dirt clumps",
+     "key": true,
+     "objects": [
+      "red pebbles",
+      "opal chips",
+      "dirt clumps"
+     ]
+    },
+    {
+     "name": "opal",
+     "kind": "HERO",
+     "depth": 1.0,
+     "pos": [
+      90,
+      420
+     ],
+     "size": [
+      900,
+      1100
+     ],
+     "key": true,
+     "prompt": "extreme close-up of a boy's dusty hand holding a rough opal between finger and thumb, flashes of blue green and red colour fire inside the stone",
+     "objects": [
+      "dusty hand with opal"
+     ]
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      200,
+      500,
+      900,
+      1400
+     ],
+     "color": "#B8F0FF",
+     "opacity": 0.5
+    },
+    {
+     "kind": "shafts",
+     "x": 700,
+     "angle": 12,
+     "count": 2,
+     "spread": 120,
+     "color": "#FFE8C0",
+     "opacity": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "line": 3,
+   "share": 1,
+   "size": "close",
+   "purpose": "emotion: his face lit by the stone",
+   "camera": [
+    [
+     0,
+     540,
+     900,
+     1.04
+    ],
+    [
+     1.0,
+     540,
+     900,
+     1.1
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "blurred red desert and golden sky at dusk, background plate, no people, vertical composition",
+     "objects": [
+      "dusk sky",
+      "blurred desert"
+     ]
+    },
+    {
+     "name": "soft",
+     "kind": "MID",
+     "depth": 1.2,
+     "pos": [
+      -60,
+      1350
+     ],
+     "size": [
+      1200,
+      560
+     ],
+     "prompt": "out of focus: dry grass tufts, a pick handle and a canvas water bag",
+     "key": true,
+     "objects": [
+      "grass tufts",
+      "pick handle",
+      "water bag"
+     ],
+     "blur": 4
+    },
+    {
+     "name": "face",
+     "kind": "HERO",
+     "depth": 0.9,
+     "pos": [
+      0,
+      360
+     ],
+     "size": [
+      1080,
+      1620
+     ],
+     "prompt": "close-up portrait, head and shoulders, amazed expression, face lit from below by cool blue-green light",
+     "char": "boy",
+     "key": true,
+     "poses": [
+      null
+     ],
+     "objects": [
+      "close-up portrait"
+     ]
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      200,
+      900,
+      900,
+      1500
+     ],
+     "color": "#B8F0FF",
+     "opacity": 0.45
+    },
+    {
+     "kind": "haze",
+     "y": 1100,
+     "height": 300,
+     "color": "#F8C890",
+     "opacity": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "line": 4,
+   "size": "wide",
+   "purpose": "then and now: same plain, now full of mine heaps",
+   "camera": [
+    [
+     0,
+     520,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     560,
+     960,
+     1.04
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "the same red gibber plain today, crowded with hundreds of pale mullock heaps and mine shafts, a modern ute and a blower truck, Coober Pedy in the distance, golden light, background plate, no people, vertical composition",
+     "objects": [
+      "mullock heaps",
+      "mine shafts",
+      "modern ute",
+      "blower truck",
+      "Coober Pedy skyline"
+     ]
+    },
+    {
+     "name": "field",
+     "kind": "MID",
+     "depth": 0.6,
+     "pos": [
+      -60,
+      960
+     ],
+     "size": [
+      1200,
+      650
+     ],
+     "prompt": "opal field details: a blower truck, a winch frame, a warning sign, rusty drums, a caravan, a water tank, a generator, a ute",
+     "key": true,
+     "objects": [
+      "blower truck",
+      "winch frame",
+      "warning sign",
+      "rusty drums",
+      "caravan",
+      "water tank",
+      "generator",
+      "ute"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 0.75,
+     "pos": [
+      640,
+      860
+     ],
+     "size": [
+      380,
+      570
+     ],
+     "prompt": "standing beside a mine shaft looking out across the field, three-quarter view",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "hand_shade_look"
+     ],
+     "objects": [
+      "standing beside a mine shaft looking out across the field"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -140,
+      1350
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "foreground gibber stones and a dry saltbush",
+     "key": true,
+     "objects": [
+      "gibber stones",
+      "dry saltbush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFD8A0",
+     "opacity": 0.35
+    },
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 300,
+     "color": "#F8C890",
+     "opacity": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "line": 5,
+   "size": "medium",
+   "purpose": "heat",
+   "grade": {
+    "contrast": 1.02,
+    "lift": 0.03
+   },
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.08
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a sun-bleached main street of an outback opal town at noon, white-hot sky, corrugated iron shops with verandahs, a dog sleeping in the shade, heat shimmer, empty road, background plate, no people, vertical composition",
+     "objects": [
+      "white-hot sky",
+      "corrugated iron shops",
+      "verandahs",
+      "sleeping dog",
+      "empty main street"
+     ]
+    },
+    {
+     "name": "street",
+     "kind": "MID",
+     "depth": 0.6,
+     "pos": [
+      -60,
+      1000
+     ],
+     "size": [
+      1200,
+      600
+     ],
+     "prompt": "outback street details: a wooden bench, a parked ute, a rubbish bin, an old fuel bowser, a hand-painted shop sign, a water trough",
+     "key": true,
+     "objects": [
+      "bench",
+      "parked ute",
+      "rubbish bin",
+      "fuel bowser",
+      "shop sign",
+      "water trough"
+     ]
+    },
+    {
+     "name": "therm",
+     "kind": "HERO",
+     "depth": 0.8,
+     "pos": [
+      380,
+      420
+     ],
+     "size": [
+      360,
+      1000
+     ],
+     "prompt": "a large old outdoor thermometer on a wooden post, red mercury near the top",
+     "key": true,
+     "objects": [
+      "shade thermometer"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -140,
+      1250
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a verandah post and a dry saltbush in harsh sunlight",
+     "key": true,
+     "objects": [
+      "verandah post",
+      "saltbush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1050,
+     "height": 420,
+     "color": "#FFF0D0",
+     "opacity": 0.35
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#FFE8C0",
+     "opacity": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "size": "medium",
+   "purpose": "heat to cool: push through a dugout doorway",
+   "camera": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     900,
+     1.35
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a dugout home entrance carved into a sandstone hillside, an open wooden door with a cool dark amber-lit hallway inside, bright hot desert sunlight outside, background plate, no people, vertical composition",
+     "objects": [
+      "sandstone hillside",
+      "open dugout door",
+      "amber-lit hallway",
+      "pot plants",
+      "boot rack"
+     ]
+    },
+    {
+     "name": "porch",
+     "kind": "MID",
+     "depth": 0.8,
+     "pos": [
+      -40,
+      1150
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "dugout entrance details: a boot rack with boots, a potted cactus, a hose reel, a welcome mat, a hurricane lantern, a broom",
+     "key": true,
+     "objects": [
+      "boot rack",
+      "potted cactus",
+      "hose reel",
+      "welcome mat",
+      "lantern",
+      "broom"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      360,
+      640
+     ],
+     "size": [
+      500,
+      750
+     ],
+     "prompt": "stepping into a doorway, back view",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "step_down"
+     ],
+     "objects": [
+      "stepping into a doorway"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -140,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a sun-bleached wooden gate post and gibber stones",
+     "key": true,
+     "objects": [
+      "gate post",
+      "gibber stones"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 900,
+     "height": 300,
+     "color": "#FFF0D0",
+     "opacity": 0.25
+    },
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      300,
+      600,
+      800,
+      1400
+     ],
+     "color": "#FFE0B0",
+     "opacity": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "line": 7,
+   "size": "medium",
+   "purpose": "the cool room underground",
+   "vignette": 0.3,
+   "camera": [
+    [
+     0,
+     500,
+     960,
+     1.04
+    ],
+    [
+     1.0,
+     580,
+     960,
+     1.04
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "a cosy underground dugout living room carved from pale sandstone, curved scalloped walls with tool marks, bookshelves carved into the rock, a reading lamp, a rug, a skylight shaft of daylight, warm amber light, no people, background plate, no people, vertical composition",
+     "objects": [
+      "carved sandstone walls",
+      "bookshelves in rock",
+      "reading lamp",
+      "rug",
+      "skylight shaft"
+     ]
+    },
+    {
+     "name": "props",
+     "kind": "MID",
+     "depth": 0.7,
+     "pos": [
+      -40,
+      1150
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "dugout room props: a side table with a tea mug, a stack of books, an old radio, a framed photo, a sleeping cat, a floor lamp",
+     "key": true,
+     "objects": [
+      "side table and mug",
+      "stack of books",
+      "radio",
+      "framed photo",
+      "sleeping cat",
+      "floor lamp"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 0.78,
+     "pos": [
+      220,
+      700
+     ],
+     "size": [
+      750,
+      1100
+     ],
+     "prompt": "sitting in an armchair reading a newspaper, relaxed, three-quarter view",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "sit_read"
+     ],
+     "objects": [
+      "sitting in an armchair reading a newspaper"
+     ],
+     "blinks": [
+      1.2,
+      3.6
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1300
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "the edge of a leather armchair and a pot plant",
+     "key": true,
+     "objects": [
+      "armchair edge",
+      "pot plant"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 60,
+     "box": [
+      300,
+      0,
+      900,
+      1300
+     ],
+     "color": "#FFF0D0",
+     "opacity": 0.45
+    },
+    {
+     "kind": "shafts",
+     "x": 600,
+     "angle": 6,
+     "count": 2,
+     "spread": 80,
+     "color": "#FFF0C8",
+     "opacity": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "line": 8,
+   "size": "medium",
+   "purpose": "awe: a church carved underground",
+   "vignette": 0.3,
+   "camera": [
+    [
+     0,
+     540,
+     900,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     900,
+     1.08
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "interior of an underground Serbian Orthodox church carved from sandstone, high barrel-vaulted ceiling with relief carvings, wooden pews, red carpet aisle, coloured glass skylight above the altar, symmetrical, no people, background plate, no people, vertical composition",
+     "objects": [
+      "carved barrel vault",
+      "relief carvings",
+      "wooden pews",
+      "red carpet aisle",
+      "coloured skylight"
+     ]
+    },
+    {
+     "name": "church",
+     "kind": "MID",
+     "depth": 0.6,
+     "pos": [
+      -40,
+      880
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "church details: painted icons on easels, a wooden lectern, a carved cross, flower vases, a prayer book stand, a rope barrier",
+     "key": true,
+     "objects": [
+      "icons",
+      "lectern",
+      "carved cross",
+      "flower vases",
+      "book stand",
+      "rope barrier"
+     ]
+    },
+    {
+     "name": "candles",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      260,
+      980
+     ],
+     "size": [
+      560,
+      420
+     ],
+     "prompt": "a brass stand of lit thin beeswax candles",
+     "key": true,
+     "objects": [
+      "candle stand"
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      500
+     ],
+     "size": [
+      1400,
+      1100
+     ],
+     "prompt": "two carved sandstone pillars at the left and right edges",
+     "key": true,
+     "objects": [
+      "carved pillars"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 70,
+     "box": [
+      200,
+      300,
+      900,
+      1400
+     ],
+     "color": "#FFE8C0",
+     "opacity": 0.45
+    },
+    {
+     "kind": "shafts",
+     "x": 540,
+     "angle": 0,
+     "count": 3,
+     "spread": 200,
+     "color": "#FFE8B8",
+     "opacity": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "line": 9,
+   "size": "medium",
+   "purpose": "a deliberate time change: night golf",
+   "grade": {
+    "contrast": 1.06,
+    "lift": 0.03
+   },
+   "vignette": 0.3,
+   "camera": [
+    [
+     0,
+     500,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     580,
+     960,
+     1.02
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "an outback golf course at night with no grass, dirt fairway, a dark oiled-sand green with a red flag, moonlit mullock heaps, starry Milky Way sky, a distant clubhouse light, background plate, no people, vertical composition",
+     "objects": [
+      "starry sky",
+      "dirt fairway",
+      "oiled-sand green",
+      "flag",
+      "moonlit mullock heaps"
+     ]
+    },
+    {
+     "name": "course",
+     "kind": "MID",
+     "depth": 0.6,
+     "pos": [
+      -40,
+      1000
+     ],
+     "size": [
+      1150,
+      600
+     ],
+     "prompt": "night golf details: a golf buggy, a tee box marker, a hurricane lantern, a golf bag, a bench, a distance post",
+     "key": true,
+     "objects": [
+      "golf buggy",
+      "tee marker",
+      "lantern",
+      "golf bag",
+      "bench",
+      "distance post"
+     ]
+    },
+    {
+     "name": "golfer",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      80,
+      640
+     ],
+     "size": [
+      700,
+      1050
+     ],
+     "prompt": "swinging a golf club at night, side view, moonlight rim light",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "golf_address",
+      "golf_top",
+      "golf_follow"
+     ],
+     "objects": [
+      "swinging a golf club at night"
+     ],
+     "schedule": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       1
+      ],
+      [
+       1.25,
+       2
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1350
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a dark boulder and saltbush silhouette at night",
+     "key": true,
+     "objects": [
+      "dark boulder",
+      "saltbush"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "dust",
+     "count": 40,
+     "box": [
+      0,
+      1100,
+      1080,
+      1900
+     ],
+     "color": "#B8C8F0",
+     "opacity": 0.3
+    },
+    {
+     "kind": "haze",
+     "y": 1100,
+     "height": 300,
+     "color": "#3A4A7A",
+     "opacity": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "line": 10,
+   "size": "wide",
+   "purpose": "the name, over the hill at night",
+   "grade": {
+    "contrast": 1.05
+   },
+   "camera": [
+    [
+     0,
+     540,
+     1300,
+     1.15
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "layers": [
+    {
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "colors": 18,
+     "name": "bg",
+     "prompt": "the same sandstone hillside home at night, ventilation shafts against a starry sky, the arched doorway and windows glowing warm yellow from inside, red earth in moonlight, background plate, no people, vertical composition",
+     "objects": [
+      "hillside at night",
+      "glowing doorway",
+      "glowing windows",
+      "ventilation shafts",
+      "starry sky"
+     ]
+    },
+    {
+     "name": "yard",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1080
+     ],
+     "size": [
+      1200,
+      800
+     ],
+     "prompt": "an outback yard at night in moonlight: a ute, a rainwater tank, a letterbox, saltbush, a wheelbarrow, a clothesline, a dog kennel, a hurricane lantern",
+     "key": true,
+     "objects": [
+      "ute",
+      "rainwater tank",
+      "letterbox",
+      "saltbush",
+      "wheelbarrow",
+      "clothesline",
+      "dog kennel",
+      "lantern"
+     ]
+    },
+    {
+     "name": "miner",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      300,
+      640
+     ],
+     "size": [
+      600,
+      900
+     ],
+     "prompt": "walking home at night carrying a lantern, three-quarter back view, moonlight",
+     "char": "resident",
+     "key": true,
+     "poses": [
+      "walk_a"
+     ],
+     "objects": [
+      "walking home at night carrying a lantern"
+     ],
+     "path": [
+      [
+       0,
+       240,
+       660
+      ],
+      [
+       4.0,
+       380,
+       620
+      ]
+     ]
+    },
+    {
+     "name": "fg",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1260
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "prompt": "a weathered red sandstone boulder and a mine-shaft warning sign post at night",
+     "key": true,
+     "objects": [
+      "boulder",
+      "warning sign"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 260,
+     "color": "#3A4A7A",
+     "opacity": 0.25
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#B8C8F0",
+     "opacity": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "line": 11,
+   "size": "wide",
+   "purpose": "loop: the door closes on the hole in the ground",
+   "camera": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     1000,
+     1.08
+    ]
+   ],
+   "layers": [
+    {
+     "name": "bg",
+     "borrow": "s14",
+     "kind": "BG",
+     "depth": 0.3,
+     "pos": [
+      -120,
+      -240
+     ],
+     "size": [
+      1320,
+      2400
+     ],
+     "objects": [
+      "hillside at night",
+      "glowing doorway",
+      "glowing windows",
+      "ventilation shafts",
+      "starry sky"
+     ]
+    },
+    {
+     "name": "yard",
+     "borrow": "s14",
+     "kind": "MID",
+     "depth": 0.65,
+     "pos": [
+      -60,
+      1080
+     ],
+     "size": [
+      1200,
+      800
+     ],
+     "objects": [
+      "ute",
+      "rainwater tank",
+      "letterbox",
+      "saltbush",
+      "wheelbarrow",
+      "clothesline",
+      "dog kennel",
+      "lantern"
+     ]
+    },
+    {
+     "name": "miner",
+     "borrow": "s14",
+     "kind": "HERO",
+     "depth": 0.85,
+     "pos": [
+      420,
+      600
+     ],
+     "size": [
+      600,
+      900
+     ],
+     "objects": [
+      "resident at door"
+     ],
+     "opacity": 0.9
+    },
+    {
+     "name": "fg",
+     "borrow": "s14",
+     "kind": "FG",
+     "depth": 1.35,
+     "pos": [
+      -160,
+      1260
+     ],
+     "size": [
+      1300,
+      900
+     ],
+     "objects": [
+      "boulder",
+      "warning sign"
+     ],
+     "blur": 3
+    }
+   ],
+   "atmo": [
+    {
+     "kind": "haze",
+     "y": 1000,
+     "height": 260,
+     "color": "#3A4A7A",
+     "opacity": 0.25
+    },
+    {
+     "kind": "dust",
+     "count": 30,
+     "box": [
+      0,
+      900,
+      1080,
+      1900
+     ],
+     "color": "#B8C8F0",
+     "opacity": 0.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "name": "s09 Replanting",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.349,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.349,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "spring sky",
+    "clouds",
+    "Mount Lebanon range",
+    "snow caps",
+    "poplar windbreak",
+    "far village"
+   ]
+  },
+  {
+   "src": "field.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1020
+   ],
+   "objects": [
+    "trial plots",
+    "seedling rows",
+    "drip lines",
+    "plot stakes",
+    "polytunnel",
+    "water tank",
+    "tool shed",
+    "seed tray"
+   ]
+  },
+  {
+   "src": "scientists.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    200,
+    1180
+   ],
+   "objects": [
+    "two scientists"
+   ],
+   "path": [
+    [
+     0,
+     200,
+     1180
+    ],
+    [
+     5.349,
+     230,
+     1180
+    ]
+   ]
+  },
+  {
+   "src": "scientists_b.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    200,
+    1180
+   ],
+   "objects": [],
+   "path": [
+    [
+     0,
+     200,
+     1180
+    ],
+    [
+     5.349,
+     230,
+     1180
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "crop row, close",
+    "plot stake"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFF0C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 520
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

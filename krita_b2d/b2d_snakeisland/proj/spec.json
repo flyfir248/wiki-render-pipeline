@@ -1,0 +1,34 @@
+{
+ "project": "proj-snakeisland-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": ["THE ISLAND NO ONE", "IS ALLOWED TO VISIT"],
+ "dramatized": ["s04", "s08", "s10"],
+ "lines": [
+  {"say": "Thirty-three kilometres off the coast of Brazil, there's an island the public is not allowed to visit.", "show": "33 km off the coast of Brazil, there's an island the public is not allowed to visit.", "gap": 0.3},
+  {"say": "It's called Queimada Grande. Most people know it as Snake Island.", "gap": 0.4},
+  {"say": "It's the only home of the golden lancehead, a viper found nowhere else on Earth.", "gap": 0.4},
+  {"say": "Thousands of years ago, rising seas cut the island off from the mainland, and trapped the snakes there.", "gap": 0.4},
+  {"say": "With little to hunt on the ground, they learned to catch small birds that stop on the island to rest.", "gap": 0.4},
+  {"say": "Even the lighthouse keepers left. It has run on its own since the 1920s.", "gap": 0.4},
+  {"say": "Today, only the Brazilian Navy and approved scientists may land. It protects people, and the few thousand snakes left."}
+ ],
+ "emphasis": [
+  {"shot": "s02", "text": "33 KM", "color": "blue"},
+  {"shot": "s05", "text": "ONLY HERE"},
+  {"shot": "s09", "text": "1920s"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.8, "size": "wide"},
+  {"id": "s03", "line": 1, "size": "wide"},
+  {"id": "s04", "line": 2, "share": 0.6, "size": "medium"},
+  {"id": "s05", "line": 2, "share": 1.0, "size": "wide"},
+  {"id": "s06", "line": 3, "size": "wide"},
+  {"id": "s07", "line": 4, "share": 1.0, "size": "wide"},
+  {"id": "s08", "line": 4, "share": 0.7, "size": "medium"},
+  {"id": "s09", "line": 5, "size": "wide"},
+  {"id": "s10", "line": 6, "share": 1.0, "size": "medium"},
+  {"id": "s11", "line": 6, "share": 0.5, "size": "wide"}
+ ]
+}

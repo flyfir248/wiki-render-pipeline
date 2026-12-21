@@ -1,0 +1,120 @@
+{
+ "name": "s05 Sold for scrap",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.792,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    980,
+    1.0
+   ],
+   [
+    3.792,
+    540,
+    880,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "pearl Paris sky",
+    "soft clouds",
+    "Paris rooftops",
+    "chimney pots",
+    "Eiffel Tower",
+    "puddled-iron lattice",
+    "repair scaffolding",
+    "crane",
+    "demolition notice board",
+    "Champ de Mars gravel"
+   ]
+  },
+  {
+   "src": "scrap.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1180
+   ],
+   "objects": [
+    "scrap metal piles",
+    "rusted girders",
+    "weighing scales",
+    "weighing scales",
+    "auction notice on a post",
+    "rivets and bolts in crates",
+    "handcart",
+    "chain hoist",
+    "coiled rope"
+   ]
+  },
+  {
+   "src": "look.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    0,
+    1000
+   ],
+   "objects": [
+    "dealers sizing up the tower"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1240
+   ],
+   "objects": [
+    "rusted girder, close",
+    "gravel heap, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    700,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 320,
+   "color": "#E8DCD0",
+   "opacity": 0.22
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,131 @@
+{
+ "name": "s02 Forest strip",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.162,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.162,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "summer sky",
+    "cumulus",
+    "Southern Ocean",
+    "sun glitter",
+    "swell lines",
+    "Recherche islets",
+    "white sand beach",
+    "surf line",
+    "coastal forest",
+    "Lake Hillier",
+    "salt crust rim",
+    "lake sheen"
+   ]
+  },
+  {
+   "src": "summit.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "granite summit",
+    "granite boulders",
+    "granite boulders",
+    "paperbark trees",
+    "saltbush",
+    "tussock grass",
+    "trail",
+    "trail marker",
+    "skink on a rock"
+   ]
+  },
+  {
+   "src": "researcher.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    620,
+    1160
+   ],
+   "objects": [
+    "researcher"
+   ],
+   "path": [
+    [
+     0,
+     620,
+     1160
+    ],
+    [
+     3.162,
+     660,
+     1170
+    ]
+   ],
+   "bob": [
+    2,
+    1.6
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "saltbush, close",
+    "paperbark, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "birds",
+   "count": 5,
+   "y": 500
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 300,
+   "color": "#DCEEF8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

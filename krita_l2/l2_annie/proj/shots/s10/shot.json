@@ -1,0 +1,135 @@
+{
+ "name": "s10 2006: the real Annie found",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.506,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.506,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "fluorescent strip lights",
+    "steel shelving of old ledgers",
+    "archive boxes",
+    "linoleum floor"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1160
+   ],
+   "objects": [
+    "reading-room table",
+    "microfilm reader showing the 1892 manifest",
+    "census printouts",
+    "old ledger",
+    "pencil and notepad",
+    "coffee cup"
+   ]
+  },
+  {
+   "src": "res0.png",
+   "frames": [
+    "res0.png",
+    "res1.png",
+    "res2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    470
+   ],
+   "objects": [
+    "researcher"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2024000000000004,
+     1
+    ],
+    [
+     2.53276,
+     0
+    ],
+    [
+     3.6339600000000005,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1500
+   ],
+   "objects": [
+    "table edge, close",
+    "photocopies"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 400,
+   "color": "#E8F0E8",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

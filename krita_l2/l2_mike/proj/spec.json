@@ -1,0 +1,108 @@
+{
+ "project": "proj-mike-v2",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE CHICKEN THAT",
+  "LIVED WITHOUT A HEAD"
+ ],
+ "dramatized": [
+  "s01",
+  "s02",
+  "s03",
+  "s04",
+  "s05",
+  "s06"
+ ],
+ "lines": [
+  {
+   "say": "In 1945, a Colorado farmer went to turn a rooster named Mike into dinner.",
+   "gap": 0.4
+  },
+  {
+   "say": "But the axe missed the jugular, and left most of Mike's brain stem behind.",
+   "gap": 0.3
+  },
+  {
+   "say": "Mike got up and kept walking. He even tried to peck and crow.",
+   "gap": 0.4
+  },
+  {
+   "say": "His owners fed him with an eyedropper, straight down his throat.",
+   "gap": 0.3
+  },
+  {
+   "say": "Mike lived for eighteen more months, and toured America as a sideshow star.",
+   "show": "Mike lived for 18 more months, and toured America as a sideshow star.",
+   "gap": 0.4
+  },
+  {
+   "say": "Today, his town of Fruita holds a festival in his honour."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "1945",
+   "y": 0.2
+  },
+  {
+   "shot": "s07",
+   "text": "18 MONTHS",
+   "y": 0.2
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 2,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s09",
+   "line": 5,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}

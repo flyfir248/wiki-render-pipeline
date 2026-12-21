@@ -1,0 +1,140 @@
+{
+ "name": "s03 Building it",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.78,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.78,
+    630.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "stratus bands",
+    "rooks",
+    "Boyne valley drumlins",
+    "hedgerows",
+    "field patchwork",
+    "tree lines",
+    "River Boyne",
+    "river mist",
+    "frosted meadow",
+    "round huts",
+    "hearth smoke"
+   ]
+  },
+  {
+   "src": "site.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "half-built cairn",
+    "kerbstones in place",
+    "timber ramp",
+    "scaffold poles",
+    "quartz pile",
+    "turf stack",
+    "hearth fire",
+    "antler picks",
+    "antler picks",
+    "antler picks"
+   ]
+  },
+  {
+   "src": "haulers.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -40,
+    1220
+   ],
+   "objects": [
+    "log rollers",
+    "timber sledge",
+    "kerbstone",
+    "hauling ropes",
+    "haulers"
+   ],
+   "path": [
+    [
+     0,
+     -40,
+     1220
+    ],
+    [
+     1.78,
+     0,
+     1220
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "frosted meadow",
+    "frosted grass, close",
+    "standing stone, near"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    600,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 1150,
+   "height": 300,
+   "color": "#E8D0D8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

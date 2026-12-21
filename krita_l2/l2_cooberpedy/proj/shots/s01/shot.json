@@ -1,0 +1,176 @@
+{
+ "name": "s01 A front door in a hill",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.66,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.12
+   ],
+   [
+    2.66,
+    540,
+    940,
+    1.04
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "big outback sky",
+    "fair-weather cumulus",
+    "Breakaways ridge, mesa line",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "mullock heaps to the horizon",
+    "open mine shafts",
+    "solar panel",
+    "satellite dish",
+    "TV aerial",
+    "sandstone hillside home",
+    "arched front door",
+    "windows cut in rock",
+    "ventilation shafts"
+   ]
+  },
+  {
+   "src": "yard.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "clothesline",
+    "roo bar",
+    "dusty white ute",
+    "corrugated rainwater tank",
+    "red letterbox",
+    "saltbush",
+    "wheelbarrow",
+    "tyre tracks",
+    "gibber stones"
+   ]
+  },
+  {
+   "src": "opa0.png",
+   "frames": [
+    "opa0.png",
+    "opa1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    180,
+    760
+   ],
+   "objects": [
+    "opal miner walking to his door"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.52,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     160,
+     830
+    ],
+    [
+     2.66,
+     300,
+     770
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "weathered sandstone boulder",
+    "rusty steel star picket",
+    "gibber stones, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 300,
+   "color": "#F6E2C2",
+   "opacity": 0.22
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#F2C894",
+   "opacity": 0.4
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 360
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

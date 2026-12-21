@@ -1,0 +1,116 @@
+{
+ "name": "s08 1906",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.437,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.437,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "California sky",
+    "sun",
+    "clouds",
+    "Santa Cruz hills",
+    "Santa Clara valley"
+   ]
+  },
+  {
+   "src": "house.png",
+   "layer": "HERO",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "the house"
+   ]
+  },
+  {
+   "src": "orchard.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "apricot orchard",
+    "picket fence",
+    "gravel drive",
+    "carriage",
+    "horse",
+    "water tower",
+    "palms",
+    "flower beds",
+    "fallen bricks",
+    "dust cloud"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "hedge, left",
+    "roses, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1100,
+   "height": 600,
+   "color": "#D8C8A8",
+   "opacity": 0.4
+  },
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8DCC0",
+   "opacity": 0.5
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

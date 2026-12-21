@@ -1,0 +1,140 @@
+{
+ "name": "s09 Predators stop at the water",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.295,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    520,
+    960,
+    1.0
+   ],
+   [
+    2.295,
+    580,
+    960,
+    1.05
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "hazy sky",
+    "Rift Valley escarpment",
+    "Ol Doinyo Lengai volcano",
+    "red lake",
+    "soda swirls",
+    "distant shoreline",
+    "salt crust",
+    "white trona crust",
+    "flamingo multitudes",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "mud nest mounds",
+    "red lagoon",
+    "salt island",
+    "flamingo nests"
+   ]
+  },
+  {
+   "src": "bank.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    1150
+   ],
+   "objects": [
+    "cracked soda mud",
+    "paw prints",
+    "dead reeds",
+    "crusted stones",
+    "bleached bone",
+    "foam lines"
+   ]
+  },
+  {
+   "src": "ja0.png",
+   "frames": [
+    "ja0.png",
+    "ja1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    60,
+    900
+   ],
+   "objects": [
+    "jackal at water edge"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1475,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -160,
+    1300
+   ],
+   "objects": [
+    "thorn bush"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 320,
+   "color": "#F4D6C0",
+   "opacity": 0.28
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFE6D0",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

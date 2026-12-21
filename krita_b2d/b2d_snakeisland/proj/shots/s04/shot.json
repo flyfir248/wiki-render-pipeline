@@ -1,0 +1,136 @@
+{
+ "name": "s04 A herpetologist",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.902,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.902,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "tropical sky",
+    "sun",
+    "clouds",
+    "distant Brazilian coast",
+    "Atlantic Ocean"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "the character"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7608,
+     1
+    ],
+    [
+     0.87492,
+     0
+    ],
+    [
+     1.2363,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "cool box",
+    "snake hook",
+    "field notebook",
+    "GPS unit",
+    "water bottle",
+    "boat deck"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4DC",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "x": 900,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,118 @@
+{
+ "name": "s09 Hanging in the Smithsonian",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.282,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.282,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "museum gallery",
+    "coffered ceiling",
+    "skylight",
+    "balcony rail",
+    "exhibit cases",
+    "polished floor",
+    "another historic aircraft, far"
+   ]
+  },
+  {
+   "src": "flyer.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    540
+   ],
+   "objects": [
+    "the 1903 Wright Flyer",
+    "suspension cables"
+   ]
+  },
+  {
+   "src": "visitors.png",
+   "layer": "MID",
+   "depth": 0.8,
+   "pos": [
+    -110,
+    960
+   ],
+   "objects": [
+    "brass stanchions",
+    "velvet rope",
+    "barrier rail",
+    "information panel",
+    "visitors from behind",
+    "floor shadow",
+    "gallery bench",
+    "museum guard"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "column, left",
+    "column, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF8E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "x": 560,
+   "angle": -6,
+   "count": 3,
+   "color": "#FFFFFF",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,126 @@
+{
+ "name": "s03 First in line",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.209,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.209,
+    660.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "low January sun",
+    "clouds",
+    "New Jersey shore",
+    "Lower Manhattan, 1892",
+    "Statue of Liberty, far off",
+    "harbour water",
+    "station behind"
+   ]
+  },
+  {
+   "src": "line.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "gangway",
+    "queue of passengers",
+    "handrail",
+    "trunks",
+    "bundles",
+    "officials",
+    "flags",
+    "ferry boat"
+   ]
+  },
+  {
+   "src": "walker.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    480,
+    1180
+   ],
+   "objects": [
+    "Annie, first off the boat"
+   ],
+   "path": [
+    [
+     0,
+     440,
+     1200
+    ],
+    [
+     3.209,
+     560,
+     1180
+    ]
+   ],
+   "bob": [
+    3,
+    2.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "pier pilings, left",
+    "pilings and rope, right"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1050,
+   "height": 400,
+   "color": "#E8E2DA",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "y": 500
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

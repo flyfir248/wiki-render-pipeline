@@ -1,0 +1,149 @@
+{
+ "name": "s03 Shatters like glass",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.838,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.838,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "plaster walls",
+    "cornice",
+    "sandstone cloister arches",
+    "lawn of the Great Court",
+    "flowering jacaranda",
+    "sash window",
+    "sandstone cloister arches",
+    "lawn of the Great Court",
+    "flowering jacaranda",
+    "sash window",
+    "window light on the floor",
+    "chalkboard with viscosity sums",
+    "chalk on the ledge",
+    "teak panelling",
+    "brass gas pendant",
+    "wall clock",
+    "periodic table chart",
+    "parquet floor"
+   ]
+  },
+  {
+   "src": "bench.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1080
+   ],
+   "objects": [
+    "glass-fronted cabinet",
+    "glassware",
+    "teak lab bench",
+    "sealed funnel stem",
+    "glass funnel of pitch",
+    "retort stand",
+    "bunsen burner",
+    "brass microscope",
+    "stack of physics texts",
+    "water",
+    "glass beaker",
+    "lab notebook",
+    "inkwell and quill",
+    "thermometer"
+   ]
+  },
+  {
+   "src": "ham0.png",
+   "frames": [
+    "ham0.png",
+    "ham1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    0,
+    820
+   ],
+   "objects": [
+    "pitch shattering under a hammer"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.1771000000000003,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1560
+   ],
+   "objects": [
+    "bench edge, close",
+    "open notebook, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF6E0",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 0.96,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,135 @@
+{
+ "name": "s09 He tried to sell it again",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.197,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.197,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "boiserie panels with gilt mouldings",
+    "ornate cornice",
+    "gilt mirror",
+    "marble fireplace with a fire",
+    "candlesticks",
+    "candlesticks",
+    "tall windows with crimson drapes",
+    "herringbone parquet",
+    "Savonnerie carpet",
+    "crystal chandelier"
+   ],
+   "blur": 0
+  },
+  {
+   "src": "salon.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1060
+   ],
+   "objects": [
+    "papers on the table",
+    "official letterhead with seal",
+    "cognac glasses",
+    "ashtray with a cigar",
+    "meeting table",
+    "gilt bergere chairs",
+    "leather document case",
+    "palm in a brass jardiniere"
+   ]
+  },
+  {
+   "src": "meet0.png",
+   "frames": [
+    "meet0.png",
+    "meet1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    -10,
+    900
+   ],
+   "objects": [
+    "Lustig pitching to the dealers"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.3083500000000003,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1240
+   ],
+   "objects": [
+    "crimson drape, close",
+    "silver tray with glasses"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.32
+  },
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": 10,
+   "count": 3,
+   "color": "#FFF4E0",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

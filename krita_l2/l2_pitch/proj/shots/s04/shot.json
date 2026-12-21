@@ -1,0 +1,149 @@
+{
+ "name": "s04 The first drop, 1938",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.69,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.69,
+    540,
+    900,
+    1.1
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "plaster walls",
+    "cornice",
+    "sandstone cloister arches",
+    "lawn of the Great Court",
+    "flowering jacaranda",
+    "sash window",
+    "sandstone cloister arches",
+    "lawn of the Great Court",
+    "flowering jacaranda",
+    "sash window",
+    "window light on the floor",
+    "chalkboard with viscosity sums",
+    "chalk on the ledge",
+    "teak panelling",
+    "brass gas pendant",
+    "wall clock",
+    "periodic table chart",
+    "parquet floor"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "store.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    860
+   ],
+   "objects": [
+    "long shelf",
+    "wall calendar 1938",
+    "cardboard boxes",
+    "cobweb",
+    "dust sheet",
+    "old tin",
+    "rolled chart",
+    "stool"
+   ]
+  },
+  {
+   "src": "drop0.png",
+   "frames": [
+    "drop0.png",
+    "drop1.png",
+    "drop2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    140,
+    820
+   ],
+   "objects": [
+    "the cut funnel and the first drop"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2760000000000002,
+     1
+    ],
+    [
+     4.2675,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "shelf edge, close",
+    "dust, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF6E0",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 0.96,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

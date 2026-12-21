@@ -1,0 +1,119 @@
+{
+ "name": "s03 Snake Island",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.198,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.198,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "rainforest shade",
+    "light through canopy",
+    "tree trunks",
+    "broad leaves",
+    "vines"
+   ]
+  },
+  {
+   "src": "branch.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    800
+   ],
+   "objects": [
+    "mossy branch",
+    "bromeliads",
+    "ferns",
+    "leaf litter",
+    "twigs",
+    "orchid",
+    "lichens",
+    "beetle"
+   ]
+  },
+  {
+   "src": "snake.png",
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -10,
+    1020
+   ],
+   "objects": [
+    "a golden lancehead, resting"
+   ],
+   "bob": [
+    2,
+    3.0
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    1420
+   ],
+   "objects": [
+    "leaves, left",
+    "fern, right"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F2F8DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 800,
+   "angle": -12,
+   "count": 4,
+   "color": "#F2F8DC",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

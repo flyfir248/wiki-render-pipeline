@@ -1,0 +1,147 @@
+{
+ "name": "s06 Trading partners",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.604,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    468.0,
+    960,
+    1.0
+   ],
+   [
+    3.604,
+    612.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "tropical sky",
+    "cumulus",
+    "tropical sky",
+    "waterfall",
+    "volcanic ridges",
+    "rainforest",
+    "reef surf line",
+    "lagoon",
+    "coral heads",
+    "container ship",
+    "stacked containers",
+    "container gantry crane",
+    "wharf apron"
+   ]
+  },
+  {
+   "src": "wharf.png",
+   "layer": "MID",
+   "depth": 0.65,
+   "pos": [
+    -110,
+    1100
+   ],
+   "objects": [
+    "stacked containers",
+    "truck loading copra",
+    "customs shed",
+    "safety line",
+    "mooring bollards",
+    "sacks of copra",
+    "forklift",
+    "port sign"
+   ]
+  },
+  {
+   "src": "tav.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    120,
+    930
+   ],
+   "objects": [
+    "Tavita and Sina at the port"
+   ]
+  },
+  {
+   "src": "tav_b.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    120,
+    930
+   ],
+   "objects": []
+  },
+  {
+   "src": "tav_c.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    120,
+    930
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1100
+   ],
+   "objects": [
+    "striped bollard, close",
+    "coiled mooring rope, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 260,
+   "color": "#E8F4F8",
+   "opacity": 0.2
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 380
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,143 @@
+{
+ "name": "s02 Mike, a rooster",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.662,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.662,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "big Colorado sky",
+    "cumulus",
+    "red sandstone mesas",
+    "Colorado National Monument",
+    "orchards and fields",
+    "orchard row",
+    "farmyard",
+    "scattered grain",
+    "dirt farm track with ruts",
+    "hay wagon",
+    "dry grass tufts",
+    "cloud shadows on the yard",
+    "red barn",
+    "hayloft door",
+    "telegraph wire and posts"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "block.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -40,
+    1220
+   ],
+   "objects": [
+    "axe resting in the block",
+    "chopping block",
+    "loose feathers",
+    "grain sack",
+    "tin feed pan",
+    "rake leaning on the block",
+    "milk churn"
+   ]
+  },
+  {
+   "src": "mike0.png",
+   "frames": [
+    "mike0.png",
+    "mike1.png",
+    "mike2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    40,
+    520
+   ],
+   "objects": [
+    "Mike"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     1.06,
+     1
+    ],
+    [
+     2.13,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1320
+   ],
+   "objects": [
+    "straw, close",
+    "fence post, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    900,
+    1080,
+    1920
+   ],
+   "color": "#F4E6C4",
+   "opacity": 0.32
+  },
+  {
+   "kind": "haze",
+   "y": 980,
+   "height": 300,
+   "color": "#E8E4DC",
+   "opacity": 0.2
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

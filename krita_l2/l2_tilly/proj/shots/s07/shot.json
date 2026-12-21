@@ -1,0 +1,134 @@
+{
+ "name": "s07 The beach is cleared",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.493,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    468.0,
+    960,
+    1.0
+   ],
+   [
+    3.493,
+    612.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "tropical sky",
+    "cumulus",
+    "exposed sea floor",
+    "froth line far out",
+    "rock pools",
+    "Andaman Sea",
+    "white sand beach",
+    "shells",
+    "footprints",
+    "beach resort",
+    "Thai tiled roofs",
+    "teak balconies",
+    "coconut palm",
+    "coconut palm",
+    "coconut palm"
+   ]
+  },
+  {
+   "src": "guests.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "guests walking up to the resort",
+    "abandoned towel",
+    "sunbeds",
+    "umbrella",
+    "flip-flops left behind",
+    "footprints up the beach",
+    "straw beach bag",
+    "resort sign"
+   ]
+  },
+  {
+   "src": "staff.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    300,
+    880
+   ],
+   "objects": [
+    "hotel staff evacuating guests"
+   ]
+  },
+  {
+   "src": "staff_b.png",
+   "layer": "HERO",
+   "depth": 0.85,
+   "pos": [
+    300,
+    880
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1260
+   ],
+   "objects": [
+    "sand, close",
+    "palm frond, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 900,
+   "height": 300,
+   "color": "#D8E0E0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "dust",
+   "count": 30,
+   "box": [
+    0,
+    900,
+    1080,
+    1900
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

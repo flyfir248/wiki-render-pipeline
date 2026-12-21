@@ -1,0 +1,145 @@
+{
+ "name": "s02 The ironworker",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.712,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.712,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "sky over the Golden Gate",
+    "Marin Headlands",
+    "chaparral gullies",
+    "San Francisco hills",
+    "chaparral gullies",
+    "San Francisco skyline, 1930s",
+    "pastel houses on the hills",
+    "Fort Point",
+    "Pacific chop",
+    "whitecaps",
+    "the two towers",
+    "gulls"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "iro0.png",
+   "frames": [
+    "iro0.png",
+    "iro1.png",
+    "iro2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "an ironworker in a hard hat"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0848000000000002,
+     1
+    ],
+    [
+     1.2475200000000002,
+     0
+    ],
+    [
+     1.7899200000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "towertop.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "tower-top plating",
+    "rivet rows",
+    "creeper derrick",
+    "timber deck boards",
+    "rivet forge",
+    "rivet tongs"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "girder flange, close",
+    "rivet heads"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "haze",
+   "y": 1000,
+   "height": 360,
+   "color": "#EEF0F2",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

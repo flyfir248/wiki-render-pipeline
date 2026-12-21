@@ -1,0 +1,137 @@
+{
+ "name": "s04 Waiting for rain",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.222,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.222,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "rainforest shade",
+    "light through canopy",
+    "tall tree trunks",
+    "broad leaves",
+    "forest floor",
+    "rain"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ch0.png",
+   "frames": [
+    "ch0.png",
+    "ch1.png",
+    "ch2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    560
+   ],
+   "objects": [
+    "the character"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.2888000000000002,
+     1
+    ],
+    [
+     1.48212,
+     0
+    ],
+    [
+     2.0943,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "mid.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1350
+   ],
+   "objects": [
+    "rain gauge",
+    "moon phase chart",
+    "clipboard",
+    "torch",
+    "two-way radio",
+    "ranger table"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.4,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "foreground shape, out of focus"
+   ],
+   "blur": 7
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F2F8DC",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 800,
+   "angle": -12,
+   "count": 4,
+   "color": "#F2F8DC",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

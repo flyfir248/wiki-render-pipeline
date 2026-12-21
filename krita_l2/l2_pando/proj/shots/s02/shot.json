@@ -1,0 +1,148 @@
+{
+ "name": "s02 Looking up",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.413,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.413,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "canopy",
+    "converging trunks",
+    "sky gaps"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "rg0.png",
+   "frames": [
+    "rg0.png",
+    "rg1.png",
+    "rg2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    640
+   ],
+   "objects": [
+    "the ranger"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.59346,
+     1
+    ],
+    [
+     0.67824,
+     0
+    ],
+    [
+     0.9891,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "near.png",
+   "layer": "MID",
+   "depth": 0.9,
+   "pos": [
+    -110,
+    1360
+   ],
+   "objects": [
+    "golden shrubs",
+    "leaf litter",
+    "backpack",
+    "boulder",
+    "walking stick",
+    "fallen log",
+    "mushrooms"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.35,
+   "pos": [
+    -120,
+    -80
+   ],
+   "objects": [
+    "quaking aspen",
+    "near trunk",
+    "bark eyes"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 45,
+   "color": "#F6D86A",
+   "drift": 220,
+   "life": 5
+  },
+  {
+   "kind": "shafts",
+   "x": 850,
+   "angle": -14,
+   "count": 3,
+   "color": "#FFF2C8",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

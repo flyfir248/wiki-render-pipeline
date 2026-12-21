@@ -1,0 +1,116 @@
+{
+ "name": "s06 Stairs into the ceiling",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.622,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1000,
+    1.0
+   ],
+   [
+    2.622,
+    540,
+    880,
+    1.08
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "damask wallpaper",
+    "picture rail",
+    "oak wainscot",
+    "parquet",
+    "Tiffany stained-glass window",
+    "gasolier"
+   ]
+  },
+  {
+   "src": "stairs.png",
+   "layer": "HERO",
+   "depth": 0.7,
+   "pos": [
+    40,
+    380
+   ],
+   "objects": [
+    "the staircase to nowhere"
+   ]
+  },
+  {
+   "src": "room.png",
+   "layer": "MID",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "tiled fireplace",
+    "velvet settee",
+    "side table",
+    "vase of lilies",
+    "Persian rug",
+    "gilt-framed painting",
+    "umbrella stand",
+    "brass floor lamp"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1340
+   ],
+   "objects": [
+    "door jamb, close",
+    "potted palm, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "x": 820,
+   "angle": -12,
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

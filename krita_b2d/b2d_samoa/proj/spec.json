@@ -1,0 +1,116 @@
+{
+ "project": "proj-samoa-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE COUNTRY THAT",
+  "DELETED A DAY"
+ ],
+ "dramatized": [
+  "s02",
+  "s07",
+  "s09"
+ ],
+ "lines": [
+  {
+   "say": "On the twenty-ninth of December 2011, people in Samoa went to bed on a Thursday.",
+   "show": "On 29 December 2011, people in Samoa went to bed on a Thursday.",
+   "gap": 0.3
+  },
+  {
+   "say": "And woke up on Saturday.",
+   "gap": 0.4
+  },
+  {
+   "say": "Friday the thirtieth never happened there.",
+   "show": "Friday the 30th never happened there.",
+   "gap": 0.4
+  },
+  {
+   "say": "Samoa jumped across the International Date Line, to share the same day as Australia and New Zealand, its big trading partners.",
+   "gap": 0.3
+  },
+  {
+   "say": "Before, it had been almost a whole day behind them.",
+   "gap": 0.4
+  },
+  {
+   "say": "Back in 1892, it had moved the other way, and lived the fourth of July twice.",
+   "show": "Back in 1892, it had moved the other way, and lived the 4th of July twice.",
+   "gap": 0.4
+  },
+  {
+   "say": "So in Samoa, the thirtieth of December 2011 simply doesn't exist.",
+   "show": "So in Samoa, 30 December 2011 simply doesn't exist."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "30 DEC 2011",
+   "color": "blue"
+  },
+  {
+   "shot": "s08",
+   "text": "1892"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 3,
+   "share": 0.8,
+   "size": "wide"
+  },
+  {
+   "id": "s07",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s08",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s09",
+   "line": 6,
+   "share": 1.0,
+   "size": "medium"
+  },
+  {
+   "id": "s10",
+   "line": 6,
+   "share": 0.5,
+   "size": "wide"
+  }
+ ]
+}

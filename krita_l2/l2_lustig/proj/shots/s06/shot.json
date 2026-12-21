@@ -1,0 +1,145 @@
+{
+ "name": "s06 Poisson pays",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.525,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.525,
+    540,
+    960,
+    1.078
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "boiserie panels with gilt mouldings",
+    "ornate cornice",
+    "gilt mirror",
+    "marble fireplace with a fire",
+    "candlesticks",
+    "candlesticks",
+    "tall windows with crimson drapes",
+    "herringbone parquet",
+    "Savonnerie carpet",
+    "crystal chandelier"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "salon.png",
+   "layer": "MID",
+   "depth": 0.7,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "papers on the table",
+    "official letterhead with seal",
+    "cognac glasses",
+    "ashtray with a cigar",
+    "meeting table",
+    "gilt bergere chairs",
+    "leather document case",
+    "palm in a brass jardiniere"
+   ]
+  },
+  {
+   "src": "pay0.png",
+   "frames": [
+    "pay0.png",
+    "pay1.png",
+    "pay2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    -10,
+    620
+   ],
+   "objects": [
+    "Poisson handing over the money"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.01,
+     1
+    ],
+    [
+     1.1615,
+     0
+    ],
+    [
+     1.7674999999999998,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1520
+   ],
+   "objects": [
+    "table edge, close",
+    "signed bill of sale",
+    "fountain pen"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.32
+  },
+  {
+   "kind": "shafts",
+   "x": 200,
+   "angle": 10,
+   "count": 3,
+   "color": "#FFF4E0",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,121 @@
+{
+ "name": "s04 From above",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.466,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.096
+   ],
+   [
+    3.466,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -210,
+    -240
+   ],
+   "objects": [
+    "conifer forest from above",
+    "clearings",
+    "rock outcrops",
+    "tree shadows",
+    "forest tracks",
+    "beaver ponds"
+   ]
+  },
+  {
+   "src": "ground.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    0
+   ],
+   "objects": [
+    "Highway 25",
+    "Fish Lake shore",
+    "meadow",
+    "cabins",
+    "campground",
+    "forest trail",
+    "creek",
+    "cars on the road",
+    "power line"
+   ]
+  },
+  {
+   "src": "patch.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -10,
+    300
+   ],
+   "objects": [
+    "Pando, 47,000 trunks from above"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -100
+   ],
+   "objects": [
+    "cloud wisp, left",
+    "cloud wisp, right"
+   ],
+   "blur": 6,
+   "path": [
+    [
+     0,
+     -120,
+     -100
+    ],
+    [
+     3.466,
+     -40,
+     -100
+    ]
+   ]
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "haze",
+   "y": 0,
+   "height": 1920,
+   "color": "#E8F0F8",
+   "opacity": 0.12
+  },
+  {
+   "kind": "birds",
+   "count": 3,
+   "y": 700
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

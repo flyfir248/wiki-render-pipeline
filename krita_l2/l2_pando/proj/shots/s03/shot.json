@@ -1,0 +1,124 @@
+{
+ "name": "s03 One root system",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.901,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    736.0,
+    1.0
+   ],
+   [
+    1.901,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "autumn sky",
+    "cumulus clouds",
+    "afternoon sun",
+    "soil cross-section",
+    "soil layers",
+    "pebbles",
+    "sky"
+   ]
+  },
+  {
+   "src": "trunks.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "quaking aspen",
+    "aspen trunks",
+    "golden crowns",
+    "leaf litter",
+    "buried stones",
+    "grass line",
+    "worms"
+   ]
+  },
+  {
+   "src": "roots.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    -110,
+    300
+   ],
+   "objects": [
+    "one shared root system",
+    "feeder roots"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.2,
+   "pos": [
+    -120,
+    1280
+   ],
+   "objects": [
+    "soil edge",
+    "roots, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    900,
+    1080,
+    1920
+   ],
+   "color": "#FFE2A0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "leaves",
+   "count": 30,
+   "color": "#F6D86A",
+   "drift": 150,
+   "life": 5
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

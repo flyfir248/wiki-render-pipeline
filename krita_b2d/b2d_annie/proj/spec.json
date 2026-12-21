@@ -1,0 +1,34 @@
+{
+ "project": "proj-annie-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": ["THE FIRST PERSON", "THROUGH ELLIS ISLAND"],
+ "dramatized": ["s04", "s06", "s07", "s10"],
+ "lines": [
+  {"say": "On the first of January 1892, a brand new immigration station opened on a tiny island in New York Harbor.", "show": "On 1 January 1892, a brand new immigration station opened on a tiny island in New York Harbor.", "gap": 0.3},
+  {"say": "First in line was Annie Moore, a seventeen-year-old girl from County Cork, Ireland.", "show": "First in line was Annie Moore, a 17-year-old girl from County Cork, Ireland.", "gap": 0.4},
+  {"say": "She had crossed the Atlantic on the steamship Nevada, with her two little brothers, Anthony and Philip.", "gap": 0.4},
+  {"say": "An official handed her a ten-dollar gold coin, for being the very first.", "show": "An official handed her a $10 gold coin, for being the very first.", "gap": 0.4},
+  {"say": "About twelve million people would follow her through Ellis Island.", "show": "About 12 million people would follow her through Ellis Island.", "gap": 0.4},
+  {"say": "For a century, history mixed her up with a different Annie Moore, who died in Texas.", "gap": 0.4},
+  {"say": "In 2006, researchers found the real Annie. She had stayed in New York, and raised her family on the Lower East Side.", "show": "In 2006, researchers found the real Annie. She had stayed in New York, and raised her family on the Lower East Side."}
+ ],
+ "emphasis": [
+  {"shot": "s02", "text": "1 JAN 1892", "color": "blue"},
+  {"shot": "s07", "text": "$10 GOLD"},
+  {"shot": "s08", "text": "12 MILLION"}
+ ],
+ "shots": [
+  {"id": "s01", "line": 0, "share": 1.0, "size": "wide"},
+  {"id": "s02", "line": 0, "share": 0.8, "size": "wide"},
+  {"id": "s03", "line": 1, "share": 1.0, "size": "wide"},
+  {"id": "s04", "line": 1, "share": 0.8, "size": "medium"},
+  {"id": "s05", "line": 2, "share": 1.0, "size": "wide"},
+  {"id": "s06", "line": 2, "share": 1.0, "size": "medium"},
+  {"id": "s07", "line": 3, "size": "medium"},
+  {"id": "s08", "line": 4, "size": "wide"},
+  {"id": "s09", "line": 5, "size": "medium"},
+  {"id": "s10", "line": 6, "share": 1.0, "size": "medium"},
+  {"id": "s11", "line": 6, "share": 0.5, "size": "wide"}
+ ]
+}

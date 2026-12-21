@@ -1,0 +1,137 @@
+{
+ "name": "s02 Crane down through the hill",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.047,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    700,
+    1.0
+   ],
+   [
+    2.047,
+    540,
+    1500,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 1.0,
+   "pos": [
+    -120,
+    -300
+   ],
+   "objects": [
+    "big outback sky",
+    "fair-weather cumulus",
+    "red gibber plain",
+    "wind-polished gibber stones",
+    "living room",
+    "kitchen",
+    "bedroom",
+    "connecting tunnel",
+    "carved stairs",
+    "entrance passage",
+    "ventilation shafts",
+    "doorway on the surface"
+   ]
+  },
+  {
+   "src": "rooms.png",
+   "layer": "MID",
+   "depth": 1.0,
+   "pos": [
+    -120,
+    -300
+   ],
+   "objects": [
+    "red velvet sofa",
+    "reading lamp",
+    "bookshelves in rock",
+    "bookshelf",
+    "rug",
+    "framed photo",
+    "kitchen table",
+    "two chairs",
+    "fridge",
+    "kitchen shelf with jars",
+    "bed",
+    "framed photo",
+    "rug",
+    "reading lamp"
+   ]
+  },
+  {
+   "src": "miner.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    259.6,
+    834.0
+   ],
+   "objects": [
+    "resident holding a mug"
+   ]
+  },
+  {
+   "src": "miner_b.png",
+   "layer": "HERO",
+   "depth": 1.0,
+   "pos": [
+    259.6,
+    834.0
+   ],
+   "objects": []
+  },
+  {
+   "src": "roots.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    -700
+   ],
+   "objects": [
+    "rock strata edge",
+    "roots"
+   ],
+   "blur": 2
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "haze",
+   "y": 300,
+   "height": 300,
+   "color": "#F6E2C2",
+   "opacity": 0.15
+  }
+ ],
+ "grade": {
+  "contrast": 1.03
+ },
+ "vignette": 0.25
+}

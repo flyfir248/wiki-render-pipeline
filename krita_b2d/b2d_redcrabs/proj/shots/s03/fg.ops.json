@@ -1,0 +1,1 @@
+{"W": 1300, "H": 500, "name": "fg", "objects": ["leaves, left", "fern, right"], "ops": [{"op": "ellipse", "c": [60, 300], "r": [240, 120], "col": "#2E6A3A", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 1}, {"op": "ellipse", "c": [1240, 300], "r": [240, 120], "col": "#3E7A42", "alpha": 1.0, "grad": 0.1, "light": [0, -1], "clip": null, "id": 2}]}
