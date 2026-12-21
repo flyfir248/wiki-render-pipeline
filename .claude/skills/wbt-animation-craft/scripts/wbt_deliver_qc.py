@@ -70,19 +70,22 @@ def motion_faults(fr, fps, loop=False, pop=6.0, still=0.6, hold_max=1.4):
     for i in range(1, len(f) - 1):  # frame i differs from both neighbours while they match each other
         if d[i - 1] > pop and d[i] > pop and np.abs(f[i + 1] - f[i - 1]).mean() < 0.35 * min(d[i - 1], d[i]):
             out.append(("pop", i + 1, f"differs from both neighbours by {min(d[i - 1], d[i]):.1f}"))
-    run = 0
-    for i, x in enumerate(np.append(d, np.inf)):  # frozen spans; the end hold is judged on its own
-        if x < still:
-            run += 1
-            continue
-        n = run + 1
-        if n >= 12:
-            start, at_end = i - run + 1, i == len(d)
+    # Frozen spans: compare each frame with the FIRST frame of the run, not only with its neighbour. A slow push-in
+    # (style section 7) changes well under `still` per frame yet plenty over a second, so neighbour-only differences
+    # flagged real camera moves as frozen. The end hold is judged on its own.
+    i = 0
+    while i < len(f) - 1:
+        j = i + 1
+        while j < len(f) and np.abs(f[j] - f[i]).mean() < still:
+            j += 1
+        n = j - i  # frames i .. j-1 show the same picture
+        if n >= 12 or (j == len(f) and n > 1):
+            at_end = j == len(f)
             if at_end and n / fps > hold_max:
-                out.append(("end-hold", start, f"{n / fps:.2f} s held at the end (max {hold_max} s)"))
+                out.append(("end-hold", i + 1, f"{n / fps:.2f} s held at the end (max {hold_max} s)"))
             elif not at_end:
-                out.append(("frozen", start, f"{n} frames ({n / fps:.2f} s) with no change"))
-        run = 0
+                out.append(("frozen", i + 1, f"{n} frames ({n / fps:.2f} s) with no change"))
+        i = j
     mean = f.mean(axis=(1, 2))
     for i, m in enumerate(mean):
         if m < 8 or m > 247:
