@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 5.248,
+  "show": "In 2022, NASA crashed a spacecraft into an asteroid, on purpose."
+ },
+ {
+  "line": 1,
+  "start": 5.548,
+  "end": 9.708,
+  "show": "It hit a small moonlet called Dimorphos, at 6 km a second."
+ },
+ {
+  "line": 2,
+  "start": 10.108,
+  "end": 13.457,
+  "show": "The question was simple. Could we push an asteroid off course?"
+ },
+ {
+  "line": 3,
+  "start": 13.857,
+  "end": 18.273,
+  "show": "We could. Its orbit around its bigger partner got 33 minutes shorter."
+ },
+ {
+  "line": 4,
+  "start": 18.773,
+  "end": 22.933,
+  "show": "Now Europe's Hera spacecraft has arrived, to see the damage up close."
+ },
+ {
+  "line": 5,
+  "start": 23.333,
+  "end": 27.643,
+  "show": "It has been flying as close as 13 km, photographing the crater."
+ },
+ {
+  "line": 6,
+  "start": 28.043,
+  "end": 33.696,
+  "show": "It also carries two shoebox-sized satellites to fly even closer. One will try to land."
+ },
+ {
+  "line": 7,
+  "start": 34.096,
+  "end": 38.128,
+  "show": "All of it is practice, in case a real asteroid ever heads our way."
+ }
+]

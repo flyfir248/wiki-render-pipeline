@@ -1,0 +1,134 @@
+{
+ "name": "s03 Impact",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.56,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.56,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ]
+  },
+  {
+   "src": "tgt.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    400
+   ],
+   "objects": [
+    "Didymos, 730 metres across",
+    "its sharp equator ridge",
+    "rubble and boulders",
+    "shadowed side",
+    "a loose boulder",
+    "a drifting rock",
+    "fine dust",
+    "Earth, 11 million km away",
+    "another boulder"
+   ]
+  },
+  {
+   "src": "im0.png",
+   "frames": [
+    "im0.png",
+    "im1.png",
+    "im2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    560
+   ],
+   "objects": [
+    "Dimorphos, struck at 6 km a second"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.3679999999999999,
+     1
+    ],
+    [
+     1.7328,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a dark boulder edge, close",
+    "flying debris, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

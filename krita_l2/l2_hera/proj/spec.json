@@ -1,0 +1,118 @@
+{
+ "project": "proj-hera-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "WE HIT AN ASTEROID",
+  "NOW WE WENT BACK"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "In 2022, NASA crashed a spacecraft into an asteroid, on purpose.",
+   "gap": 0.3
+  },
+  {
+   "say": "It hit a small moonlet called Dimorphos, at six kilometres a second.",
+   "show": "It hit a small moonlet called Dimorphos, at 6 km a second.",
+   "gap": 0.4
+  },
+  {
+   "say": "The question was simple. Could we push an asteroid off course?",
+   "gap": 0.4
+  },
+  {
+   "say": "We could. Its orbit around its bigger partner got thirty-three minutes shorter.",
+   "show": "We could. Its orbit around its bigger partner got 33 minutes shorter.",
+   "gap": 0.5
+  },
+  {
+   "say": "Now Europe's Hera spacecraft has arrived, to see the damage up close.",
+   "gap": 0.4
+  },
+  {
+   "say": "It has been flying as close as thirteen kilometres, photographing the crater.",
+   "show": "It has been flying as close as 13 km, photographing the crater.",
+   "gap": 0.4
+  },
+  {
+   "say": "It also carries two shoebox-sized satellites to fly even closer. One will try to land.",
+   "gap": 0.4
+  },
+  {
+   "say": "All of it is practice, in case a real asteroid ever heads our way."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "6 km/s"
+  },
+  {
+   "shot": "s05",
+   "text": "33 MINUTES",
+   "color": "blue"
+  },
+  {
+   "shot": "s06",
+   "text": "HERA"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ],
+ "mood": "curious"
+}

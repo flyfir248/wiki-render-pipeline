@@ -1,0 +1,145 @@
+{
+ "name": "s06 Hera",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.56,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.56,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "ast.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "Didymos, 730 metres across",
+    "its sharp equator ridge",
+    "rubble and boulders",
+    "shadowed side",
+    "Dimorphos, 151 metres across",
+    "big boulders",
+    "DART's crater",
+    "a drifting rock"
+   ]
+  },
+  {
+   "src": "hr0.png",
+   "frames": [
+    "hr0.png",
+    "hr1.png",
+    "hr2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    480
+   ],
+   "objects": [
+    "ESA's Hera arriving"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.052,
+     1
+    ],
+    [
+     2.508,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     420
+    ],
+    [
+     4.56,
+     110,
+     500
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1250
+   ],
+   "objects": [
+    "dust grains, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

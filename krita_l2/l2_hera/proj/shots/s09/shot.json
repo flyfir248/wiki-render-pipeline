@@ -1,0 +1,146 @@
+{
+ "name": "s09 Practice",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.088,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    3.088,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ]
+  },
+  {
+   "src": "e.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "Earth",
+    "the thin blue atmosphere",
+    "the Moon",
+    "the old, dangerous path",
+    "the nudged path, a safe miss",
+    "satellites in orbit",
+    "another asteroid",
+    "a space telescope watching",
+    "Mars, far off"
+   ]
+  },
+  {
+   "src": "as0.png",
+   "frames": [
+    "as0.png",
+    "as1.png",
+    "as2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    520,
+    600
+   ],
+   "objects": [
+    "an asteroid, nudged aside"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0190400000000002,
+     1
+    ],
+    [
+     2.0380800000000003,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     420,
+     700
+    ],
+    [
+     3.088,
+     760,
+     260
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a dark boulder edge, close",
+    "space dust, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
