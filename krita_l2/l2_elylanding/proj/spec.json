@@ -1,0 +1,116 @@
+{
+ "project": "proj-elylanding-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST PLANE",
+  "TO LAND ON A SHIP"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 18th, 1911, a pilot named Eugene Ely flew out over San Francisco Bay.",
+   "gap": 0.3
+  },
+  {
+   "say": "Below him was the warship USS Pennsylvania, with a wooden platform built on its stern.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was a hundred and thirty feet long, and thirty-two feet wide.",
+   "show": "It was 130 feet long, and 32 feet wide.",
+   "gap": 0.3
+  },
+  {
+   "say": "To stop him, twenty-one ropes were stretched across it, each with a fifty-pound sandbag on each end.",
+   "show": "To stop him, 21 ropes were stretched across it, each with a 50 lb sandbag on each end.",
+   "gap": 0.4
+  },
+  {
+   "say": "Hooks under his plane caught the ropes, and he stopped.",
+   "gap": 0.5
+  },
+  {
+   "say": "It was the first time a plane had ever landed on a ship.",
+   "gap": 0.4
+  },
+  {
+   "say": "Two months earlier, he'd made the first takeoff from one.",
+   "gap": 0.3
+  },
+  {
+   "say": "Aircraft carriers still use the same basic idea, a hook catching a wire."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "130 FT"
+  },
+  {
+   "shot": "s05",
+   "text": "21 ROPES"
+  },
+  {
+   "shot": "s07",
+   "text": "FIRST",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

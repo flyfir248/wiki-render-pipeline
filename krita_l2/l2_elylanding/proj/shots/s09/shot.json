@@ -1,0 +1,164 @@
+{
+ "name": "s09 Carrier",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.443,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    3.443,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January morning sky",
+    "clouds",
+    "open ocean",
+    "a destroyer escort",
+    "white-painted hull",
+    "buff upperworks",
+    "four funnels",
+    "masts",
+    "signal flags",
+    "gun turrets",
+    "a helicopter"
+   ]
+  },
+  {
+   "src": "deck.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "the flight deck",
+    "deck markings",
+    "arresting wires",
+    "arresting wires",
+    "arresting wires",
+    "arresting wires",
+    "the island",
+    "radar mast",
+    "deck crew in coloured jerseys",
+    "parked jets",
+    "a navy jet",
+    "cockpit canopy",
+    "wings and tail fins",
+    "the tailhook down",
+    "engine glow",
+    "a navy jet",
+    "cockpit canopy",
+    "wings and tail fins",
+    "the tailhook down",
+    "engine glow",
+    "tie-down chains"
+   ]
+  },
+  {
+   "src": "jet0.png",
+   "frames": [
+    "jet0.png",
+    "jet1.png",
+    "jet2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    1000
+   ],
+   "objects": [
+    "a jet catching the wire"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.13619,
+     1
+    ],
+    [
+     2.27238,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     980
+    ],
+    [
+     3.443,
+     160,
+     1020
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "deck edge, close",
+    "safety line"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

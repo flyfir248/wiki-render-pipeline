@@ -1,0 +1,140 @@
+{
+ "name": "s02 Eugene Ely",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.348,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.348,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January morning sky",
+    "clouds",
+    "high cloud",
+    "the bay far below"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "ely0.png",
+   "frames": [
+    "ely0.png",
+    "ely1.png",
+    "ely2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "pilot Eugene Ely, 24"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.3392,
+     1
+    ],
+    [
+     1.5400800000000001,
+     0
+    ],
+    [
+     2.20968,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "wing.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the lower wing",
+    "struts",
+    "bracing wires",
+    "the engine",
+    "bicycle inner tubes as a life vest",
+    "control wheel"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1250
+   ],
+   "objects": [
+    "a strut, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F8FA",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    100,
+    1080,
+    700
+   ],
+   "color": "#F4F4F0",
+   "opacity": 0.8
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

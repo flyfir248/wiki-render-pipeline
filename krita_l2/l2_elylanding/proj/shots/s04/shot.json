@@ -1,0 +1,151 @@
+{
+ "name": "s04 130 feet",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.841,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.841,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January morning sky",
+    "clouds",
+    "Marin hills",
+    "the Presidio",
+    "white houses on the shore",
+    "San Francisco Bay",
+    "chop",
+    "white-painted hull",
+    "buff upperworks",
+    "four funnels",
+    "masts",
+    "signal flags",
+    "gun turrets",
+    "white-painted hull",
+    "buff upperworks",
+    "four funnels",
+    "masts",
+    "signal flags",
+    "gun turrets",
+    "the Pacific Fleet at anchor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "pon0.png",
+   "frames": [
+    "pon0.png",
+    "pon1.png",
+    "pon2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Captain Charles Pond of the Pennsylvania"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5364000000000002,
+     1
+    ],
+    [
+     1.76686,
+     0
+    ],
+    [
+     2.53506,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "deck.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "new pine planks",
+    "nail heads",
+    "guard rails",
+    "21 ropes across the deck",
+    "sandbags on each end",
+    "a coil of spare rope",
+    "a fire bucket"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "guard rail, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
