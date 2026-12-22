@@ -1,0 +1,141 @@
+{
+ "name": "s05 Cheesebox",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.041,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.041,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a grey January sky",
+    "brick foundry sheds",
+    "smoking chimneys",
+    "the East River",
+    "the far wharf",
+    "patches of snow"
+   ]
+  },
+  {
+   "src": "rv.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "the river water",
+    "laughing onlookers",
+    "the pier",
+    "a sailing sloop",
+    "a rowing boat",
+    "gulls",
+    "a wake",
+    "a crate on the pier",
+    "a pier lamp post"
+   ]
+  },
+  {
+   "src": "cb0.png",
+   "frames": [
+    "cb0.png",
+    "cb1.png",
+    "cb2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -110,
+    960
+   ],
+   "objects": [
+    "the Monitor, mocked as a cheesebox on a raft"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.6164000000000003,
+     1
+    ],
+    [
+     2.8287,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "pier planks, close",
+    "pilings, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

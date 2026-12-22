@@ -1,0 +1,138 @@
+{
+ "name": "s04 Turret",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.072,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.072,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a grey January sky",
+    "brick foundry sheds",
+    "smoking chimneys",
+    "the East River",
+    "the far wharf",
+    "patches of snow"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "dk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "the river water",
+    "the iron deck",
+    "rivets",
+    "a hatch",
+    "a stanchion",
+    "a brass deck light",
+    "a wash of spray"
+   ]
+  },
+  {
+   "src": "tu0.png",
+   "frames": [
+    "tu0.png",
+    "tu1.png",
+    "tu2.png",
+    "tu3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    700
+   ],
+   "objects": [
+    "the turret turning to aim"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     1.27,
+     1
+    ],
+    [
+     2.54,
+     2
+    ],
+    [
+     3.8,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "deck plating, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E4DA",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

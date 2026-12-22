@@ -1,0 +1,133 @@
+{
+ "name": "s03 Ericsson",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.328,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.328,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "Ericsson's drawing office",
+    "a frosted window",
+    "pinned-up blueprints",
+    "floorboards",
+    "a model hull"
+   ]
+  },
+  {
+   "src": "off.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "a long drafting table",
+    "stacks of plans",
+    "a candle",
+    "brass instruments",
+    "a draughtsman's stool",
+    "a model turret",
+    "a wall calendar: 1861",
+    "ink bottles"
+   ]
+  },
+  {
+   "src": "bp0.png",
+   "frames": [
+    "bp0.png",
+    "bp1.png",
+    "bp2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    90,
+    1120
+   ],
+   "objects": [
+    "Ericsson's blueprint unrolling"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.332,
+     1
+    ],
+    [
+     2.664,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "table edge, close",
+    "a rolled plan, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E4DA",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

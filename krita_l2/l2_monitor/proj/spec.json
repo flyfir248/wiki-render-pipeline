@@ -1,0 +1,116 @@
+{
+ "project": "proj-monitor-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THEY CALLED IT",
+  "A CHEESEBOX ON A RAFT"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 30th, 1862, a very strange warship slid into the water.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was the USS Monitor, designed by the Swedish-born engineer John Ericsson.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was flat and low, with one round iron turret that could spin to aim its guns.",
+   "gap": 0.4
+  },
+  {
+   "say": "Critics called it Ericsson's folly, and a cheesebox on a raft.",
+   "gap": 0.5
+  },
+  {
+   "say": "It was built in just one hundred and one days.",
+   "show": "It was built in just 101 days.",
+   "gap": 0.4
+  },
+  {
+   "say": "Weeks later it fought the ironclad CSS Virginia, and neither could beat the other.",
+   "gap": 0.4
+  },
+  {
+   "say": "That December it sank in a storm off Cape Hatteras.",
+   "gap": 0.4
+  },
+  {
+   "say": "Its turret was raised from the seabed in 2002."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s05",
+   "text": "CHEESEBOX",
+   "color": "blue"
+  },
+  {
+   "shot": "s06",
+   "text": "101 DAYS"
+  },
+  {
+   "shot": "s09",
+   "text": "2002"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ],
+ "mood": "tense"
+}

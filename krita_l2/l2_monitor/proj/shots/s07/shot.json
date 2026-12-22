@@ -1,0 +1,160 @@
+{
+ "name": "s07 Battle",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.307,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.307,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a smoky March sky",
+    "the Virginia shore",
+    "drifting gun smoke",
+    "a burning frigate's mast",
+    "Hampton Roads"
+   ]
+  },
+  {
+   "src": "bt.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "the river water",
+    "CSS Virginia's sloped iron casemate",
+    "iron rail armour",
+    "her stubby funnel",
+    "gun ports",
+    "a broadside",
+    "her flag",
+    "splashes",
+    "a distant wooden warship",
+    "smoke over the water",
+    "floating debris"
+   ]
+  },
+  {
+   "src": "mf0.png",
+   "frames": [
+    "mf0.png",
+    "mf1.png",
+    "mf2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -210,
+    1020
+   ],
+   "objects": [
+    "the Monitor firing back"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.6,
+     1
+    ],
+    [
+     1.2,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     3.0,
+     1
+    ],
+    [
+     3.6,
+     2
+    ],
+    [
+     4.2,
+     0
+    ],
+    [
+     4.8,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "dark swell, close",
+    "gun smoke, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E4DA",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
