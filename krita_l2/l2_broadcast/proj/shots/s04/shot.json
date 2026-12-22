@@ -1,0 +1,136 @@
+{
+ "name": "s04 Tosca",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.735,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.735,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "painted scenery, a church interior",
+    "painted columns",
+    "crimson curtains",
+    "gilded proscenium arch",
+    "stage boards",
+    "footlights"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "sop0.png",
+   "frames": [
+    "sop0.png",
+    "sop1.png",
+    "sop2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a soprano singing Tosca"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.494,
+     1
+    ],
+    [
+     1.7181,
+     0
+    ],
+    [
+     2.4651,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "foot.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "stage boards",
+    "footlights",
+    "a crude microphone at the footlights",
+    "microphone cable",
+    "a fan",
+    "a candlestick prop"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1200
+   ],
+   "objects": [
+    "curtain edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFE0A0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

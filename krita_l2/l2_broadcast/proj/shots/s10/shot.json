@@ -1,0 +1,192 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.323,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.323,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January night sky",
+    "stars",
+    "city glow clouds",
+    "Manhattan buildings",
+    "lit windows",
+    "a tower"
+   ]
+  },
+  {
+   "src": "../s01/met.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    600
+   ],
+   "objects": [
+    "yellow-brick opera house",
+    "arched windows, lit",
+    "stone sills",
+    "cornice",
+    "glass marquee",
+    "lit entrance doors",
+    "electric sign",
+    "sidewalk",
+    "slushy Broadway",
+    "streetcar tracks",
+    "lamp reflections",
+    "electric arc lamps",
+    "electric arc lamps",
+    "electric arc lamps",
+    "horse-drawn brougham",
+    "a brass-era motor car",
+    "opera-goers in evening dress"
+   ]
+  },
+  {
+   "src": "../s01/lee0.png",
+   "frames": [
+    "../s01/lee0.png",
+    "../s01/lee1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1060
+   ],
+   "objects": [
+    "Lee de Forest heading in"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.52,
+     0
+    ],
+    [
+     2.94,
+     1
+    ],
+    [
+     3.36,
+     0
+    ],
+    [
+     3.78,
+     1
+    ],
+    [
+     4.2,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     420,
+     1100
+    ],
+    [
+     4.362,
+     480,
+     1030
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "snowbank, close",
+    "lamp post"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

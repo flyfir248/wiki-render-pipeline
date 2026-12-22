@@ -1,0 +1,143 @@
+{
+ "name": "s03 Through the air",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.392,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.392,
+    540,
+    820.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "January night sky",
+    "stars",
+    "city glow clouds",
+    "Manhattan buildings",
+    "lit windows",
+    "a tower"
+   ]
+  },
+  {
+   "src": "roof.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    820
+   ],
+   "objects": [
+    "tar roof",
+    "chimney stacks",
+    "parapet",
+    "antenna mast",
+    "guy wires",
+    "antenna mast",
+    "guy wires",
+    "aerial wire strung between masts",
+    "lead-in wire down to the stage",
+    "a roof hatch",
+    "water tank"
+   ]
+  },
+  {
+   "src": "wav0.png",
+   "frames": [
+    "wav0.png",
+    "wav1.png",
+    "wav2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -10,
+    300
+   ],
+   "objects": [
+    "opera sent through the air"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.7793600000000003,
+     1
+    ],
+    [
+     3.5587200000000005,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "parapet, close",
+    "snow on the parapet"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

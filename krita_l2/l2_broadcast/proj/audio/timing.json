@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 7.552,
+  "show": "In January 1910, an inventor named Lee de Forest tried something new at the Metropolitan Opera in New York."
+ },
+ {
+  "line": 1,
+  "start": 7.852,
+  "end": 12.844,
+  "show": "He wanted to send live opera through the air, by radio, to anyone who could listen."
+ },
+ {
+  "line": 2,
+  "start": 13.244,
+  "end": 16.679,
+  "show": "On January 12th, he tested it with the opera Tosca."
+ },
+ {
+  "line": 3,
+  "start": 16.979,
+  "end": 23.059,
+  "show": "The next day, January 13th, the test included the world's most famous tenor, Enrico Caruso."
+ },
+ {
+  "line": 4,
+  "start": 23.459,
+  "end": 27.619,
+  "show": "It's remembered as the first public radio broadcast in the United States."
+ },
+ {
+  "line": 5,
+  "start": 28.019,
+  "end": 29.469,
+  "show": "But the result wasn't great."
+ },
+ {
+  "line": 6,
+  "start": 29.769,
+  "end": 32.479,
+  "show": "The tests showed the idea wasn't technically ready yet."
+ },
+ {
+  "line": 7,
+  "start": 32.879,
+  "end": 36.249,
+  "show": "Today, the Met broadcasts its operas live around the world."
+ }
+]

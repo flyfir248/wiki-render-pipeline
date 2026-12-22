@@ -1,0 +1,114 @@
+{
+ "project": "proj-firstbroadcast-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST LIVE BROADCAST",
+  "BARELY WORKED"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "In January 1910, an inventor named Lee de Forest tried something new at the Metropolitan Opera in New York.",
+   "gap": 0.3
+  },
+  {
+   "say": "He wanted to send live opera through the air, by radio, to anyone who could listen.",
+   "gap": 0.4
+  },
+  {
+   "say": "On January 12th, he tested it with the opera Tosca.",
+   "gap": 0.3
+  },
+  {
+   "say": "The next day, January 13th, the test included the world's most famous tenor, Enrico Caruso.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's remembered as the first public radio broadcast in the United States.",
+   "gap": 0.4
+  },
+  {
+   "say": "But the result wasn't great.",
+   "gap": 0.3
+  },
+  {
+   "say": "The tests showed the idea wasn't technically ready yet.",
+   "gap": 0.4
+  },
+  {
+   "say": "Today, the Met broadcasts its operas live around the world."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1910"
+  },
+  {
+   "shot": "s05",
+   "text": "CARUSO"
+  },
+  {
+   "shot": "s08",
+   "text": "NOT READY",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

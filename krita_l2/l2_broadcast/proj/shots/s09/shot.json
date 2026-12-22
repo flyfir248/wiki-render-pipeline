@@ -1,0 +1,127 @@
+{
+ "name": "s09 Today",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.647,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    2.647,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "modern cinema",
+    "big screen frame",
+    "ceiling lights",
+    "aisle lights",
+    "acoustic wall panels"
+   ]
+  },
+  {
+   "src": "scr.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -20,
+    90
+   ],
+   "objects": [
+    "opera on screen",
+    "singers on screen",
+    "the Met, live on screen"
+   ]
+  },
+  {
+   "src": "scr_b.png",
+   "layer": "HERO",
+   "depth": 0.6,
+   "pos": [
+    -20,
+    90
+   ],
+   "objects": []
+  },
+  {
+   "src": "seats.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "rows of seats",
+    "an audience watching",
+    "popcorn tubs",
+    "cup holders",
+    "phone glow",
+    "exit sign",
+    "aisle steps",
+    "armrests",
+    "seat-row lights"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "heads, close",
+    "seat backs"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#DDE8FF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#E8F0FF",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
