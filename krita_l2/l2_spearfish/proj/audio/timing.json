@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 6.805,
+  "show": "On January 22nd, 1943, in Spearfish, South Dakota, it was a freezing morning."
+ },
+ {
+  "line": 1,
+  "start": 7.105,
+  "end": 10.305,
+  "show": "At 7:30, it was \u22124 \u00b0F (\u221220 \u00b0C)."
+ },
+ {
+  "line": 2,
+  "start": 10.705,
+  "end": 12.967,
+  "show": "Then a warm wind called a chinook rushed in."
+ },
+ {
+  "line": 3,
+  "start": 13.367,
+  "end": 15.948,
+  "show": "Two minutes later, it was 45 \u00b0F (7 \u00b0C)."
+ },
+ {
+  "line": 4,
+  "start": 16.448,
+  "end": 21.611,
+  "show": "A rise of 27 \u00b0C in two minutes. A world record that still stands."
+ },
+ {
+  "line": 5,
+  "start": 22.011,
+  "end": 24.336,
+  "show": "By 9:00 it was 54 \u00b0F (12 \u00b0C)."
+ },
+ {
+  "line": 6,
+  "start": 24.636,
+  "end": 26.257,
+  "show": "Then the wind suddenly died."
+ },
+ {
+  "line": 7,
+  "start": 26.557,
+  "end": 30.163,
+  "show": "And in 27 minutes, it crashed back down to \u22124 \u00b0F."
+ }
+]

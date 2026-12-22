@@ -1,0 +1,119 @@
+{
+ "project": "proj-spearfish-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE TOWN THAT WARMED",
+  "27 DEGREES IN 2 MINUTES"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 22nd, 1943, in Spearfish, South Dakota, it was a freezing morning.",
+   "gap": 0.3
+  },
+  {
+   "say": "At seven thirty, it was minus four degrees Fahrenheit.",
+   "show": "At 7:30, it was \u22124 \u00b0F (\u221220 \u00b0C).",
+   "gap": 0.4
+  },
+  {
+   "say": "Then a warm wind called a chinook rushed in.",
+   "gap": 0.4
+  },
+  {
+   "say": "Two minutes later, it was forty-five degrees.",
+   "show": "Two minutes later, it was 45 \u00b0F (7 \u00b0C).",
+   "gap": 0.5
+  },
+  {
+   "say": "A rise of twenty-seven degrees Celsius in two minutes. A world record that still stands.",
+   "show": "A rise of 27 \u00b0C in two minutes. A world record that still stands.",
+   "gap": 0.4
+  },
+  {
+   "say": "By nine o'clock it was fifty-four degrees.",
+   "show": "By 9:00 it was 54 \u00b0F (12 \u00b0C).",
+   "gap": 0.3
+  },
+  {
+   "say": "Then the wind suddenly died.",
+   "gap": 0.3
+  },
+  {
+   "say": "And in twenty-seven minutes, it crashed back down to minus four.",
+   "show": "And in 27 minutes, it crashed back down to \u22124 \u00b0F."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "\u221220 \u00b0C"
+  },
+  {
+   "shot": "s05",
+   "text": "+7 \u00b0C"
+  },
+  {
+   "shot": "s06",
+   "text": "2 MINUTES",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

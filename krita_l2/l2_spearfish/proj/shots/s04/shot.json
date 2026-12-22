@@ -1,0 +1,140 @@
+{
+ "name": "s04 Chinook",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.662,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.662,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "chinook arch clouds",
+    "the Black Hills",
+    "ponderosa pines",
+    "Lookout Mountain",
+    "the water tower",
+    "a church steeple",
+    "the chinook wind"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "dru0.png",
+   "frames": [
+    "dru0.png",
+    "dru1.png",
+    "dru2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a storekeeper feeling the warm wind"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0648,
+     1
+    ],
+    [
+     1.22452,
+     0
+    ],
+    [
+     1.75692,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "walk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the sidewalk",
+    "his drugstore",
+    "a broom",
+    "a newspaper stand",
+    "newspapers flapping",
+    "newspapers",
+    "a blown-off hat"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "a snowbank, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFE8B0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.06
+ },
+ "vignette": 0.25
+}

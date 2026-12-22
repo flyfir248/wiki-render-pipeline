@@ -1,0 +1,134 @@
+{
+ "name": "s07 Fifty-four",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.625,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.625,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "chinook arch clouds",
+    "the Black Hills",
+    "ponderosa pines",
+    "Lookout Mountain",
+    "the water tower",
+    "a church steeple"
+   ]
+  },
+  {
+   "src": "street.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "Main Street stores",
+    "frosted windows",
+    "icicles",
+    "the bank",
+    "a snowy road",
+    "tyre tracks",
+    "a war-bond poster",
+    "a street lamp",
+    "a telephone pole",
+    "townspeople out in shirtsleeves",
+    "steam rising off the road"
+   ]
+  },
+  {
+   "src": "th0.png",
+   "frames": [
+    "th0.png",
+    "th1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    240,
+    700
+   ],
+   "objects": [
+    "the thermometer at 54"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     1.3125,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "porch boards, close",
+    "a porch post with icicles"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFE8B0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.06
+ },
+ "vignette": 0.25
+}

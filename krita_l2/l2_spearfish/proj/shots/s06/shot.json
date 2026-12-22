@@ -1,0 +1,140 @@
+{
+ "name": "s06 Record",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.563,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.563,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "chinook arch clouds",
+    "the Black Hills",
+    "ponderosa pines",
+    "Lookout Mountain",
+    "the water tower",
+    "a church steeple",
+    "warm wind"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "wom0.png",
+   "frames": [
+    "wom0.png",
+    "wom1.png",
+    "wom2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    520
+   ],
+   "objects": [
+    "a townswoman throwing off her scarf"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2252,
+     1
+    ],
+    [
+     2.55898,
+     0
+    ],
+    [
+     3.67158,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "walk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "a wet sidewalk",
+    "clear shop windows",
+    "dripping icicles",
+    "puddles",
+    "a dropped scarf",
+    "a scarf",
+    "a wet bench"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "melting snow, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFE8B0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.06
+ },
+ "vignette": 0.25
+}

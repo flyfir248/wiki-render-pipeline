@@ -1,0 +1,139 @@
+{
+ "name": "s08 Wind died",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.921,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    1.921,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "chinook arch clouds",
+    "the Black Hills",
+    "ponderosa pines",
+    "Lookout Mountain",
+    "the water tower",
+    "a church steeple"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "dru0.png",
+   "frames": [
+    "dru0.png",
+    "dru1.png",
+    "dru2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "the storekeeper as the wind dies"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7684000000000001,
+     1
+    ],
+    [
+     0.8836600000000001,
+     0
+    ],
+    [
+     1.26786,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "walk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the wet sidewalk",
+    "the drugstore",
+    "a flag falling limp",
+    "a weather vane",
+    "a puddle",
+    "puddles",
+    "a mailbox"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "slush, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFE8B0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.06
+ },
+ "vignette": 0.25
+}

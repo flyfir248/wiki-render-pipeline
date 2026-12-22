@@ -1,0 +1,181 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.402,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.402,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dawn sky",
+    "chinook arch clouds",
+    "the Black Hills",
+    "ponderosa pines",
+    "Lookout Mountain",
+    "the water tower",
+    "a church steeple"
+   ]
+  },
+  {
+   "src": "../s01/street.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "Main Street stores",
+    "frosted windows",
+    "icicles",
+    "the bank",
+    "a snowy road",
+    "tyre tracks",
+    "a war-bond poster",
+    "a street lamp",
+    "a telephone pole"
+   ]
+  },
+  {
+   "src": "../s01/dru0.png",
+   "frames": [
+    "../s01/dru0.png",
+    "../s01/dru1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1060
+   ],
+   "objects": [
+    "a man walking to open his store"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.52,
+     0
+    ],
+    [
+     2.94,
+     1
+    ],
+    [
+     3.36,
+     0
+    ],
+    [
+     3.78,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     380,
+     1100
+    ],
+    [
+     3.947,
+     460,
+     1050
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a frosted 1940s sedan, close",
+    "snowbanks"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4FAFF",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}
