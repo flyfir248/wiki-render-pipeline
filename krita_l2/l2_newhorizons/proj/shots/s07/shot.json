@@ -1,0 +1,145 @@
+{
+ "name": "s07 Flyby",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 7.056,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    7.056,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ]
+  },
+  {
+   "src": "pl.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    600
+   ],
+   "objects": [
+    "Pluto",
+    "the bright heart, Tombaugh Regio",
+    "a thin blue haze",
+    "Charon, its big moon",
+    "Charon's red pole",
+    "Nix and Hydra, tiny moons",
+    "the 12,500 km line",
+    "mountains of water ice"
+   ]
+  },
+  {
+   "src": "nh0.png",
+   "frames": [
+    "nh0.png",
+    "nh1.png",
+    "nh2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    240,
+    300
+   ],
+   "objects": [
+    "New Horizons speeding past"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.3284800000000003,
+     1
+    ],
+    [
+     4.656960000000001,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     360
+    ],
+    [
+     7.056,
+     500,
+     300
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "Kuiper dust, close",
+    "a glint of sunlight"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

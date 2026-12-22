@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 7.168,
+  "show": "On January 19th, 2006, a rocket launched a small probe called New Horizons, bound for Pluto."
+ },
+ {
+  "line": 1,
+  "start": 7.468,
+  "end": 10.22,
+  "show": "It left Earth faster than any spacecraft before it."
+ },
+ {
+  "line": 2,
+  "start": 10.62,
+  "end": 12.817,
+  "show": "When it launched, Pluto was still a planet."
+ },
+ {
+  "line": 3,
+  "start": 13.117,
+  "end": 17.064,
+  "show": "That August, astronomers voted to call it a dwarf planet instead."
+ },
+ {
+  "line": 4,
+  "start": 17.564,
+  "end": 21.297,
+  "show": "New Horizons kept going anyway, for 9.5 years."
+ },
+ {
+  "line": 5,
+  "start": 21.597,
+  "end": 28.253,
+  "show": "On July 14th, 2015, it flew just 12,500 km above Pluto."
+ },
+ {
+  "line": 6,
+  "start": 28.653,
+  "end": 31.064,
+  "show": "It found a huge bright heart on its surface."
+ },
+ {
+  "line": 7,
+  "start": 31.464,
+  "end": 36.733,
+  "show": "And on board, it carries some of the ashes of Clyde Tombaugh, the man who discovered Pluto."
+ }
+]

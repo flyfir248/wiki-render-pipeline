@@ -1,0 +1,145 @@
+{
+ "name": "s03 Fastest",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.152,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.152,
+    690.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ]
+  },
+  {
+   "src": "sys.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    400
+   ],
+   "objects": [
+    "Earth",
+    "the Moon, passed in 9 hours",
+    "speed streaks",
+    "the spent upper stage",
+    "satellites in orbit",
+    "Mars, far off",
+    "an asteroid",
+    "a dotted trajectory"
+   ]
+  },
+  {
+   "src": "nh0.png",
+   "frames": [
+    "nh0.png",
+    "nh1.png",
+    "nh2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    190,
+    700
+   ],
+   "objects": [
+    "New Horizons racing away"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0401600000000002,
+     1
+    ],
+    [
+     2.0803200000000004,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     100,
+     820
+    ],
+    [
+     3.152,
+     340,
+     620
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "speed streaks",
+    "dust grains, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

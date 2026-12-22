@@ -1,0 +1,116 @@
+{
+ "project": "proj-newhorizons-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "IT LEFT FOR A PLANET",
+  "AND ARRIVED AT A DWARF"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 19th, 2006, a rocket launched a small probe called New Horizons, bound for Pluto.",
+   "gap": 0.3
+  },
+  {
+   "say": "It left Earth faster than any spacecraft before it.",
+   "gap": 0.4
+  },
+  {
+   "say": "When it launched, Pluto was still a planet.",
+   "gap": 0.3
+  },
+  {
+   "say": "That August, astronomers voted to call it a dwarf planet instead.",
+   "gap": 0.5
+  },
+  {
+   "say": "New Horizons kept going anyway, for nine and a half years.",
+   "show": "New Horizons kept going anyway, for 9.5 years.",
+   "gap": 0.3
+  },
+  {
+   "say": "On July 14th, 2015, it flew just twelve thousand five hundred kilometres above Pluto.",
+   "show": "On July 14th, 2015, it flew just 12,500 km above Pluto.",
+   "gap": 0.4
+  },
+  {
+   "say": "It found a huge bright heart on its surface.",
+   "gap": 0.4
+  },
+  {
+   "say": "And on board, it carries some of the ashes of Clyde Tombaugh, the man who discovered Pluto."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "A PLANET"
+  },
+  {
+   "shot": "s05",
+   "text": "DWARF PLANET",
+   "color": "blue"
+  },
+  {
+   "shot": "s07",
+   "text": "12,500 km"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

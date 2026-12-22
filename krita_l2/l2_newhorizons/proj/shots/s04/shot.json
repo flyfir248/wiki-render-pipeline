@@ -1,0 +1,133 @@
+{
+ "name": "s04 Still a planet",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.497,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.497,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "an observatory office",
+    "star charts",
+    "a poster of nine planets"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "ast0.png",
+   "frames": [
+    "ast0.png",
+    "ast1.png",
+    "ast2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "an astronomer in 2006"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9988,
+     1
+    ],
+    [
+     1.14862,
+     0
+    ],
+    [
+     1.64802,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "her desk",
+    "a blurry telescope image of Pluto",
+    "a textbook: nine planets",
+    "a mug",
+    "a planet mobile",
+    "papers"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "desk edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#DDE8FF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#E8F0FF",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

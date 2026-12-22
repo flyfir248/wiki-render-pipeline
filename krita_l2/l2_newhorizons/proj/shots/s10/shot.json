@@ -1,0 +1,280 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.956,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    1.956,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "Florida sky",
+    "clouds",
+    "the Atlantic horizon",
+    "the Vehicle Assembly Building",
+    "the Cape Canaveral lighthouse"
+   ]
+  },
+  {
+   "src": "../s01/pad.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "palmetto scrub",
+    "the Banana River",
+    "launch pad",
+    "lightning towers",
+    "catenary wire",
+    "billowing exhaust clouds",
+    "water tower",
+    "spectators on a causeway",
+    "egrets"
+   ]
+  },
+  {
+   "src": "../s01/atl0.png",
+   "frames": [
+    "../s01/atl0.png",
+    "../s01/atl1.png",
+    "../s01/atl2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    290,
+    200
+   ],
+   "objects": [
+    "Atlas V lifting off with New Horizons"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.12,
+     1
+    ],
+    [
+     0.24,
+     2
+    ],
+    [
+     0.36,
+     0
+    ],
+    [
+     0.48,
+     1
+    ],
+    [
+     0.6,
+     2
+    ],
+    [
+     0.72,
+     0
+    ],
+    [
+     0.84,
+     1
+    ],
+    [
+     0.96,
+     2
+    ],
+    [
+     1.08,
+     0
+    ],
+    [
+     1.2,
+     1
+    ],
+    [
+     1.32,
+     2
+    ],
+    [
+     1.44,
+     0
+    ],
+    [
+     1.56,
+     1
+    ],
+    [
+     1.68,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     1.92,
+     1
+    ],
+    [
+     2.04,
+     2
+    ],
+    [
+     2.16,
+     0
+    ],
+    [
+     2.28,
+     1
+    ],
+    [
+     2.4,
+     2
+    ],
+    [
+     2.52,
+     0
+    ],
+    [
+     2.64,
+     1
+    ],
+    [
+     2.76,
+     2
+    ],
+    [
+     2.88,
+     0
+    ],
+    [
+     3.0,
+     1
+    ],
+    [
+     3.12,
+     2
+    ],
+    [
+     3.24,
+     0
+    ],
+    [
+     3.36,
+     1
+    ],
+    [
+     3.48,
+     2
+    ],
+    [
+     3.6,
+     0
+    ],
+    [
+     3.72,
+     1
+    ],
+    [
+     3.84,
+     2
+    ],
+    [
+     3.96,
+     0
+    ],
+    [
+     4.08,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     290,
+     360
+    ],
+    [
+     4.149,
+     290,
+     120
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "palmettos, close",
+    "a camera mast"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

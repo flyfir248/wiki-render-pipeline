@@ -1,0 +1,133 @@
+{
+ "name": "s05 The vote",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.447,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.447,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "the Prague congress hall",
+    "the big screen",
+    "the planets on screen",
+    "the speakers' table",
+    "tiered seating"
+   ]
+  },
+  {
+   "src": "hall.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "astronomers voting",
+    "yellow voting cards held up",
+    "a press photographer",
+    "microphones on stands",
+    "name badges",
+    "laptops",
+    "a banner: IAU 2006 Prague",
+    "camera flashes"
+   ]
+  },
+  {
+   "src": "card0.png",
+   "frames": [
+    "card0.png",
+    "card1.png",
+    "card2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    240,
+    900
+   ],
+   "objects": [
+    "a yellow card raised"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.3341,
+     1
+    ],
+    [
+     2.44585,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "heads, close",
+    "seat backs"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#DDE8FF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#E8F0FF",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
