@@ -1,0 +1,7 @@
+Title: We Hit An Asteroid. Now We Went Back #shorts
+Publish: 2027-01-28T14:00:00Z (scheduled, private until then)
+
+Description:
+In 2022 NASA's DART spacecraft crashed into the moonlet Dimorphos at about 6 km a second, and its orbit got 33 minutes shorter. Now ESA's Hera spacecraft has arrived to study the crater up close, flying as near as 13 km, with two shoebox-sized CubeSats on board. It's all practice for planetary defence.
+
+Tags: hera,dart,dimorphos,didymos,asteroid,planetary defence,esa,nasa
