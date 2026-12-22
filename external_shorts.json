@@ -182,18 +182,18 @@
   "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/as_uploaded/2026-12-27.mp4"
  },
  {
-  "youtube_id": "QbBdgMieLT0",
+  "youtube_id": "i21NJzYRxIs",
   "publish_at": "2026-12-28T14:00:00+00:00",
-  "title": "The Experiment That Drips Once a Decade",
-  "description": "The pitch drop experiment at the University of Queensland has been running since 1927.",
-  "question": "Would you wait for the drop?",
+  "title": "The First Movie Audience Was Just 33 People",
+  "description": "On 28 December 1895, 33 people paid one franc each to watch ten short films by Louis and Auguste Lumière in the Salon Indien, a basement room under the Grand Café in Paris. The famous story of people fleeing a film of an arriving train is a legend, and that film wasn't on the first night's programme.",
+  "question": "Would you have paid a franc to see the first film show?",
   "tags": [
-   "pitch drop experiment",
-   "longest experiment",
-   "science",
-   "queensland"
+   "lumiere brothers",
+   "history of cinema",
+   "first movie",
+   "paris"
   ],
-  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/as_uploaded/2026-12-28.mp4"
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/replace_28dec/2026-12-28.mp4"
  },
  {
   "youtube_id": "yCeP2HUA79A",
@@ -292,5 +292,103 @@
    "weird history"
   ],
   "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/as_uploaded/2027-01-04.mp4"
+ },
+ {
+  "youtube_id": "zGO9A3n9V0Y",
+  "publish_at": "2027-01-05T14:00:00+00:00",
+  "title": "The Bridge With A Net Underneath",
+  "description": "Work on the Golden Gate Bridge began on 5 January 1933. A safety net hung under the work, and the 19 men who fell into it and lived called themselves the Half Way to Hell Club. The bridge opened in 1937, ahead of schedule and under budget.",
+  "question": "Would you walk the Golden Gate in fog?",
+  "tags": [
+   "golden gate bridge",
+   "san francisco",
+   "engineering history",
+   "1933"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-05.mp4"
+ },
+ {
+  "youtube_id": "2cmYFrgaq_M",
+  "publish_at": "2027-01-06T14:00:00+00:00",
+  "title": "He Said The Continents Move",
+  "description": "On 6 January 1912 Alfred Wegener told a meeting in Frankfurt that the continents had once been joined and had drifted apart. Most experts rejected it. It took until the 1960s for geologists to agree he was right.",
+  "question": "Would you have believed Wegener in 1912?",
+  "tags": [
+   "alfred wegener",
+   "continental drift",
+   "plate tectonics",
+   "geology"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-06.mp4"
+ },
+ {
+  "youtube_id": "MWxz7SQ_NBA",
+  "publish_at": "2027-01-07T14:00:00+00:00",
+  "title": "The Night Earth Stopped Being The Centre",
+  "description": "On 7 January 1610 Galileo wrote about three tiny stars beside Jupiter. Within a week he worked out they were moons going around Jupiter, proof that not everything in the sky circles the Earth.",
+  "question": "Have you ever seen Jupiter's moons?",
+  "tags": [
+   "galileo",
+   "jupiter",
+   "galilean moons",
+   "astronomy"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-07.mp4"
+ },
+ {
+  "youtube_id": "jdLbb6-psPY",
+  "publish_at": "2027-01-08T14:00:00+00:00",
+  "title": "The Day America Owed Nothing",
+  "description": "On 8 January 1835 President Andrew Jackson paid off the entire US national debt, the only time it has ever reached zero. It was back within a year, and the government has owed money ever since.",
+  "question": "Could a country ever owe nothing again?",
+  "tags": [
+   "andrew jackson",
+   "national debt",
+   "us history",
+   "1835"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-08.mp4"
+ },
+ {
+  "youtube_id": "SJbWLik52GQ",
+  "publish_at": "2027-01-09T14:00:00+00:00",
+  "title": "A President Watched This Balloon Lift Off",
+  "description": "On 9 January 1793 Jean-Pierre Blanchard made the first balloon flight in the Americas, from the yard of the Walnut Street Jail in Philadelphia, with George Washington watching. He came down in Deptford, New Jersey.",
+  "question": "Would you have gone up in that balloon?",
+  "tags": [
+   "jean-pierre blanchard",
+   "hot air balloon",
+   "george washington",
+   "philadelphia"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-09.mp4"
+ },
+ {
+  "youtube_id": "1usF3k9kNKs",
+  "publish_at": "2027-01-10T14:00:00+00:00",
+  "title": "The First Subway Ran On Steam",
+  "description": "On 10 January 1863 the Metropolitan Railway opened in London, the world's first underground railway. Its trains were pulled by steam engines through smoky tunnels, and 38,000 people rode it on the first day.",
+  "question": "Would you ride a steam train underground?",
+  "tags": [
+   "london underground",
+   "metropolitan railway",
+   "1863",
+   "steam train"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-10.mp4"
+ },
+ {
+  "youtube_id": "jUmC91nrcWs",
+  "publish_at": "2027-01-11T14:00:00+00:00",
+  "title": "The Injection That Saved Millions",
+  "description": "On 11 January 1922 a teenage boy named Leonard Thompson became the first person with diabetes to be given insulin, at Toronto General Hospital. After the team refined the extract he recovered, and insulin has kept people with diabetes alive ever since.",
+  "question": "Did you know insulin is only about 100 years old?",
+  "tags": [
+   "insulin",
+   "diabetes",
+   "frederick banting",
+   "charles best"
+  ],
+  "video": "https://raw.githubusercontent.com/flyfir248/wiki-render-pipeline/claude/project-thread-ta7q1m/krita_l2/jan_batch1/2027-01-11.mp4"
  }
 ]
