@@ -1,0 +1,115 @@
+{
+ "project": "proj-nautilus-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE SUBMARINE THAT",
+  "SAILED UNDER THE NORTH POLE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 21st, 1954, a new submarine slid into the Thames River in Connecticut.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was named Nautilus, and it was the world's first nuclear-powered submarine.",
+   "gap": 0.4
+  },
+  {
+   "say": "Mamie Eisenhower, the president's wife, christened it.",
+   "gap": 0.3
+  },
+  {
+   "say": "A year later, a signal flashed from the boat. Underway on nuclear power.",
+   "gap": 0.5
+  },
+  {
+   "say": "It could stay under water far longer than older submarines.",
+   "gap": 0.4
+  },
+  {
+   "say": "On August 3rd, 1958, it reached the North Pole, under the ice.",
+   "gap": 0.4
+  },
+  {
+   "say": "It spent ninety-six hours under the Arctic ice before coming up near Greenland.",
+   "show": "It spent 96 hours under the Arctic ice before coming up near Greenland.",
+   "gap": 0.3
+  },
+  {
+   "say": "Today it's a museum in Groton, Connecticut."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "NUCLEAR"
+  },
+  {
+   "shot": "s07",
+   "text": "NORTH POLE",
+   "color": "blue"
+  },
+  {
+   "shot": "s08",
+   "text": "96 HOURS"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

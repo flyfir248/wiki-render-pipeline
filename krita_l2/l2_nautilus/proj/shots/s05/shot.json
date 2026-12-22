@@ -1,0 +1,205 @@
+{
+ "name": "s05 Signal",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.873,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.873,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a winter moon",
+    "Connecticut sky",
+    "the far shore of New London",
+    "clapboard houses",
+    "the Thames River",
+    "lit windows"
+   ]
+  },
+  {
+   "src": "sea.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "Nautilus on the river at night",
+    "a bow wave",
+    "a wake",
+    "an escort tug",
+    "navigation lights",
+    "reflections",
+    "a buoy",
+    "a buoy",
+    "a radio mast"
+   ]
+  },
+  {
+   "src": "lamp0.png",
+   "frames": [
+    "lamp0.png",
+    "lamp1.png",
+    "lamp2.png",
+    "lamp3.png",
+    "lamp4.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    300,
+    820
+   ],
+   "objects": [
+    "a signal lamp flashing"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.25,
+     1
+    ],
+    [
+     0.5,
+     2
+    ],
+    [
+     0.75,
+     3
+    ],
+    [
+     1.0,
+     4
+    ],
+    [
+     1.25,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     1.75,
+     2
+    ],
+    [
+     2.0,
+     3
+    ],
+    [
+     2.25,
+     4
+    ],
+    [
+     2.5,
+     0
+    ],
+    [
+     2.75,
+     1
+    ],
+    [
+     3.0,
+     2
+    ],
+    [
+     3.25,
+     3
+    ],
+    [
+     3.5,
+     4
+    ],
+    [
+     3.75,
+     0
+    ],
+    [
+     4.0,
+     1
+    ],
+    [
+     4.25,
+     2
+    ],
+    [
+     4.5,
+     3
+    ],
+    [
+     4.75,
+     4
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "the dark pier, close",
+    "a lamp post"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#C8D8FF",
+   "opacity": 0.25
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF4C8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

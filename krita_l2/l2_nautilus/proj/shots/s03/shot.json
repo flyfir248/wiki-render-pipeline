@@ -1,0 +1,186 @@
+{
+ "name": "s03 Nuclear",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.73,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.73,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "dark Arctic water",
+    "deep blue water",
+    "light from the surface",
+    "distant fish",
+    "plankton"
+   ]
+  },
+  {
+   "src": "sea.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "a shoal of fish",
+    "a jellyfish",
+    "bubbles",
+    "a seabed",
+    "kelp",
+    "rocks",
+    "rocks",
+    "a starfish",
+    "a passing whale shadow"
+   ]
+  },
+  {
+   "src": "cut0.png",
+   "frames": [
+    "cut0.png",
+    "cut1.png",
+    "cut2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    60,
+    760
+   ],
+   "objects": [
+    "the reactor glowing inside Nautilus"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.3,
+     1
+    ],
+    [
+     0.6,
+     2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.2,
+     1
+    ],
+    [
+     1.5,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.4,
+     2
+    ],
+    [
+     2.7,
+     0
+    ],
+    [
+     3.0,
+     1
+    ],
+    [
+     3.3,
+     2
+    ],
+    [
+     3.6,
+     0
+    ],
+    [
+     3.9,
+     1
+    ],
+    [
+     4.2,
+     2
+    ],
+    [
+     4.5,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "bubbles, close",
+    "kelp, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 120,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#C8F0FF",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 4,
+   "color": "#E8FCFF",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
