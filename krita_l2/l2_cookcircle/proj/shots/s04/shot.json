@@ -1,0 +1,134 @@
+{
+ "name": "s04 Southern continent",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.753,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.753,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "Cook's great cabin",
+    "stern windows onto the ice",
+    "bookshelf",
+    "cabin floor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "wal0.png",
+   "frames": [
+    "wal0.png",
+    "wal1.png",
+    "wal2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "astronomer William Wales at the chart"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1012000000000002,
+     1
+    ],
+    [
+     1.26638,
+     0
+    ],
+    [
+     1.8169800000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "chart.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the chart table",
+    "a chart with his route in red",
+    "a brass sextant",
+    "a marine chronometer",
+    "a candle lantern",
+    "a quill and log"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "table edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

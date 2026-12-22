@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 8.0,
+  "show": "On January 17th, 1773, James Cook's ship Resolution sailed somewhere no ship had ever been."
+ },
+ {
+  "line": 1,
+  "start": 8.3,
+  "end": 13.591,
+  "show": "With its sister ship Adventure, it crossed the Antarctic Circle, the first ships known to do it."
+ },
+ {
+  "line": 2,
+  "start": 13.991,
+  "end": 16.444,
+  "show": "Cook was hunting for a great southern continent."
+ },
+ {
+  "line": 3,
+  "start": 16.744,
+  "end": 20.477,
+  "show": "Instead, from the masthead he could see nothing to the south but ice."
+ },
+ {
+  "line": 4,
+  "start": 20.877,
+  "end": 22.648,
+  "show": "He crossed the circle twice more."
+ },
+ {
+  "line": 5,
+  "start": 22.948,
+  "end": 30.052,
+  "show": "In 1774 he reached 71\u00b0 south, and counted 97 ice mountains."
+ },
+ {
+  "line": 6,
+  "start": 30.452,
+  "end": 32.777,
+  "show": "He predicted there was land beyond the ice."
+ },
+ {
+  "line": 7,
+  "start": 33.177,
+  "end": 39.193,
+  "show": "He was right. At one point, he was only about 75 miles from Antarctica, without knowing it."
+ }
+]

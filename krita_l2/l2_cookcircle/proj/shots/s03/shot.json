@@ -1,0 +1,151 @@
+{
+ "name": "s03 The circle",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.691,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.691,
+    660.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "polar summer sky",
+    "low midnight sun",
+    "clouds",
+    "grey-green swell",
+    "whitecaps",
+    "a tabular iceberg",
+    "a pinnacle iceberg",
+    "a tabular iceberg",
+    "a pinnacle iceberg",
+    "a tabular iceberg",
+    "distant icebergs"
+   ]
+  },
+  {
+   "src": "sea.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    860
+   ],
+   "objects": [
+    "grey-green swell",
+    "whitecaps",
+    "pack ice floes",
+    "a tabular iceberg",
+    "a pinnacle iceberg",
+    "the Antarctic Circle, 66.5 degrees south",
+    "a wandering albatross",
+    "snow petrels"
+   ]
+  },
+  {
+   "src": "two0.png",
+   "frames": [
+    "two0.png",
+    "two1.png",
+    "two2.png",
+    "two1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    760
+   ],
+   "objects": [
+    "Resolution and Adventure crossing"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.42275,
+     1
+    ],
+    [
+     2.8455,
+     2
+    ],
+    [
+     4.26825,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "pack ice floes",
+    "ice floes, close",
+    "brash ice"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F8FA",
+   "opacity": 0.35
+  },
+  {
+   "kind": "leaves",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,138 @@
+{
+ "name": "s05 Masthead",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.133,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    820.0,
+    1.0
+   ],
+   [
+    4.133,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "polar summer sky",
+    "low midnight sun",
+    "clouds",
+    "ice to the horizon",
+    "pressure ridges",
+    "ice blink in the sky"
+   ]
+  },
+  {
+   "src": "pack.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    860
+   ],
+   "objects": [
+    "pack ice floes",
+    "a tabular iceberg",
+    "a tabular iceberg",
+    "a tabular iceberg",
+    "leads of open water",
+    "seals on the ice",
+    "a penguin line",
+    "a distant ice cliff",
+    "Adventure far astern",
+    "bluff ochre-and-black hull",
+    "reefed square sails",
+    "three masts",
+    "jib and bowsprit",
+    "rigging",
+    "red ensign"
+   ]
+  },
+  {
+   "src": "nest.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    240
+   ],
+   "objects": [
+    "a lookout at the masthead"
+   ]
+  },
+  {
+   "src": "nest_b.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    240
+   ],
+   "objects": []
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "ratlines, close",
+    "frosted rope"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F8FA",
+   "opacity": 0.35
+  },
+  {
+   "kind": "leaves",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.4
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

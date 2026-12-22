@@ -1,0 +1,116 @@
+{
+ "project": "proj-cookcircle-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST SHIPS",
+  "TO CROSS THE ANTARCTIC CIRCLE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 17th, 1773, James Cook's ship Resolution sailed somewhere no ship had ever been.",
+   "gap": 0.3
+  },
+  {
+   "say": "With its sister ship Adventure, it crossed the Antarctic Circle, the first ships known to do it.",
+   "gap": 0.4
+  },
+  {
+   "say": "Cook was hunting for a great southern continent.",
+   "gap": 0.3
+  },
+  {
+   "say": "Instead, from the masthead he could see nothing to the south but ice.",
+   "gap": 0.4
+  },
+  {
+   "say": "He crossed the circle twice more.",
+   "gap": 0.3
+  },
+  {
+   "say": "In 1774 he reached seventy-one degrees south, and counted ninety-seven ice mountains.",
+   "show": "In 1774 he reached 71\u00b0 south, and counted 97 ice mountains.",
+   "gap": 0.4
+  },
+  {
+   "say": "He predicted there was land beyond the ice.",
+   "gap": 0.4
+  },
+  {
+   "say": "He was right. At one point, he was only about seventy-five miles from Antarctica, without knowing it.",
+   "show": "He was right. At one point, he was only about 75 miles from Antarctica, without knowing it."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "66\u00b0 S"
+  },
+  {
+   "shot": "s07",
+   "text": "97 ICEBERGS"
+  },
+  {
+   "shot": "s09",
+   "text": "75 MILES",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}
