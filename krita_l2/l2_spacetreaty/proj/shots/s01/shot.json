@@ -1,0 +1,136 @@
+{
+ "name": "s01 Signing",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.872,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.872,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "wood-panelled signing room",
+    "carved panels",
+    "crystal chandeliers",
+    "flags of the USA, the UK and the USSR",
+    "red carpet",
+    "tall curtained windows"
+   ]
+  },
+  {
+   "src": "tbl.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "diplomats and officials watching",
+    "the signing table, green baize",
+    "treaty folders",
+    "fountain pens",
+    "water glasses",
+    "press cameras",
+    "a newsreel camera on a tripod",
+    "microphones",
+    "three clocks: Washington, London, Moscow"
+   ]
+  },
+  {
+   "src": "doc0.png",
+   "frames": [
+    "doc0.png",
+    "doc1.png",
+    "doc2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    140,
+    1150
+   ],
+   "objects": [
+    "the treaty being signed"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.7051999999999998,
+     1
+    ],
+    [
+     3.4103999999999997,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "table edge, close",
+    "a shoulder, close",
+    "a press camera, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

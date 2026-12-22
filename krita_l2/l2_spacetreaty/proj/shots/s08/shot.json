@@ -1,0 +1,132 @@
+{
+ "name": "s08 118",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.329,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.329,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ],
+   "blur": 3
+  },
+  {
+   "src": "rk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "a stand of member flags",
+    "a UN podium base",
+    "a plaque",
+    "a plaque on the podium",
+    "a UN emblem",
+    "a delegate desk",
+    "another delegate desk"
+   ]
+  },
+  {
+   "src": "gl0.png",
+   "frames": [
+    "gl0.png",
+    "gl1.png",
+    "gl2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    380
+   ],
+   "objects": [
+    "a globe of 118 member countries"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.09857,
+     1
+    ],
+    [
+     2.19714,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "podium edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

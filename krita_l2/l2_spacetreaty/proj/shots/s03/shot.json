@@ -1,0 +1,134 @@
+{
+ "name": "s03 Moon 1967",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.454,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.454,
+    690.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "the Milky Way",
+    "the distant Sun",
+    "distant galaxies",
+    "a nebula"
+   ]
+  },
+  {
+   "src": "sys.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    400
+   ],
+   "objects": [
+    "Earth",
+    "a Saturn rocket being readied",
+    "satellites in orbit",
+    "the Earth-Moon distance",
+    "a 1966 robot lander on the Moon",
+    "comets",
+    "Mars",
+    "a space station sketch",
+    "an asteroid"
+   ]
+  },
+  {
+   "src": "mn0.png",
+   "frames": [
+    "mn0.png",
+    "mn1.png",
+    "mn2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    240,
+    260
+   ],
+   "objects": [
+    "the Moon, not yet visited"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.46982,
+     1
+    ],
+    [
+     2.93964,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a dark rock ledge, close",
+    "space dust, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF0D8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

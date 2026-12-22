@@ -1,0 +1,116 @@
+{
+ "project": "proj-spacetreaty-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "NOBODY",
+  "CAN OWN THE MOON"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 27th, 1967, diplomats signed a treaty in Washington, London and Moscow at the same time.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was about outer space, two years before anyone walked on the Moon.",
+   "gap": 0.4
+  },
+  {
+   "say": "The Outer Space Treaty said no country can claim the Moon, or any planet, as its own.",
+   "gap": 0.4
+  },
+  {
+   "say": "No flags of ownership. No space empires.",
+   "gap": 0.4
+  },
+  {
+   "say": "It also banned putting nuclear weapons in orbit.",
+   "gap": 0.4
+  },
+  {
+   "say": "And it said astronauts should be treated as envoys of mankind.",
+   "gap": 0.4
+  },
+  {
+   "say": "Today, one hundred and eighteen countries are part of it.",
+   "show": "Today, 118 countries are part of it.",
+   "gap": 0.3
+  },
+  {
+   "say": "So the Moon still belongs to no one."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "NO CLAIMS"
+  },
+  {
+   "shot": "s06",
+   "text": "NO NUKES"
+  },
+  {
+   "shot": "s08",
+   "text": "118 NATIONS",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ],
+ "mood": "uplifting"
+}
