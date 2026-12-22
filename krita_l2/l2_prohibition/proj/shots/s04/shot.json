@@ -1,0 +1,140 @@
+{
+ "name": "s04 Banned",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.838,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.838,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "snowy prairie sky",
+    "clouds",
+    "a brewery yard",
+    "a brick chimney"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "age0.png",
+   "frames": [
+    "age0.png",
+    "age1.png",
+    "age2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a Prohibition agent"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.9352,
+     1
+    ],
+    [
+     2.22548,
+     0
+    ],
+    [
+     3.19308,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "brew.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "oak barrels",
+    "beer spilling in the gutter",
+    "an axe",
+    "a beer truck",
+    "crates of bottles",
+    "rows of bottles"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "wet cobbles, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.45
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

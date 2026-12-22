@@ -1,0 +1,135 @@
+{
+ "name": "s07 Speakeasy",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.22,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.22,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a hidden cellar room",
+    "brick walls",
+    "a little stage",
+    "bare bulbs",
+    "the secret door with a peephole",
+    "cellar floor"
+   ]
+  },
+  {
+   "src": "club.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    860
+   ],
+   "objects": [
+    "a jazz band",
+    "a trumpet",
+    "a double bass",
+    "an upright piano",
+    "a drum kit",
+    "little round tables",
+    "people drinking in secret",
+    "cocktail glasses",
+    "cigarette smoke"
+   ]
+  },
+  {
+   "src": "fla0.png",
+   "frames": [
+    "fla0.png",
+    "fla1.png",
+    "fla2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    300,
+    860
+   ],
+   "objects": [
+    "a flapper dancing"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.777,
+     1
+    ],
+    [
+     1.554,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a table, close",
+    "a teacup of gin"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 100,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFD8A0",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFD890",
+   "opacity": 0.16
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

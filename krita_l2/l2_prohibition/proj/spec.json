@@ -1,0 +1,117 @@
+{
+ "project": "proj-prohibition-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE LAW",
+  "THAT DIDN'T LAST"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 16th, 1919, Nebraska voted yes, and America changed.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was the thirty-sixth state to ratify the Eighteenth Amendment, enough to make it law.",
+   "show": "It was the 36th state to ratify the 18th Amendment, enough to make it law.",
+   "gap": 0.4
+  },
+  {
+   "say": "The amendment banned making, moving and selling alcohol across the country.",
+   "gap": 0.4
+  },
+  {
+   "say": "Strangely, it never made drinking it illegal.",
+   "gap": 0.4
+  },
+  {
+   "say": "Prohibition began a year later, on January 17th, 1920.",
+   "gap": 0.3
+  },
+  {
+   "say": "It lasted almost fourteen years.",
+   "show": "It lasted almost 14 years.",
+   "gap": 0.3
+  },
+  {
+   "say": "In December 1933, the Twenty-first Amendment cancelled it.",
+   "show": "In December 1933, the 21st Amendment cancelled it.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's the only amendment in American history ever to be repealed."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "36th STATE"
+  },
+  {
+   "shot": "s05",
+   "text": "STILL LEGAL",
+   "color": "blue"
+  },
+  {
+   "shot": "s09",
+   "text": "REPEALED"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

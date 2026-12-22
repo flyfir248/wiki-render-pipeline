@@ -1,0 +1,135 @@
+{
+ "name": "s02 Voting yes",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.788,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.788,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "chamber walls",
+    "pilasters",
+    "the public gallery, packed",
+    "48-star flag",
+    "red carpet"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "sen0.png",
+   "frames": [
+    "sen0.png",
+    "sen1.png",
+    "sen2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a Nebraska legislator voting yes"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.1152,
+     1
+    ],
+    [
+     1.28248,
+     0
+    ],
+    [
+     1.84008,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "his desk",
+    "the resolution",
+    "an inkwell",
+    "a pen",
+    "a stack of telegrams",
+    "a brass desk bell"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "desk edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

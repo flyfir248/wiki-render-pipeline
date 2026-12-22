@@ -1,0 +1,144 @@
+{
+ "name": "s08 Repeal",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.731,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.731,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "saloon walls",
+    "a long bar mirror",
+    "rows of bottles",
+    "rows of bottles",
+    "back bar shelves",
+    "hanging lamps",
+    "sawdust floor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "cel0.png",
+   "frames": [
+    "cel0.png",
+    "cel1.png",
+    "cel2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a man celebrating repeal"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.8924,
+     1
+    ],
+    [
+     2.17626,
+     0
+    ],
+    [
+     3.1224600000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "bar.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "mahogany bar",
+    "brass foot rail",
+    "glasses of beer",
+    "a cash register",
+    "a bowl of pretzels",
+    "a bar towel",
+    "a newspaper: repeal"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "bar edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
