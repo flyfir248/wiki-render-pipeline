@@ -1,0 +1,178 @@
+{
+ "name": "s07 Bottom",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.835,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.835,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "the water column",
+    "marine snow",
+    "far-off glows",
+    "drifting particles",
+    "deep darkness"
+   ]
+  },
+  {
+   "src": "bed.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "diatom ooze",
+    "tracks in the ooze",
+    "a silt cloud",
+    "a sea cucumber",
+    "an amphipod",
+    "rocks",
+    "a guide rope dangling",
+    "the guide rope",
+    "a sea anemone"
+   ]
+  },
+  {
+   "src": "tr0.png",
+   "frames": [
+    "tr0.png",
+    "tr1.png",
+    "tr2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    110,
+    560
+   ],
+   "objects": [
+    "Trieste settling on the deepest floor"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     0.7,
+     2
+    ],
+    [
+     1.05,
+     0
+    ],
+    [
+     1.4,
+     1
+    ],
+    [
+     1.75,
+     2
+    ],
+    [
+     2.1,
+     0
+    ],
+    [
+     2.45,
+     1
+    ],
+    [
+     2.8,
+     2
+    ],
+    [
+     3.15,
+     0
+    ],
+    [
+     3.5,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     110,
+     520
+    ],
+    [
+     3.835,
+     110,
+     600
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "marine snow, close",
+    "a boulder, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 160,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E4D8",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF4C8",
+   "opacity": 0.06
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

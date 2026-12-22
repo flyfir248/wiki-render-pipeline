@@ -1,0 +1,136 @@
+{
+ "name": "s08 Flatfish",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.777,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.777,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "inside the steel sphere",
+    "curved steel walls",
+    "rivets",
+    "depth gauges",
+    "cables",
+    "a small lamp"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "wal0.png",
+   "frames": [
+    "wal0.png",
+    "wal1.png",
+    "wal2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -80,
+    520
+   ],
+   "objects": [
+    "Walsh peering out of the window"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5108000000000001,
+     1
+    ],
+    [
+     1.7374200000000002,
+     0
+    ],
+    [
+     2.49282,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "kit.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "the cramped floor",
+    "a logbook",
+    "a thermos",
+    "the sonar",
+    "a chocolate bar",
+    "oxygen cylinders"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "the sphere wall, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.25
+  },
+  {
+   "kind": "shafts",
+   "count": 1,
+   "color": "#FFE8C8",
+   "opacity": 0.06
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

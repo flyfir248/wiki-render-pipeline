@@ -1,0 +1,142 @@
+{
+ "name": "s04 Gasoline",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.072,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.072,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Pacific sky",
+    "rain clouds",
+    "a choppy Pacific swell",
+    "whitecaps",
+    "the escort ship USS Wandank",
+    "a distant squall"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "wal0.png",
+   "frames": [
+    "wal0.png",
+    "wal1.png",
+    "wal2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -60,
+    520
+   ],
+   "objects": [
+    "Don Walsh explaining the float"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.0288,
+     1
+    ],
+    [
+     2.33312,
+     0
+    ],
+    [
+     3.3475200000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "deck.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the float deck",
+    "the white stripe",
+    "gasoline drums",
+    "a fuel hose",
+    "a no-smoking sign",
+    "a pressure valve"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "a wave, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F0F0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "box": [
+    0,
+    200,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.6
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

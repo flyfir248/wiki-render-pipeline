@@ -1,0 +1,116 @@
+{
+ "name": "s03 Challenger Deep",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.928,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    806.0,
+    1.0
+   ],
+   [
+    6.928,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Pacific sky",
+    "rain clouds",
+    "the ocean in cross-section",
+    "the trench walls",
+    "the Mariana Trench",
+    "the Challenger Deep",
+    "the continental shelf"
+   ]
+  },
+  {
+   "src": "col.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "a depth scale",
+    "whales near the top",
+    "a shark",
+    "a squid",
+    "a lanternfish",
+    "a deep jellyfish",
+    "a dotted dive path",
+    "Mount Everest for scale"
+   ]
+  },
+  {
+   "src": "tr.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    190,
+    300
+   ],
+   "objects": [
+    "Trieste above the deepest point"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1200
+   ],
+   "objects": [
+    "marine snow, close",
+    "the trench wall, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 160,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8E4D8",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFF4C8",
+   "opacity": 0.06
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,143 @@
+{
+ "name": "s02 Hatch",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.528,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.528,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Pacific sky",
+    "rain clouds",
+    "a choppy Pacific swell",
+    "whitecaps",
+    "the escort ship USS Wandank",
+    "a distant squall"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "pic0.png",
+   "frames": [
+    "pic0.png",
+    "pic1.png",
+    "pic2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Jacques Piccard at the hatch"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.4112,
+     1
+    ],
+    [
+     1.62288,
+     0
+    ],
+    [
+     2.3284800000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "deck.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the top of the float",
+    "the white deck stripe",
+    "the entrance hatch",
+    "a rail stanchion",
+    "a safety line",
+    "bolt plates",
+    "sea spray"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "a wave, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F0F0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "box": [
+    0,
+    200,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.6
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

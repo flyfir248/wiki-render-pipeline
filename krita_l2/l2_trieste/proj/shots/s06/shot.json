@@ -1,0 +1,136 @@
+{
+ "name": "s06 Crack",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.831,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.831,
+    540,
+    960,
+    1.075
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "inside the steel sphere",
+    "curved steel walls",
+    "rivets",
+    "depth gauges",
+    "cables",
+    "a small lamp"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "pic0.png",
+   "frames": [
+    "pic0.png",
+    "pic1.png",
+    "pic2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    60,
+    520
+   ],
+   "objects": [
+    "Piccard as the window cracks"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.9324000000000003,
+     1
+    ],
+    [
+     2.2222600000000003,
+     0
+    ],
+    [
+     3.1884600000000005,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "kit.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "the cramped floor",
+    "a logbook",
+    "a thermos",
+    "the sonar",
+    "a chocolate bar",
+    "oxygen cylinders"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "the sphere wall, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.25
+  },
+  {
+   "kind": "shafts",
+   "count": 1,
+   "color": "#FFE8C8",
+   "opacity": 0.06
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

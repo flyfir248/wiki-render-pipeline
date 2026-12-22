@@ -1,0 +1,118 @@
+{
+ "project": "proj-trieste-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "TWO MEN WENT TO",
+  "THE BOTTOM OF THE OCEAN"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 23rd, 1960, two men climbed into a small steel ball under a float full of gasoline.",
+   "gap": 0.3
+  },
+  {
+   "say": "Jacques Piccard and Don Walsh were in the bathyscaphe Trieste, above the Challenger Deep, the deepest place in the ocean.",
+   "gap": 0.4
+  },
+  {
+   "say": "Gasoline floats on water, and it doesn't squash under pressure. So it held them up.",
+   "gap": 0.4
+  },
+  {
+   "say": "The dive down took four hours and forty-seven minutes.",
+   "show": "The dive down took 4 hours 47 minutes.",
+   "gap": 0.3
+  },
+  {
+   "say": "Past nine thousand metres, an outer window cracked, and the whole craft shook.",
+   "show": "Past 9,000 metres, an outer window cracked, and the whole craft shook.",
+   "gap": 0.5
+  },
+  {
+   "say": "They kept going, to about ten thousand nine hundred metres.",
+   "show": "They kept going, to about 10,916 metres.",
+   "gap": 0.4
+  },
+  {
+   "say": "They spent twenty minutes on the bottom, and said they saw a flatfish.",
+   "show": "They spent 20 minutes on the bottom, and said they saw a flatfish.",
+   "gap": 0.3
+  },
+  {
+   "say": "Scientists still argue about that fish."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "GASOLINE"
+  },
+  {
+   "shot": "s06",
+   "text": "CRACK!"
+  },
+  {
+   "shot": "s07",
+   "text": "10,916 m",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

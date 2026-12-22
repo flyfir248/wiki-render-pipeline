@@ -1,0 +1,179 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 0.975,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    0.975,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "overcast Pacific sky",
+    "rain clouds",
+    "a choppy Pacific swell",
+    "whitecaps",
+    "the escort ship USS Wandank",
+    "a distant squall"
+   ]
+  },
+  {
+   "src": "../s01/sea.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "a choppy Pacific swell",
+    "whitecaps",
+    "heavy swell",
+    "a rubber boat",
+    "a diver",
+    "spray",
+    "a towline",
+    "dye marker",
+    "a seagull",
+    "foam"
+   ]
+  },
+  {
+   "src": "../s01/tr0.png",
+   "frames": [
+    "../s01/tr0.png",
+    "../s01/tr1.png",
+    "../s01/tr2.png",
+    "../s01/tr1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    110,
+    900
+   ],
+   "objects": [
+    "Trieste on the surface"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     1.2,
+     3
+    ],
+    [
+     1.6,
+     0
+    ],
+    [
+     2.0,
+     1
+    ],
+    [
+     2.4,
+     2
+    ],
+    [
+     2.8,
+     3
+    ],
+    [
+     3.2,
+     0
+    ],
+    [
+     3.6,
+     1
+    ],
+    [
+     4.0,
+     2
+    ],
+    [
+     4.4,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a wave crest, close",
+    "spray, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F0F0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 4,
+   "box": [
+    0,
+    200,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.6
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
