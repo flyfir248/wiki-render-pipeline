@@ -1,0 +1,134 @@
+{
+ "name": "s04 Glitter",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.899,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.899,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "clouds",
+    "the Sierra foothills",
+    "ponderosa pines",
+    "blue oaks",
+    "the South Fork of the American River",
+    "river boulders"
+   ],
+   "blur": 2
+  },
+  {
+   "src": "mill.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "the gravel bank",
+    "the half-built sawmill",
+    "its timber frame",
+    "the waterwheel",
+    "the tailrace channel",
+    "stacked lumber",
+    "an axe in a stump",
+    "a sawpit",
+    "a wheelbarrow"
+   ]
+  },
+  {
+   "src": "mak0.png",
+   "frames": [
+    "mak0.png",
+    "mak1.png",
+    "mak2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    380,
+    1000
+   ],
+   "objects": [
+    "Marshall kneeling at the channel"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.9495,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "wet rocks, close",
+    "reeds, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE88A",
+   "opacity": 0.4
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0C0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.05
+ },
+ "vignette": 0.25
+}

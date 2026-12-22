@@ -1,0 +1,203 @@
+{
+ "name": "s08 Plunder",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.733,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.733,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "clouds",
+    "the Sierra foothills",
+    "ponderosa pines",
+    "blue oaks",
+    "the South Fork of the American River",
+    "river boulders"
+   ]
+  },
+  {
+   "src": "ranch.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "Sutter's Fort adobe walls",
+    "the trampled ranch",
+    "broken fences",
+    "cattle being driven off",
+    "empty fields",
+    "a cart",
+    "a squatter's claim stake",
+    "a squatter's tent",
+    "a cart of stolen goods"
+   ]
+  },
+  {
+   "src": "ms0.png",
+   "frames": [
+    "ms0.png",
+    "ms1.png",
+    "ms2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    1000
+   ],
+   "objects": [
+    "miners rolling off a millstone"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     1.6,
+     1
+    ],
+    [
+     2.0,
+     2
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     2.8,
+     1
+    ],
+    [
+     3.2,
+     2
+    ],
+    [
+     3.6,
+     0
+    ],
+    [
+     4.0,
+     1
+    ],
+    [
+     4.4,
+     2
+    ],
+    [
+     4.8,
+     0
+    ],
+    [
+     5.2,
+     1
+    ],
+    [
+     5.6,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     1020
+    ],
+    [
+     5.733,
+     160,
+     1000
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "dry grass, close",
+    "a broken fence post"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.05
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,115 @@
+{
+ "project": "proj-suttersmill-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE GOLD FLAKE THAT",
+  "RUINED ITS OWNER"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 24th, 1848, a carpenter named James Marshall was building a sawmill in California.",
+   "gap": 0.3
+  },
+  {
+   "say": "The mill belonged to John Sutter.",
+   "gap": 0.3
+  },
+  {
+   "say": "In the water of the mill's channel, Marshall saw something glittering.",
+   "gap": 0.4
+  },
+  {
+   "say": "Flakes of gold.",
+   "gap": 0.5
+  },
+  {
+   "say": "Word spread, and over the next seven years about three hundred thousand people came to California.",
+   "show": "Word spread, and over the next seven years about 300,000 people came to California.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was the California Gold Rush.",
+   "gap": 0.3
+  },
+  {
+   "say": "But for Sutter, it was a disaster. Miners took his animals and even stole his millstones.",
+   "gap": 0.4
+  },
+  {
+   "say": "Sutter went bankrupt."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s05",
+   "text": "GOLD"
+  },
+  {
+   "shot": "s06",
+   "text": "300,000",
+   "color": "blue"
+  },
+  {
+   "shot": "s09",
+   "text": "BANKRUPT"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

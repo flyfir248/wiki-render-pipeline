@@ -1,0 +1,144 @@
+{
+ "name": "s09 Bankrupt",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.339,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    1.339,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "clouds",
+    "the Sierra foothills",
+    "ponderosa pines",
+    "blue oaks",
+    "the South Fork of the American River",
+    "river boulders"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "sut0.png",
+   "frames": [
+    "sut0.png",
+    "sut1.png",
+    "sut2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    520
+   ],
+   "objects": [
+    "Sutter ruined"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5356,
+     1
+    ],
+    [
+     0.61594,
+     0
+    ],
+    [
+     0.88374,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "ruin.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the empty yard",
+    "Sutter's Fort adobe walls",
+    "a broken cart wheel",
+    "an empty corral",
+    "a tumbleweed",
+    "papers blowing"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "dust, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.05
+ },
+ "vignette": 0.25
+}
