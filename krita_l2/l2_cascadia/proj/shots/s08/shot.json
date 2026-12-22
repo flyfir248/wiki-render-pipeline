@@ -1,0 +1,141 @@
+{
+ "name": "s08 Tree rings",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 7.269,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    7.269,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "the sky",
+    "the ghost forest",
+    "a tidal marsh",
+    "tide channels"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "den0.png",
+   "frames": [
+    "den0.png",
+    "den1.png",
+    "den2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    520
+   ],
+   "objects": [
+    "a tree-ring scientist"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.9076000000000004,
+     1
+    ],
+    [
+     3.3437400000000004,
+     0
+    ],
+    [
+     4.797540000000001,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "kit.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the marsh edge",
+    "a field case",
+    "a core borer",
+    "wood cores",
+    "a notebook",
+    "a dead cedar stump"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "the marsh bank, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8D0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

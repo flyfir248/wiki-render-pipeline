@@ -1,0 +1,151 @@
+{
+ "name": "s05 Unwritten",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.858,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0672
+   ],
+   [
+    1.858,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "clouds",
+    "the sky",
+    "the Pacific",
+    "sea stacks",
+    "a distant headland"
+   ]
+  },
+  {
+   "src": "village.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "a wall of cedar and spruce",
+    "the beach",
+    "driftwood and stones",
+    "surf",
+    "cedar plank houses",
+    "firelight in a doorway",
+    "wood smoke",
+    "canoes drawn up",
+    "drying racks",
+    "washed-up logs",
+    "pools left by the sea"
+   ]
+  },
+  {
+   "src": "cn0.png",
+   "frames": [
+    "cn0.png",
+    "cn1.png",
+    "cn2.png",
+    "cn1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    200,
+    1400
+   ],
+   "objects": [
+    "a canoe drifting in the dawn"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     1.2,
+     3
+    ],
+    [
+     1.6,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "salal, close",
+    "a log, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8D0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

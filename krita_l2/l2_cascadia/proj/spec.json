@@ -1,0 +1,116 @@
+{
+ "project": "proj-cascadia-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "AN EARTHQUAKE DATED",
+  "BY A TSUNAMI IN JAPAN"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 26th, 1700, at about nine at night, the coast of the Pacific Northwest shook.",
+   "gap": 0.3
+  },
+  {
+   "say": "A fault about a thousand kilometres long slipped, by around twenty metres.",
+   "show": "A fault about 1,000 km long slipped, by around 20 metres.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was around magnitude nine, one of the most powerful kinds of earthquake.",
+   "show": "It was around magnitude 9, one of the most powerful kinds of earthquake.",
+   "gap": 0.4
+  },
+  {
+   "say": "Nobody there wrote it down.",
+   "gap": 0.3
+  },
+  {
+   "say": "But the next day, waves hit towns in Japan, where nobody had felt any earthquake at all.",
+   "gap": 0.5
+  },
+  {
+   "say": "Japanese officials recorded the day and hour.",
+   "gap": 0.3
+  },
+  {
+   "say": "Tree rings in drowned ghost forests along the coast show the trees died after 1699.",
+   "gap": 0.4
+  },
+  {
+   "say": "And the Indigenous peoples of the coast had kept the story of a night when the earth shook and the sea came in."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "1,000 km"
+  },
+  {
+   "shot": "s06",
+   "text": "JAPAN",
+   "color": "blue"
+  },
+  {
+   "shot": "s08",
+   "text": "1699"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

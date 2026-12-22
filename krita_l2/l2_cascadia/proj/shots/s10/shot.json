@@ -1,0 +1,302 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.17,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    2.17,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a winter moon",
+    "stars",
+    "the sky",
+    "the Pacific",
+    "sea stacks",
+    "a distant headland"
+   ]
+  },
+  {
+   "src": "../s01/village.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "a wall of cedar and spruce",
+    "the beach",
+    "driftwood and stones",
+    "surf",
+    "cedar plank houses",
+    "firelight in a doorway",
+    "wood smoke",
+    "canoes drawn up",
+    "drying racks"
+   ]
+  },
+  {
+   "src": "../s01/cd0.png",
+   "frames": [
+    "../s01/cd0.png",
+    "../s01/cd1.png",
+    "../s01/cd2.png",
+    "../s01/cd1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -160,
+    420
+   ],
+   "objects": [
+    "giant cedars swaying"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.1,
+     1
+    ],
+    [
+     0.2,
+     2
+    ],
+    [
+     0.3,
+     3
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     0.6,
+     2
+    ],
+    [
+     0.7,
+     3
+    ],
+    [
+     0.8,
+     0
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     1.0,
+     2
+    ],
+    [
+     1.1,
+     3
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     1.3,
+     1
+    ],
+    [
+     1.4,
+     2
+    ],
+    [
+     1.5,
+     3
+    ],
+    [
+     1.6,
+     0
+    ],
+    [
+     1.7,
+     1
+    ],
+    [
+     1.8,
+     2
+    ],
+    [
+     1.9,
+     3
+    ],
+    [
+     2.0,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.2,
+     2
+    ],
+    [
+     2.3,
+     3
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     2.5,
+     1
+    ],
+    [
+     2.6,
+     2
+    ],
+    [
+     2.7,
+     3
+    ],
+    [
+     2.8,
+     0
+    ],
+    [
+     2.9,
+     1
+    ],
+    [
+     3.0,
+     2
+    ],
+    [
+     3.1,
+     3
+    ],
+    [
+     3.2,
+     0
+    ],
+    [
+     3.3,
+     1
+    ],
+    [
+     3.4,
+     2
+    ],
+    [
+     3.5,
+     3
+    ],
+    [
+     3.6,
+     0
+    ],
+    [
+     3.7,
+     1
+    ],
+    [
+     3.8,
+     2
+    ],
+    [
+     3.9,
+     3
+    ],
+    [
+     4.0,
+     0
+    ],
+    [
+     4.1,
+     1
+    ],
+    [
+     4.2,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "salal bushes, close",
+    "a driftwood log, close"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#3A5A3A",
+   "opacity": 0.6
+  },
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#C8D8F4",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

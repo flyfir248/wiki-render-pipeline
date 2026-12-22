@@ -1,0 +1,133 @@
+{
+ "name": "s04 Magnitude",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.73,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.73,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a seismology lab",
+    "screens of seismograms",
+    "a world map"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "esa0.png",
+   "frames": [
+    "esa0.png",
+    "esa1.png",
+    "esa2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    520
+   ],
+   "objects": [
+    "a seismologist reading the size"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.8920000000000003,
+     1
+    ],
+    [
+     2.1758,
+     0
+    ],
+    [
+     3.1218000000000004,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "a lab bench",
+    "a seismometer",
+    "printouts",
+    "a mug",
+    "a core sample",
+    "a binder"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "bench edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
