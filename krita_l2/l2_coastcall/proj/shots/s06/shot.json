@@ -1,0 +1,138 @@
+{
+ "name": "s06 Words",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.633,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.633,
+    540,
+    960,
+    1.075
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "walnut panelling",
+    "tall windows",
+    "the city outside",
+    "a framed map of the line",
+    "a brass light fitting",
+    "a coat stand"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "bel0.png",
+   "frames": [
+    "bel0.png",
+    "bel1.png",
+    "bel2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -40,
+    520
+   ],
+   "objects": [
+    "Bell speaking into the phone"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2532,
+     1
+    ],
+    [
+     2.59118,
+     0
+    ],
+    [
+     3.7177800000000003,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "a walnut desk",
+    "a candlestick telephone",
+    "telegrams",
+    "an inkwell",
+    "a desk lamp",
+    "a leather folder",
+    "a brass bell push"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "desk edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

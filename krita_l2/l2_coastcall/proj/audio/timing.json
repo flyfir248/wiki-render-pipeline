@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 6.528,
+  "show": "On January 25th, 1915, Alexander Graham Bell picked up a phone in New York."
+ },
+ {
+  "line": 1,
+  "start": 6.828,
+  "end": 11.287,
+  "show": "On the other end, in San Francisco, was his old assistant, Thomas Watson."
+ },
+ {
+  "line": 2,
+  "start": 11.687,
+  "end": 16.444,
+  "show": "It was the first phone call across America, about 3,400 miles."
+ },
+ {
+  "line": 3,
+  "start": 16.844,
+  "end": 22.924,
+  "show": "Workers had strung 4,750 miles of telephone line to make it possible."
+ },
+ {
+  "line": 4,
+  "start": 23.324,
+  "end": 28.657,
+  "show": "Bell repeated the words of his very first call, back in 1876."
+ },
+ {
+  "line": 5,
+  "start": 28.957,
+  "end": 31.261,
+  "show": "Mr. Watson, come here. I want you."
+ },
+ {
+  "line": 6,
+  "start": 31.761,
+  "end": 32.935,
+  "show": "Watson answered."
+ },
+ {
+  "line": 7,
+  "start": 33.235,
+  "end": 35.624,
+  "show": "It will take me five days to get there now!"
+ }
+]

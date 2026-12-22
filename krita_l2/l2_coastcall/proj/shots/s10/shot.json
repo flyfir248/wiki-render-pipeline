@@ -1,0 +1,132 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 0.996,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    0.996,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "walnut panelling",
+    "tall windows",
+    "the city outside",
+    "a framed map of the line",
+    "a brass light fitting",
+    "a coat stand"
+   ]
+  },
+  {
+   "src": "../s01/room.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "AT&T officials watching",
+    "a walnut desk",
+    "the telephone",
+    "telegrams",
+    "an inkwell",
+    "a press camera",
+    "a flag of the USA",
+    "the flag",
+    "a water jug"
+   ]
+  },
+  {
+   "src": "../s01/bel0.png",
+   "frames": [
+    "../s01/bel0.png",
+    "../s01/bel1.png",
+    "../s01/bel2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    380,
+    1020
+   ],
+   "objects": [
+    "Alexander Graham Bell picking up the phone"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.7068500000000002,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a chair back, close",
+    "a reporter's hat, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

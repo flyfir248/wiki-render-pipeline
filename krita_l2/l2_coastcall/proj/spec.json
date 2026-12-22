@@ -1,0 +1,117 @@
+{
+ "project": "proj-bellwatson-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "COME HERE?",
+  "IT'LL TAKE ME FIVE DAYS"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 25th, 1915, Alexander Graham Bell picked up a phone in New York.",
+   "gap": 0.3
+  },
+  {
+   "say": "On the other end, in San Francisco, was his old assistant, Thomas Watson.",
+   "gap": 0.4
+  },
+  {
+   "say": "It was the first phone call across America, about three thousand four hundred miles.",
+   "show": "It was the first phone call across America, about 3,400 miles.",
+   "gap": 0.4
+  },
+  {
+   "say": "Workers had strung four thousand seven hundred and fifty miles of telephone line to make it possible.",
+   "show": "Workers had strung 4,750 miles of telephone line to make it possible.",
+   "gap": 0.4
+  },
+  {
+   "say": "Bell repeated the words of his very first call, back in 1876.",
+   "gap": 0.3
+  },
+  {
+   "say": "Mister Watson, come here. I want you.",
+   "show": "Mr. Watson, come here. I want you.",
+   "gap": 0.5
+  },
+  {
+   "say": "Watson answered.",
+   "gap": 0.3
+  },
+  {
+   "say": "It will take me five days to get there now!"
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "3,400 MILES"
+  },
+  {
+   "shot": "s05",
+   "text": "4,750 MILES"
+  },
+  {
+   "shot": "s09",
+   "text": "5 DAYS",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

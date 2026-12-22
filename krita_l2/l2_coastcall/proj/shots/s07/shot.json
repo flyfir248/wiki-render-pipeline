@@ -1,0 +1,198 @@
+{
+ "name": "s07 Come here",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.804,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.804,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "sky",
+    "clouds",
+    "a split view of the country",
+    "the wire overhead",
+    "hills along the route"
+   ]
+  },
+  {
+   "src": "pair.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "the New York office",
+    "the San Francisco office",
+    "Manhattan window",
+    "a window on the bay",
+    "a walnut desk",
+    "two desks",
+    "two telephones",
+    "Bell and Watson"
+   ]
+  },
+  {
+   "src": "wave0.png",
+   "frames": [
+    "wave0.png",
+    "wave1.png",
+    "wave2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    100,
+    1000
+   ],
+   "objects": [
+    "his voice travelling down the wire"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.15,
+     1
+    ],
+    [
+     0.3,
+     2
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.6,
+     1
+    ],
+    [
+     0.75,
+     2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.05,
+     1
+    ],
+    [
+     1.2,
+     2
+    ],
+    [
+     1.35,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     1.65,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     1.95,
+     1
+    ],
+    [
+     2.1,
+     2
+    ],
+    [
+     2.25,
+     0
+    ],
+    [
+     2.4,
+     1
+    ],
+    [
+     2.55,
+     2
+    ],
+    [
+     2.7,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a desk edge, close",
+    "the dividing frame"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

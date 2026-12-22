@@ -1,0 +1,139 @@
+{
+ "name": "s04 Map",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.157,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.157,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a wall map room",
+    "a grid of latitude lines",
+    "a compass rose",
+    "a legend box",
+    "ocean blue"
+   ]
+  },
+  {
+   "src": "charts.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "a desk of charts",
+    "rolled maps",
+    "pins",
+    "a ruler",
+    "a magnifier",
+    "city labels",
+    "New York",
+    "San Francisco"
+   ]
+  },
+  {
+   "src": "map0.png",
+   "frames": [
+    "map0.png",
+    "map1.png",
+    "map2.png",
+    "map3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    100,
+    700
+   ],
+   "objects": [
+    "the line across America"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     1.28925,
+     1
+    ],
+    [
+     2.5785,
+     2
+    ],
+    [
+     3.86775,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "desk edge, close",
+    "a lamp, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,131 @@
+{
+ "name": "s09 Five days",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.993,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    1.993,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "walnut panelling",
+    "tall windows",
+    "the bay outside",
+    "a framed map of the line",
+    "a brass light fitting",
+    "a coat stand"
+   ]
+  },
+  {
+   "src": "room.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "officials laughing",
+    "a walnut desk",
+    "the telephone",
+    "telegrams",
+    "a railway poster",
+    "a calendar",
+    "five days marked",
+    "a fern"
+   ]
+  },
+  {
+   "src": "wat0.png",
+   "frames": [
+    "wat0.png",
+    "wat1.png",
+    "wat2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1020
+   ],
+   "objects": [
+    "Watson laughing down the line"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7972000000000001,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a chair back, close",
+    "a hat, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D8",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}
