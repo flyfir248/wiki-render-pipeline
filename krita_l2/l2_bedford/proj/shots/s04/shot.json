@@ -1,0 +1,139 @@
+{
+ "name": "s04 Two hours",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.159,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.159,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "mint walls",
+    "speckled vinyl floor",
+    "window with venetian blinds",
+    "palms outside",
+    "curtain on a rail",
+    "wall clock",
+    "oxygen and call-button panel"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "cry0.png",
+   "frames": [
+    "cry0.png",
+    "cry1.png",
+    "cry2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "the team racing the clock"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.2636,
+     1
+    ],
+    [
+     1.4531399999999999,
+     0
+    ],
+    [
+     2.08494,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "kit.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "steel trolley",
+    "a box of dry ice",
+    "ice packs",
+    "a heart-lung pump",
+    "cold vapour",
+    "a stopwatch",
+    "rubber gloves",
+    "the protocol sheet"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "trolley edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF8E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF8E0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

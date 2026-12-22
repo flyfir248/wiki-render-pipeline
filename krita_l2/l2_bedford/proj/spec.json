@@ -1,0 +1,116 @@
+{
+ "project": "proj-bedford-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST MAN",
+  "FROZEN FOR THE FUTURE"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 12th, 1967, a seventy-three-year-old psychology professor named James Bedford died in California.",
+   "show": "On January 12th, 1967, a 73-year-old psychology professor named James Bedford died in California.",
+   "gap": 0.3
+  },
+  {
+   "say": "He had cancer, and he had made an unusual plan.",
+   "gap": 0.4
+  },
+  {
+   "say": "Within about two hours, his body was frozen.",
+   "gap": 0.3
+  },
+  {
+   "say": "He became the first person ever cryopreserved, in the hope that the future could revive him.",
+   "gap": 0.5
+  },
+  {
+   "say": "Over the years he was moved from facility to facility, in Arizona and California.",
+   "gap": 0.3
+  },
+  {
+   "say": "In 1982 he was moved to the Alcor Life Extension Foundation.",
+   "gap": 0.4
+  },
+  {
+   "say": "In 1991 they checked him, and found he had most likely stayed frozen the whole time.",
+   "gap": 0.4
+  },
+  {
+   "say": "He's still there, waiting, nearly sixty years later.",
+   "show": "He's still there, waiting, nearly 60 years later."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1967"
+  },
+  {
+   "shot": "s05",
+   "text": "FIRST",
+   "color": "blue"
+  },
+  {
+   "shot": "s09",
+   "text": "STILL FROZEN"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "name": "s05 Frozen",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.62,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.62,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corrugated steel walls",
+    "roof trusses",
+    "strip lights",
+    "nitrogen supply pipes",
+    "safety signs",
+    "epoxy floor, yellow line"
+   ]
+  },
+  {
+   "src": "lab.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    1000
+   ],
+   "objects": [
+    "nitrogen supply tanks",
+    "hoses",
+    "a technician in white",
+    "a clipboard",
+    "a temperature readout",
+    "pressure regulator",
+    "floor drain",
+    "warning stencil",
+    "hose reels",
+    "a portable dewar"
+   ]
+  },
+  {
+   "src": "cap0.png",
+   "frames": [
+    "cap0.png",
+    "cap1.png",
+    "cap2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    520
+   ],
+   "objects": [
+    "the first cryocapsule"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.8546,
+     1
+    ],
+    [
+     3.7092,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "nitrogen fog, close",
+    "a puddle of boiling nitrogen"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F6FF",
+   "opacity": 0.45
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    400,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.08,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,123 @@
+{
+ "name": "s09 Still frozen",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.306,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.072
+   ],
+   [
+    2.306,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "corrugated steel walls",
+    "roof trusses",
+    "strip lights",
+    "nitrogen supply pipes",
+    "safety signs",
+    "epoxy floor, yellow line",
+    "rows of steel dewars",
+    "dewar labels"
+   ]
+  },
+  {
+   "src": "row.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "near row of dewars",
+    "nitrogen fill hoses",
+    "a fill log on a hook",
+    "pallet jack",
+    "oxygen monitor",
+    "step ladder",
+    "cold-burn warning sign",
+    "drip trays"
+   ]
+  },
+  {
+   "src": "dew.png",
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    190,
+    640
+   ],
+   "objects": [
+    "the dewar that holds Bedford"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1180
+   ],
+   "objects": [
+    "nitrogen fog, close",
+    "yellow floor line"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#E8F6FF",
+   "opacity": 0.45
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    400,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.08,
+  "lift": 0.03
+ },
+ "vignette": 0.25
+}
