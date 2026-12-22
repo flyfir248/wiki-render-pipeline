@@ -1,0 +1,116 @@
+{
+ "project": "proj-benz-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE 1886 CAR",
+  "HAD THREE WHEELS"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 29th, 1886, an engineer in Germany named Carl Benz filed a patent.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was for a motor carriage, driven by its own engine.",
+   "gap": 0.4
+  },
+  {
+   "say": "It had three wheels, and one cylinder.",
+   "gap": 0.3
+  },
+  {
+   "say": "Its engine made less than one horsepower.",
+   "gap": 0.4
+  },
+  {
+   "say": "Two years later, his wife Bertha drove it about fifty miles to Pforzheim.",
+   "show": "Two years later, his wife Bertha drove it about 50 miles to Pforzheim.",
+   "gap": 0.5
+  },
+  {
+   "say": "When a fuel line blocked, she cleared it with her hatpin.",
+   "gap": 0.4
+  },
+  {
+   "say": "When the ignition failed, she used a garter to fix the wiring.",
+   "gap": 0.4
+  },
+  {
+   "say": "She proved the car could really go somewhere."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "3 WHEELS"
+  },
+  {
+   "shot": "s05",
+   "text": "< 1 HP"
+  },
+  {
+   "shot": "s07",
+   "text": "HATPIN",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ],
+ "mood": "playful"
+}

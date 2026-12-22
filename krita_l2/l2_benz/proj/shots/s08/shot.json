@@ -1,0 +1,147 @@
+{
+ "name": "s08 Garter",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.005,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.005,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a summer sky",
+    "clouds",
+    "the Black Forest hills",
+    "wheat and hay fields"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "ber0.png",
+   "frames": [
+    "ber0.png",
+    "ber1.png",
+    "ber2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Bertha fixing the wiring"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.602,
+     1
+    ],
+    [
+     1.8423,
+     0
+    ],
+    [
+     2.6433,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "car.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "a big wire-spoked rear wheel",
+    "the single front wheel",
+    "the steel tube frame",
+    "the black carriage body",
+    "a buttoned leather bench seat",
+    "the horizontal flywheel",
+    "the one-cylinder engine",
+    "the drive chain",
+    "the steering tiller",
+    "the little fuel tank",
+    "the Motorwagen at the roadside",
+    "a picnic basket",
+    "a dusty patch"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "wheat, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

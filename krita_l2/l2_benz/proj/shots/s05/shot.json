@@ -1,0 +1,204 @@
+{
+ "name": "s05 Under 1 hp",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.64,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.64,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a pale Mannheim sky",
+    "half-timbered houses",
+    "red tile roofs",
+    "shuttered windows",
+    "cobbled street"
+   ]
+  },
+  {
+   "src": "st.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "curious onlookers",
+    "a gas street lamp",
+    "a kiosk",
+    "a barrel",
+    "a dog",
+    "a handcart",
+    "a shop sign",
+    "a shop doorway",
+    "a hanging sign"
+   ]
+  },
+  {
+   "src": "hp0.png",
+   "frames": [
+    "hp0.png",
+    "hp1.png",
+    "hp2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    1040
+   ],
+   "objects": [
+    "the Motorwagen next to a horse"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.14,
+     1
+    ],
+    [
+     0.28,
+     2
+    ],
+    [
+     0.42,
+     0
+    ],
+    [
+     0.56,
+     1
+    ],
+    [
+     0.7,
+     2
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     0.98,
+     1
+    ],
+    [
+     1.12,
+     2
+    ],
+    [
+     1.26,
+     0
+    ],
+    [
+     1.4,
+     1
+    ],
+    [
+     1.54,
+     2
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     1.82,
+     1
+    ],
+    [
+     1.96,
+     2
+    ],
+    [
+     2.1,
+     0
+    ],
+    [
+     2.24,
+     1
+    ],
+    [
+     2.38,
+     2
+    ],
+    [
+     2.52,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "cobbles, close",
+    "a lamp post, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

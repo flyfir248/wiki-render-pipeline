@@ -1,0 +1,140 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 0.968,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    0.968,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a pale Mannheim sky",
+    "half-timbered houses",
+    "red tile roofs",
+    "shuttered windows",
+    "cobbled street"
+   ]
+  },
+  {
+   "src": "../s01/st.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "townsfolk in winter coats",
+    "a gas street lamp",
+    "a horse-drawn cab",
+    "its horse",
+    "a newspaper kiosk",
+    "a barrel",
+    "patches of snow",
+    "a shop doorway",
+    "a hanging sign"
+   ]
+  },
+  {
+   "src": "../s01/pt0.png",
+   "frames": [
+    "../s01/pt0.png",
+    "../s01/pt1.png",
+    "../s01/pt2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.8,
+   "pos": [
+    190,
+    1000
+   ],
+   "objects": [
+    "patent No. 37435, a vehicle with gas engine"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     2.2345,
+     1
+    ],
+    [
+     2.6814,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "a clerk's desk edge, close",
+    "an inkwell, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

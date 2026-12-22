@@ -1,0 +1,136 @@
+{
+ "name": "s02 Carl Benz",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.575,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.575,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "the brick workshop wall",
+    "a tall workshop window",
+    "overhead line shaft and belts",
+    "the packed-earth floor",
+    "lathes and a drill press",
+    "a tool rack"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "ben0.png",
+   "frames": [
+    "ben0.png",
+    "ben1.png",
+    "ben2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Carl Benz"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.4300000000000002,
+     1
+    ],
+    [
+     1.6445,
+     0
+    ],
+    [
+     2.3595,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "bench.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1150
+   ],
+   "objects": [
+    "a workbench",
+    "engine drawings",
+    "a carburettor part",
+    "spanners",
+    "a brass oil can",
+    "a spare wheel hub"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1350
+   ],
+   "objects": [
+    "bench edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

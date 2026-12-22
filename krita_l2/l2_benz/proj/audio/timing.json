@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 7.744,
+  "show": "On January 29th, 1886, an engineer in Germany named Carl Benz filed a patent."
+ },
+ {
+  "line": 1,
+  "start": 8.044,
+  "end": 11.137,
+  "show": "It was for a motor carriage, driven by its own engine."
+ },
+ {
+  "line": 2,
+  "start": 11.537,
+  "end": 13.607,
+  "show": "It had three wheels, and one cylinder."
+ },
+ {
+  "line": 3,
+  "start": 13.907,
+  "end": 16.147,
+  "show": "Its engine made less than one horsepower."
+ },
+ {
+  "line": 4,
+  "start": 16.547,
+  "end": 20.877,
+  "show": "Two years later, his wife Bertha drove it about 50 miles to Pforzheim."
+ },
+ {
+  "line": 5,
+  "start": 21.377,
+  "end": 24.428,
+  "show": "When a fuel line blocked, she cleared it with her hatpin."
+ },
+ {
+  "line": 6,
+  "start": 24.828,
+  "end": 28.433,
+  "show": "When the ignition failed, she used a garter to fix the wiring."
+ },
+ {
+  "line": 7,
+  "start": 28.833,
+  "end": 31.137,
+  "show": "She proved the car could really go somewhere."
+ }
+]

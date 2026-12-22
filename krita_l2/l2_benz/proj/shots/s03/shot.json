@@ -1,0 +1,275 @@
+{
+ "name": "s03 Motor carriage",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.493,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.493,
+    690.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "the brick workshop wall",
+    "a tall workshop window",
+    "overhead line shaft and belts",
+    "the packed-earth floor",
+    "lathes and a drill press",
+    "a tool rack"
+   ]
+  },
+  {
+   "src": "shop.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "the workshop floor",
+    "a lathe",
+    "a wooden cabinet",
+    "a brass lamp",
+    "a fuel can",
+    "wooden planks",
+    "a spare wheel",
+    "an oil stain",
+    "a pinned-up drawing"
+   ]
+  },
+  {
+   "src": "mw0.png",
+   "frames": [
+    "mw0.png",
+    "mw1.png",
+    "mw2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    1080
+   ],
+   "objects": [
+    "the Benz Patent-Motorwagen"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.1,
+     1
+    ],
+    [
+     0.2,
+     2
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.5,
+     2
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     0.7,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.0,
+     1
+    ],
+    [
+     1.1,
+     2
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     1.3,
+     1
+    ],
+    [
+     1.4,
+     2
+    ],
+    [
+     1.5,
+     0
+    ],
+    [
+     1.6,
+     1
+    ],
+    [
+     1.7,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     1.9,
+     1
+    ],
+    [
+     2.0,
+     2
+    ],
+    [
+     2.1,
+     0
+    ],
+    [
+     2.2,
+     1
+    ],
+    [
+     2.3,
+     2
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     2.5,
+     1
+    ],
+    [
+     2.6,
+     2
+    ],
+    [
+     2.7,
+     0
+    ],
+    [
+     2.8,
+     1
+    ],
+    [
+     2.9,
+     2
+    ],
+    [
+     3.0,
+     0
+    ],
+    [
+     3.1,
+     1
+    ],
+    [
+     3.2,
+     2
+    ],
+    [
+     3.3,
+     0
+    ],
+    [
+     3.4,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     -40,
+     1100
+    ],
+    [
+     3.493,
+     160,
+     1100
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a workbench, close",
+    "tools, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

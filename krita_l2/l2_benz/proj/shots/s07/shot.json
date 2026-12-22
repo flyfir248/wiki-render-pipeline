@@ -1,0 +1,146 @@
+{
+ "name": "s07 Hatpin",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.451,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.451,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a summer sky",
+    "clouds",
+    "the Black Forest hills",
+    "wheat and hay fields",
+    "a farmhouse"
+   ]
+  },
+  {
+   "src": "road.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    700
+   ],
+   "objects": [
+    "a rutted dirt road",
+    "poplars along the road",
+    "a big wire-spoked rear wheel",
+    "the single front wheel",
+    "the steel tube frame",
+    "the black carriage body",
+    "a buttoned leather bench seat",
+    "the horizontal flywheel",
+    "the one-cylinder engine",
+    "the drive chain",
+    "the steering tiller",
+    "the little fuel tank",
+    "the stalled Motorwagen",
+    "a milestone",
+    "a church spire far off"
+   ]
+  },
+  {
+   "src": "hpn0.png",
+   "frames": [
+    "hpn0.png",
+    "hpn1.png",
+    "hpn2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    1150
+   ],
+   "objects": [
+    "Bertha's hatpin"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.13883,
+     1
+    ],
+    [
+     2.27766,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "roadside bushes, close",
+    "wheat, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

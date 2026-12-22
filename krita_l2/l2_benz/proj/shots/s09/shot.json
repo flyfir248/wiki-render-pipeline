@@ -1,0 +1,221 @@
+{
+ "name": "s09 Pforzheim",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.936,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    1.936,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "a pale Mannheim sky",
+    "half-timbered houses",
+    "red tile roofs",
+    "shuttered windows",
+    "cobbled street",
+    "the Pforzheim church tower"
+   ]
+  },
+  {
+   "src": "tw.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "astonished townsfolk",
+    "the town pharmacy in Wiesloch",
+    "apothecary windows with glass jars",
+    "a lamp post",
+    "a dog barking",
+    "a barrel",
+    "bunting",
+    "a shop doorway",
+    "a hanging sign"
+   ]
+  },
+  {
+   "src": "ar0.png",
+   "frames": [
+    "ar0.png",
+    "ar1.png",
+    "ar2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    -200,
+    1080
+   ],
+   "objects": [
+    "the Motorwagen arriving"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.1,
+     1
+    ],
+    [
+     0.2,
+     2
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.5,
+     2
+    ],
+    [
+     0.6,
+     0
+    ],
+    [
+     0.7,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.0,
+     1
+    ],
+    [
+     1.1,
+     2
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     1.3,
+     1
+    ],
+    [
+     1.4,
+     2
+    ],
+    [
+     1.5,
+     0
+    ],
+    [
+     1.6,
+     1
+    ],
+    [
+     1.7,
+     2
+    ],
+    [
+     1.8,
+     0
+    ],
+    [
+     1.9,
+     1
+    ]
+   ],
+   "path": [
+    [
+     0,
+     -300,
+     1100
+    ],
+    [
+     1.936,
+     160,
+     1100
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "cobbles, close",
+    "a lamp post, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4D8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "birds",
+   "count": 5,
+   "box": [
+    0,
+    200,
+    1080,
+    800
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
