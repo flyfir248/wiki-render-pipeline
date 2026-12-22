@@ -1,0 +1,164 @@
+{
+ "name": "s05 Walking pace",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.036,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.036,
+    660.0,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "low clouds",
+    "the Weald fields",
+    "a winter hop garden",
+    "oast houses",
+    "the church tower",
+    "bare oaks"
+   ]
+  },
+  {
+   "src": "street.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    640
+   ],
+   "objects": [
+    "brick cottages",
+    "hung-tile walls",
+    "the pub sign",
+    "a muddy village street",
+    "puddles",
+    "cart ruts",
+    "a hedge",
+    "a fingerpost: TONBRIDGE",
+    "a milk churn",
+    "a gas lamp",
+    "the carriage crawling behind"
+   ]
+  },
+  {
+   "src": "flg0.png",
+   "frames": [
+    "flg0.png",
+    "flg1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    600,
+    1000
+   ],
+   "objects": [
+    "a man walking ahead with a red flag"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     1.0,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     2.0,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     600,
+     1030
+    ],
+    [
+     2.036,
+     680,
+     1030
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "hedgerow, close",
+    "a milestone"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4E0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

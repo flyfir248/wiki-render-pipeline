@@ -1,0 +1,139 @@
+{
+ "name": "s07 Four summonses",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 6.864,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    6.864,
+    540,
+    960,
+    1.0672
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "Tonbridge magistrates' court",
+    "oak panelling",
+    "royal coat of arms",
+    "tall windows",
+    "a wall clock"
+   ]
+  },
+  {
+   "src": "court.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    600
+   ],
+   "objects": [
+    "three magistrates",
+    "the magistrates' bench",
+    "the dock",
+    "the clerk's table",
+    "an inkwell and quill",
+    "law books",
+    "a police witness",
+    "the public gallery"
+   ]
+  },
+  {
+   "src": "sum0.png",
+   "frames": [
+    "sum0.png",
+    "sum1.png",
+    "sum2.png",
+    "sum3.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    1000
+   ],
+   "objects": [
+    "four summonses"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.716,
+     1
+    ],
+    [
+     3.432,
+     2
+    ],
+    [
+     4.94208,
+     3
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a pew back, close",
+    "a spectator's bowler, close"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF0D0",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.12
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

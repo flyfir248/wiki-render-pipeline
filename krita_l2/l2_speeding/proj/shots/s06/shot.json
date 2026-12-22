@@ -1,0 +1,145 @@
+{
+ "name": "s06 Faster",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.369,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.369,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "winter sky",
+    "low clouds",
+    "the Weald fields",
+    "a winter hop garden",
+    "oast houses",
+    "the church tower",
+    "bare oaks",
+    "a blurred hedgerow rushing past"
+   ],
+   "blur": 6
+  },
+  {
+   "src": "arn0.png",
+   "frames": [
+    "arn0.png",
+    "arn1.png",
+    "arn2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "Walter Arnold going faster"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9476000000000001,
+     1
+    ],
+    [
+     1.0897400000000002,
+     0
+    ],
+    [
+     1.5635400000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "dash.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "the carriage body",
+    "red coachline",
+    "the tiller",
+    "a brass lamp",
+    "the leather bench",
+    "mud flecks"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1380
+   ],
+   "objects": [
+    "hedge streaking, close"
+   ],
+   "blur": 8
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 50,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFF4E0",
+   "opacity": 0.25
+  },
+  {
+   "kind": "birds",
+   "count": 6,
+   "box": [
+    0,
+    150,
+    1080,
+    700
+   ],
+   "color": "#2A2A30",
+   "opacity": 0.7
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02,
+  "warm": 0.04
+ },
+ "vignette": 0.25
+}

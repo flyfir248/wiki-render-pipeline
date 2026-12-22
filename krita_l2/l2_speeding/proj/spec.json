@@ -1,0 +1,116 @@
+{
+ "project": "proj-speeding-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE FIRST SPEEDING",
+  "CHARGE EVER"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 20th, 1896, a horseless carriage rolled through Paddock Wood, a village in Kent, England.",
+   "gap": 0.3
+  },
+  {
+   "say": "Its driver was a man named Walter Arnold.",
+   "gap": 0.3
+  },
+  {
+   "say": "At the time, the law said cars in towns and villages could go no faster than two miles an hour.",
+   "show": "At the time, the law said cars in towns and villages could go no faster than 2 mph.",
+   "gap": 0.4
+  },
+  {
+   "say": "That's slower than walking.",
+   "gap": 0.5
+  },
+  {
+   "say": "Arnold was going faster than that.",
+   "gap": 0.3
+  },
+  {
+   "say": "He got four summonses, including one for having fewer than the three people the law required to work the vehicle.",
+   "gap": 0.4
+  },
+  {
+   "say": "And one for exceeding two miles an hour.",
+   "show": "And one for exceeding 2 mph.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's believed to be the first speeding charge in history."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s04",
+   "text": "2 MPH LIMIT"
+  },
+  {
+   "shot": "s05",
+   "text": "WALKING PACE",
+   "color": "blue"
+  },
+  {
+   "shot": "s09",
+   "text": "FIRST"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}
