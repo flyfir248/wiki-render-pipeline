@@ -1,0 +1,50 @@
+[
+ {
+  "line": 0,
+  "start": 0.0,
+  "end": 6.848,
+  "show": "On the night of January 31st, 1958, a rocket lifted off from Cape Canaveral in Florida."
+ },
+ {
+  "line": 1,
+  "start": 7.148,
+  "end": 10.391,
+  "show": "It carried Explorer 1, the first American satellite."
+ },
+ {
+  "line": 2,
+  "start": 10.791,
+  "end": 13.18,
+  "show": "It weighed just under 14 kg."
+ },
+ {
+  "line": 3,
+  "start": 13.48,
+  "end": 18.728,
+  "show": "Four months earlier, the Soviet Union had launched Sputnik, and America wanted to catch up."
+ },
+ {
+  "line": 4,
+  "start": 19.128,
+  "end": 23.907,
+  "show": "On board was a cosmic-ray counter, an experiment led by James Van Allen."
+ },
+ {
+  "line": 5,
+  "start": 24.207,
+  "end": 28.047,
+  "show": "In parts of its orbit, the counter was flooded, so full it couldn't count."
+ },
+ {
+  "line": 6,
+  "start": 28.447,
+  "end": 33.588,
+  "show": "Earth was wrapped in a belt of trapped radiation. Today we call it the Van Allen belt."
+ },
+ {
+  "line": 7,
+  "start": 34.088,
+  "end": 37.011,
+  "show": "Explorer 1 stayed in orbit for over 12 years."
+ }
+]

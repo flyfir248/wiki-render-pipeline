@@ -1,0 +1,194 @@
+{
+ "name": "s05 Sputnik",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.648,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.648,
+    540,
+    960,
+    1.069
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "the night sky over the Cape",
+    "a 1957 American street of houses",
+    "lit windows",
+    "the street",
+    "street lamps"
+   ]
+  },
+  {
+   "src": "st.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    760
+   ],
+   "objects": [
+    "neighbours looking up",
+    "a 1950s car",
+    "a mailbox",
+    "a white picket fence",
+    "a newspaper: SPUTNIK",
+    "a radio playing the beeps",
+    "a TV aerial",
+    "a garage",
+    "a dog"
+   ]
+  },
+  {
+   "src": "sp0.png",
+   "frames": [
+    "sp0.png",
+    "sp1.png",
+    "sp2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    100,
+    300
+   ],
+   "objects": [
+    "Sputnik crossing the sky"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.8,
+     2
+    ],
+    [
+     1.2,
+     0
+    ],
+    [
+     1.6,
+     0
+    ],
+    [
+     2.0,
+     1
+    ],
+    [
+     2.4,
+     2
+    ],
+    [
+     2.8,
+     0
+    ],
+    [
+     3.2,
+     0
+    ],
+    [
+     3.6,
+     1
+    ],
+    [
+     4.0,
+     2
+    ],
+    [
+     4.4,
+     0
+    ],
+    [
+     4.8,
+     0
+    ],
+    [
+     5.2,
+     1
+    ],
+    [
+     5.6,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     40,
+     400
+    ],
+    [
+     5.648,
+     600,
+     220
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a dark ridge, close",
+    "hedges, close"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#DDE8FF",
+   "opacity": 0.3
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#E8F0FF",
+   "opacity": 0.1
+  }
+ ],
+ "grade": {
+  "contrast": 1.07,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

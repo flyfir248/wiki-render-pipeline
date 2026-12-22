@@ -1,0 +1,117 @@
+{
+ "project": "proj-explorer1-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "A SMALL SATELLITE",
+  "FOUND A HIDDEN BELT"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On the night of January 31st, 1958, a rocket lifted off from Cape Canaveral in Florida.",
+   "gap": 0.3
+  },
+  {
+   "say": "It carried Explorer 1, the first American satellite.",
+   "gap": 0.4
+  },
+  {
+   "say": "It weighed just under fourteen kilograms.",
+   "show": "It weighed just under 14 kg.",
+   "gap": 0.3
+  },
+  {
+   "say": "Four months earlier, the Soviet Union had launched Sputnik, and America wanted to catch up.",
+   "gap": 0.4
+  },
+  {
+   "say": "On board was a cosmic-ray counter, an experiment led by James Van Allen.",
+   "gap": 0.3
+  },
+  {
+   "say": "In parts of its orbit, the counter was flooded, so full it couldn't count.",
+   "gap": 0.4
+  },
+  {
+   "say": "Earth was wrapped in a belt of trapped radiation. Today we call it the Van Allen belt.",
+   "gap": 0.5
+  },
+  {
+   "say": "Explorer 1 stayed in orbit for over twelve years.",
+   "show": "Explorer 1 stayed in orbit for over 12 years."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s03",
+   "text": "EXPLORER 1"
+  },
+  {
+   "shot": "s04",
+   "text": "14 kg"
+  },
+  {
+   "shot": "s08",
+   "text": "VAN ALLEN",
+   "color": "blue"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ],
+ "mood": "curious"
+}
