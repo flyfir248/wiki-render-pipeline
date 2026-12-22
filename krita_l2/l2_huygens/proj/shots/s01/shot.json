@@ -1,0 +1,145 @@
+{
+ "name": "s01 Titan",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.86,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.86,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "Milky Way glow",
+    "Saturn",
+    "Saturn's rings",
+    "distant Sun"
+   ]
+  },
+  {
+   "src": "titan.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "Titan, wrapped in orange haze",
+    "layered orange haze",
+    "haze streaks",
+    "Titan's limb glowing",
+    "upper haze shell",
+    "Cassini, far above",
+    "a tiny moon",
+    "terminator shadow"
+   ]
+  },
+  {
+   "src": "huy0.png",
+   "frames": [
+    "huy0.png",
+    "huy1.png",
+    "huy2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    300,
+    500
+   ],
+   "objects": [
+    "the Huygens probe, entering"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.6038000000000001,
+     1
+    ],
+    [
+     3.2076000000000002,
+     2
+    ]
+   ],
+   "path": [
+    [
+     0,
+     300,
+     560
+    ],
+    [
+     4.86,
+     330,
+     800
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "haze, close",
+    "glowing entry trail"
+   ],
+   "blur": 5
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 70,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 2,
+   "color": "#FFE8C8",
+   "opacity": 0.08
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

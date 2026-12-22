@@ -1,0 +1,142 @@
+{
+ "name": "s04 Parachutes",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.5,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    876.0,
+    1.0
+   ],
+   [
+    3.5,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "starfield",
+    "Milky Way glow",
+    "layered orange haze",
+    "haze streaks"
+   ],
+   "blur": 4
+  },
+  {
+   "src": "chu0.png",
+   "frames": [
+    "chu0.png",
+    "chu1.png",
+    "chu2.png",
+    "chu1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    90,
+    420
+   ],
+   "objects": [
+    "Huygens under its parachute"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     0.875,
+     1
+    ],
+    [
+     1.75,
+     2
+    ],
+    [
+     2.625,
+     1
+    ]
+   ]
+  },
+  {
+   "src": "cloud.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "layered orange haze",
+    "haze streaks",
+    "wind shear",
+    "methane cloud deck",
+    "falling haze particles",
+    "the falling heat shield",
+    "the spent drogue chute"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1120
+   ],
+   "objects": [
+    "haze, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 90,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE0B0",
+   "opacity": 0.4
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4D8A8",
+   "opacity": 0.3
+  }
+ ],
+ "grade": {
+  "contrast": 1.06,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

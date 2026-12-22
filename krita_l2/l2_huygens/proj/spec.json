@@ -1,0 +1,115 @@
+{
+ "project": "proj-huygens-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "WE LANDED ON",
+  "A MOON OF SATURN"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 14th, 2005, a small probe called Huygens fell through the orange haze of Titan, Saturn's biggest moon.",
+   "gap": 0.3
+  },
+  {
+   "say": "It had ridden there for seven years on the Cassini spacecraft.",
+   "gap": 0.4
+  },
+  {
+   "say": "Its descent under parachutes took about two and a half hours.",
+   "gap": 0.3
+  },
+  {
+   "say": "Then it touched down. The farthest landing from Earth any spacecraft has ever made.",
+   "gap": 0.5
+  },
+  {
+   "say": "Its pictures showed pebbles of water ice, on an orange ground, under a methane haze.",
+   "gap": 0.4
+  },
+  {
+   "say": "But because of a command mistake, half its pictures were never received.",
+   "gap": 0.3
+  },
+  {
+   "say": "Only three hundred and fifty of the planned seven hundred.",
+   "show": "Only 350 of the planned 700.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's still sitting there, on Titan."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s02",
+   "text": "TITAN"
+  },
+  {
+   "shot": "s05",
+   "text": "FARTHEST EVER",
+   "color": "blue"
+  },
+  {
+   "shot": "s08",
+   "text": "350 / 700"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}
