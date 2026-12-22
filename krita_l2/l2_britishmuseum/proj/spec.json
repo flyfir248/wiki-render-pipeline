@@ -1,0 +1,116 @@
+{
+ "project": "proj-britishmuseum-b2d",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "hook": [
+  "THE WORLD'S FIRST",
+  "PUBLIC MUSEUM"
+ ],
+ "dramatized": [],
+ "lines": [
+  {
+   "say": "On January 15th, 1759, a grand old house in London opened its doors to the public.",
+   "gap": 0.3
+  },
+  {
+   "say": "It was Montagu House, in Bloomsbury, and inside was the brand new British Museum.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's called the world's first public national museum.",
+   "gap": 0.4
+  },
+  {
+   "say": "It began with one man's collection, Sir Hans Sloane's.",
+   "gap": 0.3
+  },
+  {
+   "say": "Around seventy-one thousand objects, of all kinds.",
+   "show": "Around 71,000 objects, of all kinds.",
+   "gap": 0.5
+  },
+  {
+   "say": "He left it to the nation for twenty thousand pounds, far less than it was worth.",
+   "show": "He left it to the nation for \u00a320,000, far less than it was worth.",
+   "gap": 0.4
+  },
+  {
+   "say": "Today the museum stands on the same spot.",
+   "gap": 0.3
+  },
+  {
+   "say": "And it still charges no entry fee."
+  }
+ ],
+ "emphasis": [
+  {
+   "shot": "s01",
+   "text": "1759"
+  },
+  {
+   "shot": "s06",
+   "text": "71,000 ITEMS",
+   "color": "blue"
+  },
+  {
+   "shot": "s07",
+   "text": "\u00a320,000"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "line": 0,
+   "share": 1.0,
+   "size": "wide"
+  },
+  {
+   "id": "s02",
+   "line": 0,
+   "share": 0.8,
+   "size": "medium"
+  },
+  {
+   "id": "s03",
+   "line": 1,
+   "size": "wide"
+  },
+  {
+   "id": "s04",
+   "line": 2,
+   "size": "medium"
+  },
+  {
+   "id": "s05",
+   "line": 3,
+   "size": "wide"
+  },
+  {
+   "id": "s06",
+   "line": 4,
+   "size": "medium"
+  },
+  {
+   "id": "s07",
+   "line": 5,
+   "size": "wide"
+  },
+  {
+   "id": "s08",
+   "line": 6,
+   "size": "medium"
+  },
+  {
+   "id": "s09",
+   "line": 7,
+   "share": 1.2,
+   "size": "wide"
+  },
+  {
+   "id": "s10",
+   "line": 7,
+   "share": 0.6,
+   "size": "wide"
+  }
+ ]
+}

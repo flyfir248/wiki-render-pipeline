@@ -1,0 +1,134 @@
+{
+ "name": "s08 Great Court",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 2.604,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    2.604,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "glass lattice roof",
+    "the round Reading Room drum",
+    "pale stone floor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "vis0.png",
+   "frames": [
+    "vis0.png",
+    "vis1.png",
+    "vis2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "a visitor today"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.0416,
+     1
+    ],
+    [
+     1.19784,
+     0
+    ],
+    [
+     1.7186400000000002,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "court.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "crowds in the Great Court",
+    "a museum map",
+    "a phone held up",
+    "a school group",
+    "information desk",
+    "a caf\u00e9 counter",
+    "audio guides"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1250
+   ],
+   "objects": [
+    "stone bench, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

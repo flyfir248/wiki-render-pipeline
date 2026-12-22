@@ -1,0 +1,139 @@
+{
+ "name": "s06 71,000 objects",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.636,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.636,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "green wainscot panelling",
+    "coved ceiling",
+    "candle chandelier",
+    "tall window, winter light",
+    "oak floorboards",
+    "jars of specimens in spirit",
+    "glass-fronted cabinets",
+    "shelves of books and manuscripts",
+    "glass-fronted cabinets",
+    "cabinets of shells",
+    "glass-fronted cabinets",
+    "fossils and minerals",
+    "glass-fronted cabinets"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "drw0.png",
+   "frames": [
+    "drw0.png",
+    "drw1.png",
+    "drw2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    40,
+    600
+   ],
+   "objects": [
+    "a drawer of Sloane's objects"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.19988,
+     1
+    ],
+    [
+     2.39976,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "gal.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "a mahogany display table",
+    "an ammonite",
+    "a celestial globe",
+    "an open catalogue",
+    "a quill and ink",
+    "a specimen jar"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1400
+   ],
+   "objects": [
+    "cabinet edge, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

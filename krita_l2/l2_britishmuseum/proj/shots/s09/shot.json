@@ -1,0 +1,165 @@
+{
+ "name": "s09 Still free",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 1.851,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.069
+   ],
+   [
+    1.851,
+    540,
+    960,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "grey January sky",
+    "clouds",
+    "Georgian terraces",
+    "chimney pots",
+    "church spires",
+    "chimney smoke",
+    "modern Bloomsbury"
+   ]
+  },
+  {
+   "src": "bm.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    500
+   ],
+   "objects": [
+    "Portland stone front",
+    "Ionic columns",
+    "volute capitals",
+    "entablature",
+    "sculpted pediment",
+    "front steps",
+    "exhibition banners",
+    "stone forecourt",
+    "black railings",
+    "gilded railing tips",
+    "pigeons",
+    "visitors on the steps",
+    "a red double-decker bus"
+   ]
+  },
+  {
+   "src": "vis0.png",
+   "frames": [
+    "vis0.png",
+    "vis1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1100
+   ],
+   "objects": [
+    "a visitor walking in, free"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     420,
+     1130
+    ],
+    [
+     1.851,
+     460,
+     1090
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "pavement, close",
+    "a sign: free entry"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

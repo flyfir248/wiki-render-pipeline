@@ -1,0 +1,196 @@
+{
+ "name": "s10 Loop",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 0.925,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    1030,
+    1.1
+   ],
+   [
+    0.925,
+    540,
+    1000,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "../s01/bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "grey January sky",
+    "clouds",
+    "Georgian terraces",
+    "chimney pots",
+    "church spires",
+    "chimney smoke"
+   ]
+  },
+  {
+   "src": "../s01/house.png",
+   "layer": "MID",
+   "depth": 0.55,
+   "pos": [
+    -110,
+    520
+   ],
+   "objects": [
+    "red-brick mansion",
+    "stone quoins",
+    "tall sash windows",
+    "stone window heads",
+    "stone cornice",
+    "steep French slate roof",
+    "dormer windows",
+    "central pediment",
+    "cupola",
+    "open front door",
+    "flagstone courtyard",
+    "frosty puddles",
+    "screen wall",
+    "domed gatehouse",
+    "archway",
+    "stone urns on the wall",
+    "the first visitors at the door",
+    "a sedan chair",
+    "carrying poles",
+    "a coach and horse",
+    "a crest on the door"
+   ]
+  },
+  {
+   "src": "../s01/gen0.png",
+   "frames": [
+    "../s01/gen0.png",
+    "../s01/gen1.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    420,
+    1080
+   ],
+   "objects": [
+    "a visitor arriving"
+   ],
+   "schedule": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     0.84,
+     0
+    ],
+    [
+     1.26,
+     1
+    ],
+    [
+     1.68,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.52,
+     0
+    ],
+    [
+     2.94,
+     1
+    ],
+    [
+     3.36,
+     0
+    ],
+    [
+     3.78,
+     1
+    ],
+    [
+     4.2,
+     0
+    ]
+   ],
+   "path": [
+    [
+     0,
+     420,
+     1110
+    ],
+    [
+     4.445,
+     470,
+     1050
+    ]
+   ]
+  },
+  {
+   "src": "../s01/fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1300
+   ],
+   "objects": [
+    "cobbles, close",
+    "an oil lamp post"
+   ],
+   "blur": 3
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 60,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#F4F0E8",
+   "opacity": 0.3
+  },
+  {
+   "kind": "leaves",
+   "count": 40,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFFFFF",
+   "opacity": 0.35
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,134 @@
+{
+ "name": "s02 A visitor",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 3.556,
+ "shot_size": "medium",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    3.556,
+    540,
+    960,
+    1.072
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "painted ceiling with gods and clouds",
+    "wall murals",
+    "gilded frames",
+    "stone floor"
+   ],
+   "blur": 5
+  },
+  {
+   "src": "lad0.png",
+   "frames": [
+    "lad0.png",
+    "lad1.png",
+    "lad2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    20,
+    520
+   ],
+   "objects": [
+    "one of the first visitors"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.4224,
+     1
+    ],
+    [
+     1.63576,
+     0
+    ],
+    [
+     2.34696,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "gal.png",
+   "layer": "MID",
+   "depth": 0.5,
+   "pos": [
+    -110,
+    1240
+   ],
+   "objects": [
+    "a mahogany display table",
+    "an ammonite",
+    "a celestial globe",
+    "an open catalogue",
+    "a quill and ink",
+    "a specimen jar"
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -120,
+    1300
+   ],
+   "objects": [
+    "handrail, close"
+   ],
+   "blur": 6
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

@@ -1,0 +1,133 @@
+{
+ "name": "s03 Staircase",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 5.606,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    5.606,
+    540,
+    848.0,
+    1.0
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "painted ceiling with gods and clouds",
+    "wall murals",
+    "gilded frames",
+    "stone floor",
+    "a great hanging lantern"
+   ]
+  },
+  {
+   "src": "stair.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    900
+   ],
+   "objects": [
+    "wide stone stair",
+    "carved balusters",
+    "mahogany handrail",
+    "visitors climbing",
+    "a lantern on the newel",
+    "a bust on a plinth",
+    "a couple at the top of the stair",
+    "a porter with a candle"
+   ]
+  },
+  {
+   "src": "lib0.png",
+   "frames": [
+    "lib0.png",
+    "lib1.png",
+    "lib2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    240,
+    1000
+   ],
+   "objects": [
+    "a museum officer leading the tour"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.6818,
+     1
+    ],
+    [
+     3.9241999999999995,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1250
+   ],
+   "objects": [
+    "a stone column, close",
+    "handrail"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}

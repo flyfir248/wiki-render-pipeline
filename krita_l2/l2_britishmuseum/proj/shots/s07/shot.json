@@ -1,0 +1,134 @@
+{
+ "name": "s07 Twenty thousand pounds",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "duration": 4.816,
+ "shot_size": "wide",
+ "camera": {
+  "keys": [
+   [
+    0,
+    540,
+    960,
+    1.0
+   ],
+   [
+    4.816,
+    540,
+    960,
+    1.066
+   ]
+  ]
+ },
+ "layers": [
+  {
+   "src": "bg.png",
+   "layer": "BG",
+   "depth": 0.3,
+   "pos": [
+    -120,
+    -190
+   ],
+   "objects": [
+    "panelled office",
+    "window onto Bloomsbury",
+    "a portrait of the King",
+    "Turkey carpet",
+    "shelves of books and manuscripts",
+    "glass-fronted cabinets"
+   ]
+  },
+  {
+   "src": "desk.png",
+   "layer": "MID",
+   "depth": 0.6,
+   "pos": [
+    -110,
+    820
+   ],
+   "objects": [
+    "a trustees' desk",
+    "the trustees",
+    "Sloane's will",
+    "the Act of Parliament, 1753",
+    "a wax seal",
+    "a quill",
+    "candles",
+    "a ledger"
+   ]
+  },
+  {
+   "src": "box0.png",
+   "frames": [
+    "box0.png",
+    "box1.png",
+    "box2.png"
+   ],
+   "layer": "HERO",
+   "depth": 0.75,
+   "pos": [
+    140,
+    1080
+   ],
+   "objects": [
+    "a strongbox of gold guineas"
+   ],
+   "schedule": [
+    [
+     0,
+     0
+    ],
+    [
+     1.58928,
+     1
+    ],
+    [
+     3.17856,
+     2
+    ]
+   ]
+  },
+  {
+   "src": "fg.png",
+   "layer": "FG",
+   "depth": 1.3,
+   "pos": [
+    -110,
+    1280
+   ],
+   "objects": [
+    "desk edge, close",
+    "spilled guineas"
+   ],
+   "blur": 4
+  }
+ ],
+ "atmo": [
+  {
+   "kind": "dust",
+   "count": 80,
+   "box": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "color": "#FFE8C0",
+   "opacity": 0.35
+  },
+  {
+   "kind": "shafts",
+   "count": 3,
+   "color": "#FFF0D0",
+   "opacity": 0.14
+  }
+ ],
+ "grade": {
+  "contrast": 1.05,
+  "lift": 0.02
+ },
+ "vignette": 0.25
+}
