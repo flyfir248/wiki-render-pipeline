@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "manuscript",
+  "query": "manuscript",
+  "source": "sketchfab",
+  "uid": "sketchfab:21a13eba33cb4343bab56f0c0f982876",
+  "title": "Esther\u2019s scroll in a cover",
+  "author": "Virtual Museums of Ma\u0142opolska",
+  "licence": "cc0",
+  "url": "https://sketchfab.com/3d-models/esthers-scroll-in-a-cover-21a13eba33cb4343bab56f0c0f982876",
+  "checked": "vision",
+  "triangles": 39996,
+  "bytes": 6710088,
+  "size": [
+    286.4105,
+    316.4706,
+    57.8466
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "vellum scroll with illuminated initials",
+  "added": "2026-12-23T19:15:55+00:00"
+}
