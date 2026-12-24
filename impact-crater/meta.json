@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "impact-crater",
+  "query": "impact crater",
+  "source": "sketchfab",
+  "uid": "sketchfab:185cccfa4b8d4b228bbf3277cf798b7a",
+  "title": "Tsiolkovskiy crater on the Moon (ca 180km diam.)",
+  "author": "SebastianSosnowski",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-185cccfa4b8d4b228bbf3277cf798b7a",
+  "checked": "vision",
+  "triangles": 12548,
+  "bytes": 3117372,
+  "size": [
+    938179.375,
+    98128.0329,
+    1001318.8168
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "30\u2011meter wide crater, jagged edges, darkened ground",
+  "added": "2026-12-24T17:26:32+00:00"
+}

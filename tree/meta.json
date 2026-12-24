@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "key": "tree",
+  "query": "tree",
+  "source": "sketchfab",
+  "uid": "sketchfab:4b27adcf92f644bdabf8ecc6c5bef399",
+  "title": "Maple tree",
+  "author": "atrodler",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-4b27adcf92f644bdabf8ecc6c5bef399",
+  "checked": "vision",
+  "triangles": 6049,
+  "bytes": 2580556,
+  "size": [
+    242.4374,
+    325.4223,
+    246.5857
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "dense coniferous forest, pine trees, mossy ground",
+  "added": "2026-12-24T17:28:30+00:00",
+  "facing": "unclear:2"
+}
