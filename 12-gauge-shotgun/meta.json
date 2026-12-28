@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "12-gauge-shotgun",
+  "query": "12 gauge shotgun",
+  "source": "sketchfab",
+  "uid": "sketchfab:27b9daeac56048d39f44bfd978a65153",
+  "title": "Side-by Side 12-Gauge Shotgun",
+  "author": "NotARealStudio",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-27b9daeac56048d39f44bfd978a65153",
+  "checked": "vision",
+  "triangles": 13112,
+  "bytes": 6509376,
+  "size": [
+    0.055,
+    0.1958,
+    0.8476
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "black metal shotgun, 12\u2011gauge, barrel length medium",
+  "added": "2026-12-28T19:12:37+00:00"
+}

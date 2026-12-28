@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "303-cartridge",
+  "query": ".303 cartridge",
+  "source": "sketchfab",
+  "uid": "sketchfab:8a4c74625c7f4491a84225f7102d0f54",
+  "title": ".303 British Cartridge",
+  "author": "JohnEphr",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-8a4c74625c7f4491a84225f7102d0f54",
+  "checked": "vision",
+  "triangles": 1722,
+  "bytes": 35116,
+  "size": [
+    13.72,
+    78.11,
+    13.72
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "black metallic cartridge with brass case",
+  "added": "2026-12-28T19:21:12+00:00"
+}

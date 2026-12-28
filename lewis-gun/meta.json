@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "lewis-gun",
+  "query": "lewis gun",
+  "source": "sketchfab",
+  "uid": "sketchfab:16fa605f24334ff3803a73a5e984d6d8",
+  "title": "Type 92 (Lewis) aircraft machine gun",
+  "author": "everlasting17th",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-16fa605f24334ff3803a73a5e984d6d8",
+  "checked": "vision",
+  "triangles": 18045,
+  "bytes": 5472344,
+  "size": [
+    266.3523,
+    66.6899,
+    44.3101
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "early 20th century light machine gun, black metal, wooden stock",
+  "added": "2026-12-28T19:12:26+00:00"
+}
