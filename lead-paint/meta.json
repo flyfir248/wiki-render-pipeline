@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "lead-paint",
+  "query": "lead paint",
+  "source": "sketchfab",
+  "uid": "sketchfab:9dec0ba6f4b9475a838f3081c10943fd",
+  "title": "Paint Can",
+  "author": "gd51alberto",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-9dec0ba6f4b9475a838f3081c10943fd",
+  "checked": "vision",
+  "triangles": 1192,
+  "bytes": 4923100,
+  "size": [
+    9.1316,
+    8.0011,
+    9.8373
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "Dark red, thick, dense paint, historically used on the tower.",
+  "added": "2026-12-29T13:16:04+00:00"
+}

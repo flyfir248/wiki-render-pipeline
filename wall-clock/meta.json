@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "wall-clock",
+  "query": "wall clock",
+  "source": "sketchfab",
+  "uid": "sketchfab:6d7473893d47458495f810f0d2a89945",
+  "title": "Wall Clock",
+  "author": "Mehdi Shahsavan",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-6d7473893d47458495f810f0d2a89945",
+  "checked": "vision",
+  "triangles": 2666,
+  "bytes": 1435844,
+  "size": [
+    318.236,
+    317.608,
+    33.5326
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "old analog wall clock, brass case, Roman numerals, visible time 9:15",
+  "added": "2026-12-29T12:48:32+00:00"
+}

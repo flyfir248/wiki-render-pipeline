@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "eiffel-tower",
+  "query": "eiffel tower",
+  "source": "sketchfab",
+  "uid": "sketchfab:6830e60d2c1048f2a33e92679664f652",
+  "title": "Eiffel Tower",
+  "author": "Johnson Martin",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-6830e60d2c1048f2a33e92679664f652",
+  "checked": "vision",
+  "triangles": 158102,
+  "bytes": 6168608,
+  "size": [
+    6.7239,
+    15.9256,
+    6.6228
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "Iconic wrought\u2011iron lattice tower, 324 m tall, greenish\u2011brown iron lattice.",
+  "added": "2026-12-29T13:15:38+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "wrought-iron",
+  "query": "wrought iron",
+  "source": "sketchfab",
+  "uid": "sketchfab:23b0ede95bf440ebb506644dbd8bcfa0",
+  "title": "Heavy Section Rolling Mills",
+  "author": "Skebobruks museum",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-23b0ede95bf440ebb506644dbd8bcfa0",
+  "checked": "vision",
+  "triangles": 47950,
+  "bytes": 6567336,
+  "size": [
+    76.3432,
+    13.5814,
+    12.5475
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "Interlocking iron bars, exposed, weathered brown, forming the lattice.",
+  "added": "2026-12-29T13:16:00+00:00"
+}
