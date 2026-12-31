@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "gaseous",
+  "query": "gaseous",
+  "source": "sketchfab",
+  "uid": "sketchfab:da64ffe4ef544913a050bb69648d6c08",
+  "title": "Gaseous",
+  "author": "Serhat",
+  "licence": "by",
+  "url": "https://sketchfab.com/3d-models/none-da64ffe4ef544913a050bb69648d6c08",
+  "checked": "vision",
+  "triangles": 39998,
+  "bytes": 1633240,
+  "size": [
+    5.0014,
+    5.0014,
+    5.0014
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "Colorless, odorless gas",
+  "added": "2026-12-31T18:06:14+00:00"
+}

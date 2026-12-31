@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "key": "command-module",
+  "query": "command module",
+  "source": "sketchfab",
+  "uid": "sketchfab:bf46ddbfb76b42d2af57d20625b1b603",
+  "title": "Apollo 11 Command Module Exterior",
+  "author": "The Smithsonian Institution",
+  "licence": "cc0",
+  "url": "https://sketchfab.com/3d-models/apollo-11-command-module-exterior-bf46ddbfb76b42d2af57d20625b1b603",
+  "checked": "vision",
+  "triangles": 39977,
+  "bytes": 1983004,
+  "size": [
+    5.7796,
+    4.0571,
+    5.8052
+  ],
+  "clips": [],
+  "skinned": false,
+  "morphs": false,
+  "fidelity": "medium",
+  "illustrative": false,
+  "look": "White, spherical, 15\u2011foot diameter, hatch opening, internal panels",
+  "added": "2026-12-31T18:06:33+00:00"
+}
